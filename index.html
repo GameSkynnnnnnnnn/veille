@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Veille Social & Compta</title>
+<meta name="claude:search" content="Tableau de bord de veille pour la paie, le droit social, la comptabilité et la fiscalité en France. Calendrier d’échéances calculé automatiquement, fil de veille personnel avec filtres, annuaire de sources officielles et assistant de synthèse. Ressemble à un outil de veille pour cabinet comptable ou service RH.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f6f5f1;--card:#fff;--ink:#1d2433;--mute:#6a7385;--line:#e4e2da;--acc:#1f5eff;--accbg:#e8efff;--red:#c0392b;--redbg:#fdecea;--amb:#a86400;--ambbg:#fff3dc;--grn:#1e7a4d;--grnbg:#e3f5ec;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14171f;--card:#1c212c;--ink:#e8eaf0;--mute:#9099ad;--line:#2b3140;--acc:#7da2ff;--accbg:#22304f;--red:#ff8a7a;--redbg:#3a2220;--amb:#f2b45a;--ambbg:#3a2f1a;--grn:#6fd6a0;--grnbg:#1b3328;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14171f;--card:#1c212c;--ink:#e8eaf0;--mute:#9099ad;--line:#2b3140;--acc:#7da2ff;--accbg:#22304f;--red:#ff8a7a;--redbg:#3a2220;--amb:#f2b45a;--ambbg:#3a2f1a;--grn:#6fd6a0;--grnbg:#1b3328;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:20px 16px 48px}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:end;justify-content:space-between;margin-bottom:16px}
+h1{font:700 26px/1.1 Georgia,"Times New Roman",serif;margin:0}
+.sub{color:var(--mute);font-size:13px;margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:6px 14px;font:inherit;font-size:13px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .chip[aria-pressed="true"]{color:#0c1020}}
+:root[data-theme="dark"] .chip[aria-pressed="true"]{color:#0c1020}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:820px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card h2{font:700 16px/1.2 system-ui,sans-serif;margin:0 0 12px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.full{grid-column:1/-1}
+.row{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line)}
+.row:first-of-type{border-top:0}
+.badge{flex:none;min-width:58px;text-align:center;border-radius:8px;padding:3px 6px;font-size:12px;font-weight:700;background:var(--accbg);color:var(--acc)}
+.badge.r{background:var(--redbg);color:var(--red)}.badge.a{background:var(--ambbg);color:var(--amb)}.badge.g{background:var(--grnbg);color:var(--grn)}
+.t{font-weight:600}.m{color:var(--mute);font-size:12.5px}
+.tag{display:inline-block;font-size:11px;border:1px solid var(--line);border-radius:6px;padding:0 6px;color:var(--mute);margin-right:6px}
+a{color:var(--acc)}
+input,select,textarea,button{font:inherit;color:var(--ink)}
+input,select,textarea{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.f{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
+.f .w{grid-column:1/-1}
+@media (max-width:520px){.f{grid-template-columns:1fr}}
+.btn{background:var(--acc);color:#fff;border:0;border-radius:8px;padding:8px 14px;cursor:pointer;font-weight:600}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn{color:#0c1020}}
+:root[data-theme="dark"] .btn{color:#0c1020}
+.btn.s{background:transparent;color:var(--ink);border:1px solid var(--line);font-weight:500;padding:5px 10px;font-size:12.5px}
+.acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.src{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.src a{display:block;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.src a:hover{border-color:var(--acc)}
+.out{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:10px;min-height:48px;font-size:14px}
+.empty{color:var(--mute);padding:8px 0}
+.read .t{opacity:.55;text-decoration:line-through}
+.note{font-size:12px;color:var(--mute);margin-top:10px}
+.ah{font:700 12px system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--mute);margin:16px 0 2px}</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div><h1>Veille Social & Compta</h1><div class="sub" id="today"></div></div>
+  <button class="btn s" id="theme" type="button">Thème</button>
+</header>
+<div class="chips" id="chips" role="group" aria-label="Filtrer par thème"></div>
+
+<div class="grid">
+  <section class="card"><h2>Échéances à venir <span class="m">60 prochains jours · calcul automatique</span></h2><div id="dl"></div>
+    <div class="note">Dates indicatives pour une clôture au 31/12, reportées au lundi quand elles tombent un week-end (jours fériés non pris en compte) : vérifiez votre calendrier réel.</div></section>
+
+  <section class="card"><h2>Assistant de veille</h2>
+    <div class="f"><select id="aiMode"><option value="mine">Synthétiser mes alertes non lues</option><option value="topic">Point sur un thème (connaissances de Claude)</option></select>
+    <input id="aiTopic" placeholder="Thème (ex. : forfait social, DSN, TVA e-facturation)"></div>
+    <button class="btn" id="aiGo" type="button">Générer la note</button>
+    <div class="out" id="aiOut">La note apparaîtra ici.</div>
+    <div class="note">L’assistant ne navigue pas sur le web : toute information doit être confirmée sur les sources officielles ci-dessous.</div></section>
+
+  <section class="card full"><h2>Mon fil de veille <span class="m" id="cnt"></span></h2>
+    <form id="form" autocomplete="off">
+      <div class="f">
+        <input class="w" id="fTitle" placeholder="Titre de l’information (ex. : Nouveau taux de cotisation AT/MP)" required>
+        <select id="fCat"></select><input id="fDate" type="date">
+        <input id="fSrc" placeholder="Source (ex. : URSSAF, BOSS, BOFiP)"><input id="fUrl" type="url" placeholder="Lien https://…">
+        <textarea class="w" id="fNote" rows="2" placeholder="Impact / action à mener"></textarea>
+      </div>
+      <button class="btn" type="submit">Ajouter à ma veille</button>
+    </form>
+    <div style="margin:14px 0 4px"><input id="q" type="search" placeholder="Rechercher dans mon fil…"></div>
+    <div id="feed"></div></section>
+
+  <section class="card full"><h2>Dernières actualités par catégorie <span class="m" id="artMeta"></span></h2>
+    <div class="chips" id="impChips" style="margin:0 0 4px"></div><div id="arts"></div></section>
+
+  <section class="card full"><h2>Règles et paramètres à jour <span class="m" id="parMeta"></span></h2><div id="params"></div>
+    <div class="note">Valeurs relevées sur les sources indiquées : à confirmer sur le texte officiel avant toute paie ou déclaration.</div></section>
+
+  <section class="card full"><h2>Sources officielles</h2><div class="src" id="src"></div></section>
+</div>
+</div>
+
+<script>
+const CATS={social:"Social & paie",compta:"Comptabilité",fiscal:"Fiscalité",rh:"Droit du travail & RH",societes:"Sociétés & juridique"};
+const SOURCES=[
+["social","URSSAF","Cotisations, actualités employeurs","https://www.urssaf.fr"],
+["social","BOSS","Bulletin officiel de la Sécurité sociale","https://boss.gouv.fr"],
+["social","Net-entreprises","DSN et déclarations sociales","https://www.net-entreprises.fr"],
+["compta","ANC","Autorité des normes comptables","https://www.anc.gouv.fr"],
+["compta","Ordre des experts-comptables","Actualités de la profession","https://www.experts-comptables.fr"],
+["compta","CNCC","Compagnie des commissaires aux comptes","https://www.cncc.fr"],
+["fiscal","BOFiP-Impôts","Doctrine fiscale officielle","https://bofip.impots.gouv.fr"],
+["fiscal","impots.gouv.fr","Portail de la DGFiP","https://www.impots.gouv.fr"],
+["rh","Code du travail numérique","Réponses personnalisées","https://code.travail.gouv.fr"],
+["rh","Ministère du Travail","Actualités et textes","https://travail-emploi.gouv.fr"],
+["societes","Légifrance","Lois, décrets, conventions collectives","https://www.legifrance.gouv.fr"],
+["societes","Service-Public Entreprendre","Fiches pratiques entreprises","https://entreprendre.service-public.fr"],
+["societes","BODACC","Annonces civiles et commerciales","https://www.bodacc.fr"],
+["societes","Infogreffe","Greffes des tribunaux de commerce","https://www.infogreffe.fr"],
+["societes","CNIL","Protection des données (RGPD)","https://www.cnil.fr"]
+];
+const RULES=[
+{t:"DSN & cotisations URSSAF (50 salariés et plus)",c:"social",d:5,m:"*"},
+{t:"DSN & cotisations URSSAF (moins de 50 salariés)",c:"social",d:15,m:"*",n:"Prélèvement à la source inclus via la DSN"},
+{t:"TVA mensuelle (CA3)",c:"fiscal",d:15,m:"*",n:"Limite entre le 15 et le 24 selon votre dossier"},
+{t:"Acompte d’impôt sur les sociétés",c:"fiscal",d:15,m:[3,6,9,12],n:"Exercice calé sur l’année civile"},
+{t:"Acompte de CFE",c:"fiscal",d:15,m:[6],n:"Si la CFE de l’année précédente atteint 3 000 €"},
+{t:"Solde de CFE",c:"fiscal",d:15,m:[12]},
+{t:"Index égalité professionnelle (publication)",c:"rh",d:1,m:[3],n:"Entreprises d’au moins 50 salariés"},
+{t:"Liasse fiscale",c:"compta",d:4,m:[5],n:"Environ le 2e jour ouvré après le 1er mai"},
+{t:"Solde d’impôt sur les sociétés",c:"fiscal",d:15,m:[5]},
+{t:"Approbation des comptes annuels",c:"societes",d:30,m:[6],n:"Dans les 6 mois suivant la clôture"}
+];
+const $=s=>document.querySelector(s);
+function el(t,a={},...c){const e=document.createElement(t);for(const[k,v]of Object.entries(a)){if(k==="class")e.className=v;else if(k.startsWith("on"))e.addEventListener(k.slice(2),v);else e.setAttribute(k,v)}for(const x of c.flat())if(x!=null)e.append(x&&x.nodeType?x:document.createTextNode(x));return e}
+const fmt=d=>d.toLocaleDateString("fr-FR",{day:"numeric",month:"short",year:"numeric"});
+const iso=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+let cat="all",q="",items=[];
+try{items=JSON.parse(localStorage.getItem("veille.items")||"[]")}catch(e){items=[]}
+const save=()=>{try{localStorage.setItem("veille.items",JSON.stringify(items))}catch(e){}};
+const today=new Date();today.setHours(0,0,0,0);
+$("#today").textContent="Aujourd’hui : "+today.toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+
+// Thème
+$("#theme").addEventListener("click",()=>{const r=document.documentElement;const dark=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;r.dataset.theme=dark?"light":"dark"});
+
+// Filtres
+function drawChips(){const box=$("#chips");box.replaceChildren();
+ [["all","Tout"],...Object.entries(CATS)].forEach(([k,v])=>box.append(el("button",{class:"chip",type:"button","aria-pressed":String(cat===k),onclick:()=>{cat=k;drawAll()}},v)))}
+$("#fCat").replaceChildren(...Object.entries(CATS).map(([k,v])=>el("option",{value:k},v)));
+$("#fDate").value=iso(today);
+
+// Échéances calculées
+function deadlines(){const out=[];
+ for(const y of [today.getFullYear(),today.getFullYear()+1])for(const r of RULES){
+  const ms=r.m==="*"?[1,2,3,4,5,6,7,8,9,10,11,12]:r.m;
+  for(const m of ms){const d=new Date(y,m-1,r.d);if(r.c!=="societes"){const w=d.getDay();if(w===6)d.setDate(d.getDate()+2);if(w===0)d.setDate(d.getDate()+1)}const diff=Math.round((d-today)/864e5);
+   if(diff>=0&&diff<=60&&(cat==="all"||cat===r.c))out.push({...r,date:d,diff})}}
+ return out.sort((a,b)=>a.diff-b.diff)}
+function drawDl(){const box=$("#dl");box.replaceChildren();const l=deadlines();
+ if(!l.length){box.append(el("div",{class:"empty"},"Aucune échéance dans les 60 prochains jours pour ce thème."));return}
+ l.forEach(x=>{const cls=x.diff<=7?"r":x.diff<=21?"a":"";
+  box.append(el("div",{class:"row"},el("span",{class:"badge "+cls},x.diff===0?"Aujourd’hui":"J-"+x.diff),
+   el("div",{},el("div",{class:"t"},x.t),el("div",{class:"m"},el("span",{class:"tag"},CATS[x.c]),fmt(x.date)+(x.n?" · "+x.n:"")))))})}
+
+// Fil de veille
+function drawFeed(){const box=$("#feed");box.replaceChildren();
+ const l=items.filter(i=>(cat==="all"||i.cat===cat)&&(!q||(i.title+" "+i.src+" "+i.note).toLowerCase().includes(q))).sort((a,b)=>b.date.localeCompare(a.date));
+ $("#cnt").textContent=items.filter(i=>!i.read).length+" non lue(s) sur "+items.length;
+ if(!l.length){box.append(el("div",{class:"empty"},items.length?"Aucun résultat avec ces filtres.":"Votre fil est vide. Consultez les sources officielles ci-dessous et ajoutez ici les informations qui vous concernent."));return}
+ l.forEach(i=>{const safe=/^https:\/\//.test(i.url||"");
+  box.append(el("div",{class:"row"+(i.read?" read":"")},el("span",{class:"badge "+(i.read?"g":"")},i.read?"Traité":"À lire"),
+   el("div",{style:"flex:1;min-width:0"},el("div",{class:"t"},i.title),
+    el("div",{class:"m"},el("span",{class:"tag"},CATS[i.cat]||i.cat),[i.src,fmt(new Date(i.date+"T00:00:00"))].filter(Boolean).join(" · ")),
+    i.note?el("div",{style:"margin-top:4px"},i.note):null,
+    el("div",{class:"acts"},safe?el("a",{href:i.url,target:"_blank",rel:"noopener noreferrer",class:"btn s",style:"text-decoration:none"},"Ouvrir la source"):null,
+     el("button",{class:"btn s",type:"button",onclick:()=>{i.read=!i.read;save();drawFeed()}},i.read?"Remettre à lire":"Marquer traité"),
+     el("button",{class:"btn s",type:"button",onclick:()=>{items=items.filter(x=>x.id!==i.id);save();drawFeed()}},"Supprimer")))))})}
+$("#form").addEventListener("submit",e=>{e.preventDefault();
+ const url=$("#fUrl").value.trim();
+ items.push({id:Date.now()+"-"+Math.random().toString(36).slice(2,7),title:$("#fTitle").value.trim(),cat:$("#fCat").value,date:$("#fDate").value||iso(today),src:$("#fSrc").value.trim(),url:/^https:\/\//.test(url)?url:"",note:$("#fNote").value.trim(),read:false});
+ save();e.target.reset();$("#fDate").value=iso(today);drawFeed()});
+$("#q").addEventListener("input",e=>{q=e.target.value.toLowerCase();drawFeed()});
+
+// Sources
+function drawSrc(){const box=$("#src");box.replaceChildren();
+ SOURCES.filter(s=>cat==="all"||s[0]===cat).forEach(s=>box.append(el("a",{href:s[3],target:"_blank",rel:"noopener noreferrer"},
+  el("div",{class:"t"},s[1]),el("div",{class:"m"},s[2]),el("div",{class:"m"},el("span",{class:"tag",style:"margin-top:4px"},CATS[s[0]])))))}
+
+// Assistant
+$("#aiMode").addEventListener("change",e=>{$("#aiTopic").style.display=e.target.value==="topic"?"":"none"});
+$("#aiTopic").style.display="none";
+$("#aiGo").addEventListener("click",async()=>{
+ const out=$("#aiOut"),mode=$("#aiMode").value;let prompt;
+ if(mode==="mine"){const l=items.filter(i=>!i.read&&(cat==="all"||i.cat===cat));
+  if(!l.length){out.textContent="Aucune alerte non lue à synthétiser pour ce filtre.";return}
+  prompt="Tu es un assistant de veille pour un cabinet comptable et RH en France. Nous sommes le "+iso(today)+". Voici les alertes non lues de l’utilisateur, en JSON. Rédige en français une note de synthèse courte : points clés par thème, impacts probables, actions à mener classées par priorité. N’ajoute aucune information absente des alertes, sauf pour signaler ce qui est à vérifier.\n"+JSON.stringify(l.map(i=>({titre:i.title,theme:CATS[i.cat],source:i.src,date:i.date,note:i.note})))}
+ else{const t=$("#aiTopic").value.trim()||CATS[cat]||"paie, comptabilité et fiscalité";
+  prompt="Tu es un assistant de veille pour un cabinet comptable et RH en France. Nous sommes le "+iso(today)+". Fais un point structuré et concis en français sur : "+t+". Tu n’as pas accès au web : indique clairement le niveau de certitude, ce qui peut avoir changé récemment, et quelles sources officielles consulter pour confirmer.";}
+ out.textContent="Rédaction en cours…";
+ try{const s=window.claude&&await claude.use("sample");
+  if(!s){out.textContent="L’assistant n’est pas disponible dans cet affichage.";return}
+  const r=await s(prompt,{onText:({text})=>{out.textContent=text}});out.textContent=r.text||out.textContent}
+ catch(e){out.textContent=e&&e.code==="not_granted"?"Autorisation refusée : l’assistant reste désactivé.":e&&e.code==="rate_limited"?"Trop de demandes, réessayez dans un instant.":"L’assistant n’a pas pu répondre."}});
+
+// ---- Actualités (relevé du 13/12/2026) ----
+let DATA_DATE="2026-12-13";
+const IMPL={3:["Impact fort","r"],2:["Impact moyen","a"],1:["À surveiller",""]};
+let ARTICLES=[
+{cat:"social",imp:3,date:"2026-12-01",src:"URSSAF",url:"https://www.urssaf.fr/accueil/actualites.html",title:"Le Smic et le minimum garanti augmentent au 1er décembre 2026",sum:"L’Urssaf affiche un Smic mensuel brut de 1 897,35 € au 1er décembre 2026, avec une hausse du minimum garanti. Les paramètres de paie et les minima conventionnels sont à contrôler."},
+{cat:"social",imp:3,date:"2026-10-16",src:"BOSS / Service-Public",url:"https://entreprendre.service-public.gouv.fr/actualites/A15386?profil=tout",title:"Plafond de la Sécurité sociale 2027 : +1,74 %",sum:"Au 1er janvier 2027, le plafond atteint 48 900 € par an, 4 075 € par mois et 224 € par jour. Un arrêté du 18 novembre fixe les montants. Paramétrage de paie, prévoyance et clauses indexées sur le plafond sont à mettre à jour."},
+{cat:"social",imp:2,date:"2026-12-02",src:"URSSAF",url:"https://www.urssaf.fr/accueil/actualites.html",title:"Versement mobilité : nouveaux taux au 1er janvier 2027",sum:"L’Urssaf publie les nouveaux taux applicables au 1er janvier 2027. Le taux de chaque commune ou territoire d’implantation est à vérifier avant la paie de janvier."},
+{cat:"social",imp:2,date:"2026-11-21",src:"La Gestion Facile",url:"https://www.lagestionfacile.com/2026/11/21/echeances-fiscales-sociales-decembre-2026-entreprises-particuliers-dates/",title:"Alerte arnaque : faux courrier Urssaf « DOETH – Année 2027 »",sum:"Un faux courrier à l’en-tête de l’Urssaf réclame un virement avant le 24 décembre 2026. C’est une arnaque : les équipes comptables doivent être prévenues et ne rien régler."},
+{cat:"social",imp:1,date:"2026-12-09",src:"URSSAF",url:"https://www.urssaf.fr/accueil/actualites.html",title:"Auto-entrepreneur : le paiement par carte bancaire est désormais plafonné",sum:"L’Urssaf annonce un plafonnement du paiement par carte bancaire pour les auto-entrepreneurs. Le plafond et le mode de paiement à utiliser sont à vérifier sur l’espace en ligne."},
+{cat:"social",imp:1,date:"2026-12-08",src:"Laboris",url:"https://laboris.fr/blog/posts/tese-urssaf-guide-complet/",title:"Tese : usage possible pour une partie seulement des salariés",sum:"Depuis le 1er janvier 2026, un employeur peut utiliser le Tese pour une partie seulement de ses salariés. Une souplesse utile pour les petites structures."},
+{cat:"compta",imp:3,date:"2026-09-02",src:"Service-Public Entreprendre",url:"https://entreprendre.service-public.gouv.fr/actualites/A18953",title:"La facturation électronique est effective depuis le 1er septembre 2026",sum:"Toutes les entreprises assujetties à la TVA doivent pouvoir recevoir des factures électroniques via une plateforme agréée. L’émission est obligatoire dès maintenant pour les grandes entreprises et les ETI, et le 1er septembre 2027 pour les PME, TPE et micro-entreprises. L’e-reporting suit le même calendrier."},
+{cat:"compta",imp:2,date:null,src:"Journal du Net",url:"https://www.journaldunet.com/magazine/1550155-etes-vous-pret-pour-la-facturation-electronique-ce-1er-septembre-2026/",title:"E-facturation : la réception concerne aussi les TPE et les entreprises en franchise",sum:"Selon la DGFiP, l’obligation de réception vise toutes les entreprises assujetties à la TVA établies en France, même celles qui ont peu de fournisseurs concernés. Le report de l’émission pour les petites structures ne les dispense donc pas de choisir une plateforme agréée."},
+{cat:"fiscal",imp:3,date:"2026-12-09",src:"Lexis Veille",url:"https://www.lexisveille.fr/plf-2027-adoption-au-senat-rejet-en-cmp",title:"PLF 2027 : adopté par le Sénat le 9 décembre",sum:"Rejeté en première lecture par l’Assemblée, le projet a été adopté par le Sénat par 188 voix contre 123. Le texte initial prévoit notamment un durcissement de l’apport-cession, un plafond d’exonération des indemnités de rupture calé sur le plafond de la Sécurité sociale, un soutien aux reprises de PME et un suramortissement industriel. Rien n’est définitif : la suite de la navette est à suivre."},
+{cat:"fiscal",imp:2,date:"2026-11-21",src:"La Gestion Facile",url:"https://www.lagestionfacile.com/2026/11/21/echeances-fiscales-sociales-decembre-2026-entreprises-particuliers-dates/",title:"Échéances de décembre 2026 : DSN, IS, CFE, TVA",sum:"DSN de novembre le 7 décembre (50 salariés et plus) et le 15 (moins de 50). Solde d’IS le 15 pour les exercices clos au 31 août 2026. Avant le 31 décembre : déclaration 1447-C de CFE pour les créations ou reprises de 2026 et option TVA des micro-entreprises en franchise."},
+{cat:"rh",imp:3,date:"2026-11-29",src:"TPE Actu",url:"https://tpeactu.fr/2026/11/29/cheques-cadeaux-bons-achat-salaries-exoneration-urssaf-2025/",title:"Chèques-cadeaux de Noël : plafond de 200 € et fin du délai Urssaf sur l’ancienneté",sum:"Le plafond s’apprécie pour le salarié et pour chacun de ses enfants de 16 ans au plus. Le délai accordé par l’Urssaf pour supprimer toute condition d’ancienneté d’accès aux activités sociales et culturelles expire le 31 décembre 2026 : règlement du CSE et formulaires sont à revoir."},
+{cat:"rh",imp:3,date:null,src:"Village de la Justice",url:"https://www.village-justice.com/articles/nouvelles-echeances-sociales-2026-calendrier-securiser-point-par-point,56396.html",title:"31 décembre 2026 : plusieurs dispositifs sociaux arrivent à terme",sum:"Sauf prolongation, prennent fin l’usage élargi des titres-restaurant, le régime de faveur de la prime de partage de la valeur dans certains cas, le rachat de jours de RTT et la tolérance Urssaf sur l’ancienneté. L’exonération de la gratification de la médaille du travail s’arrête aussi à cette date."},
+{cat:"rh",imp:2,date:"2026-11-03",src:"JuriTravail",url:"https://www.juritravail.com/Actualite/employeurs-quavez-vous-manque-en-novembre-2026-le-point-sur-les-nouvelles-reformes/Id/378640",title:"Cumul emploi-retraite : deux décrets d’application publiés",sum:"Deux décrets du 2 novembre 2026, parus au Journal officiel du 3 novembre, précisent la réforme applicable aux assurés qui liquident leur première pension à compter du 1er janvier 2027. À cette date, la durée de versement des indemnités journalières AT/MP doit aussi être limitée."},
+{cat:"societes",imp:2,date:null,src:"Legalvision",url:"https://www.legalvision.fr/cabinet-formalites-juridiques/tribune-juridique/droit-des-societes-textes-et-actualites-de-lete-2026/",title:"Registre des bénéficiaires effectifs : certificat d’accès depuis le 10 novembre 2026",sum:"Une procédure de certificat d’accès s’applique depuis le 10 novembre 2026 : demande auprès de l’INPI (guichet unique) ou du greffe, avec un délai d’instruction de 12 jours ouvrables, 7 pour les demandeurs déjà titulaires."},
+{cat:"societes",imp:1,date:null,src:"Service-Public Entreprendre",url:"https://entreprendre.service-public.gouv.fr/actualites/A18904",title:"Société civile : cession de parts opposable après dépôt des statuts au greffe",sum:"La cession de parts d’une société civile devient opposable aux tiers après le dépôt des statuts modifiés au greffe, comme pour les sociétés commerciales. À intégrer dans la checklist des cessions."},
+{cat:"societes",imp:1,date:null,src:"Infogreffe",url:"https://www.infogreffe.fr/actualites",title:"Dépôt des comptes annuels : rappel des obligations",sum:"Les comptes sont approuvés par les associés selon les statuts, puis déposés ; le défaut de dépôt expose à des sanctions et les comptes déposés sont publiés au BODACC."}
+];
+const PARAMS=[
+["Smic mensuel brut (temps plein)","1 897,35 €","Depuis le 1er décembre 2026 · Urssaf"],
+["Plafond annuel de la Sécurité sociale","48 900 € (48 060 € en 2026)","Au 1er janvier 2027 · BOSS"],
+["Plafond mensuel / journalier","4 075 € / 224 €","Au 1er janvier 2027 · arrêté du 18/11/2026"],
+["Plafond trimestriel","12 225 €","Au 1er janvier 2027"],
+["Contribution patronale sur rupture conventionnelle et mise à la retraite","40 % (30 % avant 2026)","LFSS 2026 · art. L.137-12 CSS"],
+["Cotisation patronale vieillesse déplafonnée","2,11 %","Depuis le 1er janvier 2026"],
+["Gratification minimale de stage","4,50 €/h","2026, inchangée en 2027"],
+["Facturation électronique","Réception : 01/09/2026 · Émission PME : 01/09/2027","Service-Public Entreprendre"]
+];
+let imp=0;
+function drawImp(){const b=$("#impChips");b.replaceChildren();[[0,"Tous les niveaux"],[3,"Impact fort"],[2,"Impact moyen"],[1,"À surveiller"]].forEach(([k,v])=>b.append(el("button",{class:"chip",type:"button","aria-pressed":String(imp===k),onclick:()=>{imp=k;drawImp();drawArts()}},v)))}
+async function synth(a,out,btn){
+ if(a.synth){out.style.display="";out.textContent=a.synth+"\n\n— Synthèse générée automatiquement à partir du titre et de l’extrait. À confirmer sur la source.";return}
+ out.style.display="";out.textContent="Rédaction en cours…";btn.disabled=true;
+ const prompt="Tu es un assistant de veille pour un cabinet comptable et RH en France. Nous sommes le "+iso(today)+". Voici une actualité (JSON). Rédige en français une synthèse structurée : 1) L’essentiel en deux phrases ; 2) Qui est concerné ; 3) Impacts sur la paie, la comptabilité ou la fiscalité ; 4) Actions à mener, avec l’échéance si elle figure dans l’extrait ; 5) Points à vérifier sur la source officielle. Base-toi uniquement sur l’extrait, sans inventer de chiffre ni de date.\n"+JSON.stringify({titre:a.title,theme:CATS[a.cat],source:a.src,date:a.date,extrait:a.sum});
+ try{const s=window.claude&&await claude.use("sample");
+  if(!s){out.textContent="La synthèse n’est pas disponible dans cet affichage.";return}
+  const r=await s(prompt,{onText:({text})=>{out.textContent=text}});
+  out.textContent=(r.text||out.textContent)+"\n\n— Établie à partir du résumé de l’article, pas de son texte intégral."}
+ catch(e){out.textContent=e&&e.code==="not_granted"?"Autorisation refusée : la synthèse reste désactivée.":e&&e.code==="rate_limited"?"Trop de demandes, réessayez dans un instant.":"La synthèse n’a pas pu être générée."}
+ finally{btn.disabled=false}}
+function artRow(a){
+ const [il,ic]=IMPL[a.imp];const out=el("div",{class:"out",style:"display:none"});
+ const d=a.date?new Date(a.date+"T00:00:00"):null;const isNew=d&&(today-d)/864e5<=14;
+ const sb=el("button",{class:"btn s",type:"button"},"Synthèse");sb.addEventListener("click",()=>synth(a,out,sb));
+ const ab=el("button",{class:"btn s",type:"button"},"Ajouter à mon fil");
+ ab.addEventListener("click",()=>{if(!items.some(i=>i.title===a.title)){items.push({id:Date.now()+"-"+Math.random().toString(36).slice(2,7),title:a.title,cat:a.cat,date:a.date||iso(today),src:a.src,url:a.url,note:a.sum,read:false});save();drawFeed()}ab.textContent="Ajouté ✓";ab.disabled=true});
+ return el("div",{class:"row"},el("span",{class:"badge "+ic,style:"min-width:92px"},il),
+  el("div",{style:"flex:1;min-width:0"},el("div",{class:"t"},a.title,a.rule?el("span",{class:"tag",style:"margin-left:8px;color:var(--amb)"},"Règle à vérifier"):null),
+   el("div",{class:"m"},[a.src,d?fmt(d):null,isNew?"Nouveau":null].filter(Boolean).join(" · ")),
+   el("div",{style:"margin-top:4px"},a.sum),
+   el("div",{class:"acts"},el("a",{href:a.url,target:"_blank",rel:"noopener noreferrer",class:"btn s",style:"text-decoration:none"},"Lire l’article"),sb,ab),out))}
+function drawArts(){
+ const box=$("#arts");box.replaceChildren();let n=0;
+ Object.entries(CATS).forEach(([k,label])=>{
+  if(cat!=="all"&&cat!==k)return;
+  const l=ARTICLES.filter(a=>a.cat===k&&(!imp||a.imp===imp)).sort((a,b)=>b.imp-a.imp||(b.date||"").localeCompare(a.date||""));
+  if(!l.length)return;n+=l.length;box.append(el("div",{class:"ah"},label));l.forEach(a=>box.append(artRow(a)))});
+ if(!n)box.append(el("div",{class:"empty"},"Aucun article pour ces filtres."));
+ $("#artMeta").textContent=n+" article(s) · classés par impact · relevé du "+fmt(new Date(DATA_DATE+"T00:00:00"))}
+function drawParams(){const b=$("#params");b.replaceChildren();
+ PARAMS.forEach(p=>b.append(el("div",{class:"row"},el("div",{style:"flex:1"},el("div",{class:"t"},p[0]),el("div",{class:"m"},p[2])),el("div",{style:"font-weight:600;text-align:right"},p[1]))));
+ $("#parMeta").textContent="relevées le "+fmt(new Date(DATA_DATE+"T00:00:00"))}
+
+function drawAll(){drawChips();drawDl();drawFeed();drawSrc();drawArts();drawImp();drawParams()}
+drawAll();
+if(!window.claude){const s=document.querySelector("#aiGo");if(s)s.closest("section").style.display="none"}
+fetch("articles.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&Array.isArray(j.articles)&&j.articles.length){ARTICLES=j.articles;if(j.updated)DATA_DATE=j.updated;drawArts();drawParams()}}).catch(()=>{});
+</script>
+</body>
+</html>
