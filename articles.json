@@ -1,6 +1,171 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-15",
  "articles": [
+  {
+   "cat": "social",
+   "imp": 2,
+   "rule": true,
+   "sum": "Un plan politique est présenté pour revaloriser les salaires et faire en sorte que le travail paie davantage. Cela pourrait impacter les futures mesures gouvernementales sur le pouvoir d'achat.",
+   "synth": "Concernés : Employeurs et salariés.\nImpacts : Éventuelles futures réformes des seuils de rémunération ou primes.\nActions : Surveiller les propositions de loi ou décrets à venir.\nÀ vérifier : La concrétisation législative de ces annonces politiques.",
+   "date": "2026-12-14",
+   "src": "attalpresident.fr",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54Z040c0hFN0FSa0k2b0RQeHJ4S0V0MnJybGZSbkVOWmNzWUdBUVpyTDdjbzFqdkZ6TzRqam5qYU1EZEZIQlA0NlE5Q05BSk81eE5xOG1ZTkJlX0JGNU56OThCOUk5SXlEc1lMODNIdWdkeXh5MldTQUVmb2k?oc=5",
+   "title": "« Je veux que le travail paie davantage et tout de suite » : le plan de Gabriel Attal pour les salaires"
+  },
+  {
+   "cat": "social",
+   "imp": 2,
+   "rule": false,
+   "sum": "Une fuite de données concernant des fiches de paie de salariés américains chez Deloitte a été signalée. Cet incident rappelle l'importance de la cybersécurité dans la gestion RH.",
+   "synth": "Concernés : Entreprises manipulant des données de paie sensibles.\nImpacts : Risque de compromission des données personnelles et professionnelles.\nActions : Vérifier la robustesse des systèmes de stockage des bulletins de paie.\nÀ vérifier : Les procédures internes de sécurité informatique du cabinet.",
+   "date": "2026-12-14",
+   "src": "Solutions-Numeriques",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbVdXUllyT0J5VHVzME55VHVhdFZqUjY2UVZSWFc3dFNOSHFLbzFRbTRfSVFiY3pVVUFOZlE1VHBMa0pZdWJCekZzRWcwZEw0ZHFMTnMtQUI2YnRTS3FIU2xZMVJqV3Byc1JjdDk0clNwUkZ0WkY4ZHoxdXMtSHoxNGhpQml2QVQ5YkE4X3VHR1A5S2FDNG1nX1AyenpwZ2RTR1dTaW9zMDFmNVZ5SzJXYlZ6T1JSWHpXYVdtLU92SzQ1Zw?oc=5",
+   "title": "Deloitte : le géant du conseil voit fuiter les fiches de paie de ses salariés américains - Solutions-Numeriques"
+  },
+  {
+   "cat": "social",
+   "imp": 3,
+   "rule": true,
+   "sum": "Le bulletin de paie doit subir d'importantes modifications dès le 1er janvier 2027. Les services de paie doivent se préparer à ces nouveautés réglementaires.",
+   "synth": "Concernés : Gestionnaires de paie, employeurs, éditeurs de logiciels.\nImpacts : Adaptation des formats de bulletins de paie au 1er janvier 2027.\nActions : S'informer sur le contenu exact des changements et mettre à jour les logiciels.\nÀ vérifier : Les décrets d'application détaillant les mentions obligatoires.",
+   "date": "2026-12-14",
+   "src": "Presse-citron",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcmh0eVRRVEc5YnZyR001aUF3NEhJUVBWbURjUERKM0dVS0dNQlEtUHlpeDczN0hMSmRNMGxBUkRrRE5QbWFsNjZNdXlkbUZoZ3lRY253M3VIM0xCa3dCcl9hZnRuUFNnb2E4QXp3cW96QXN4d2lvaVVZMHgzdzBaUU1ZS0VMT2Izdm1mVGFBMzlIRFNGT1ZEMV9GdmJTOGlrTUZmSEJMT01RdjB6YUk4eERsRWhOenZWcnpv?oc=5",
+   "title": "Salaire : votre bulletin de paie va beaucoup changer dès le 1er janvier 2027, voici comment - Presse-citron"
+  },
+  {
+   "cat": "social",
+   "imp": 1,
+   "rule": false,
+   "sum": "Des prises de position politiques remettent en cause l'efficacité de la baisse des cotisations sociales. Il s'agit d'un débat électoral sans effet immédiat sur la paie.",
+   "synth": "Concernés : Acteurs économiques et politiques.\nImpacts : Aucun impact immédiat sur les taux de cotisations actuels.\nActions : Suivre les débats en vue de la présidentielle.\nÀ vérifier : Le programme détaillé des candidats.",
+   "date": "2026-12-14",
+   "src": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNZm5TUEg0dTFwQ004MzZJb0ZjdUxibXlqNjNraVJmaTdhd3FNZ0YxdXM5MFBSVDcyYjlMeVJsU3YtQnZ5VWNNWEJ1WE1GWmRSck40TnRwVndETXV6VDU2RjhVbXU5Mm9PR29DaU1QajNTRjJ4Um9uM0I3MU81dzFfY1R5a2hSOWpOdXctblpLUERiMV9qbjRNSWVuaEFVa3E0NG5aR0UwVjFzZzRJX294dGhUb0ZpdTRoeV9XWV9qTXVab0FVcEVMWXlQUWJDdnBuZllkN2loTW1FM21MOFBPd0ZWNkVfV0M1T3M3Q1BxZHI4eUgwY2hSNW95aXdfXy1WMW8tVU1QQWxUZDNVSHUzZTExa0dFaGlWcFdSMnpoQW1tdDJYVmNKc2YyR2NseHY2emlILXlldFdWTjhENE5Od05MM014d3Zf?oc=5",
+   "title": "Baisse des cotisations sociales: \"Je sais que ça ne marche pas\", affirme Fabien Roussel, candidat du Parti communiste français à la présidentielle"
+  },
+  {
+   "cat": "social",
+   "imp": 2,
+   "rule": true,
+   "sum": "L'article analyse le coût global d'un salarié pour l'employeur, du niveau du Smic jusqu'aux cadres. C'est un rappel utile pour l'évaluation des charges patronales.",
+   "synth": "Concernés : Employeurs, services RH et comptables.\nImpacts : Meilleure visibilité sur le coût réel du travail et le poids des charges.\nActions : Utiliser ces repères pour les prévisions budgétaires.\nÀ vérifier : Les grilles de calcul selon les seuils d'effectifs.",
+   "date": "2026-12-14",
+   "src": "L'Essentiel de l'Éco",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMHdNcWZubE5rbENEVkE4bXItS2MybDFOd1kwVVloVlMxT0tFS2M1UHdEWTBqYWw3aUR5U1ZROGFnUzJtUmVEampaU0Q1aUlMSzdsRzR5dmxOeklNX2lhejdGeTNYRWhBQ3JJMVZQbWt0d1NNcEktbXRPSmI0SE16NFI1NmFfcDludUItXzA1V0xIY1lRVnZaVDRGaDhtOXV4QWtN?oc=5",
+   "title": "Coût d’un salarié : du Smic au cadre, ce que paie réellement l’employeur"
+  },
+  {
+   "cat": "social",
+   "imp": 2,
+   "rule": false,
+   "sum": "Le sujet aborde les méthodes pour dématérialiser les fiches de paie et les documents administratifs en 2027. Les employeurs doivent respecter le cadre légal du coffre-fort numérique.",
+   "synth": "Concernés : DRH, services de paie, employeurs.\nImpacts : Transition vers le tout-numérique pour l'envoi et l'archivage des bulletins.\nActions : Vérifier la conformité des solutions de dématérialisation utilisées.\nÀ vérifier : L'accord des salariés pour la version électronique de la paie.",
+   "date": "2026-12-14",
+   "src": "Journal du Geek",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRDYxTy11Nk5GUU5GampMYjNPTjljM3hHbU95d2NCTE8xWXRwY0oxMGg4ZGpVRHFVdzV3djZDY0l3YWxvMndlX0Vyb1pnRjJKUHhtVk5GT28zODlNWmdzWUVQMl8xY21PVmxzejU3LTVTeTFrcEJHUkVtOUZheUM5REgtOFh2OVVmOVAzZ0tzeGpZb3J2bFUtczR4MmNoUk0ySmFyc1lIOGtmZDYxdUEwT3RYVkdzdjMzbmFXb0t3NTYwTUtaUXJ3ZjIyQW1IQQ?oc=5",
+   "title": "Fiches de paie, avis d'impôt, coffre-fort numérique : comment dématérialiser vos papiers en 2027 ?"
+  },
+  {
+   "cat": "compta",
+   "imp": 3,
+   "rule": false,
+   "sum": "Les PME sont incitées à anticiper l'émission de leurs factures électroniques pour sécuriser leur trésorerie. Une adaptation des processus de facturation est indispensable.",
+   "synth": "Concernés : PME, directeurs administratifs et financiers.\nImpacts : Modification des flux de facturation et sécurisation des encaissements.\nActions : Mettre en place un plan de transition vers les formats électroniques requis.\nÀ vérifier : La compatibilité du logiciel de comptabilité actuel.",
+   "date": "2026-12-14",
+   "src": "Daf-Mag.fr",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNd29wTXBaY09OTi1pN3hRNzdEVXhIMnpPa04xY2FaWEp0djdtcEsyanBIRnJmRU1hYVQyS0dDYktDU0g3TVB5TjdKZ2FjTlVMVXhOVzUzRllEVm92eHE3cXo3Z2FiZzdRMzZUb3BYUDg4S2NYTWJEYURoZGZNMHZlQ1NWWWFPSVFETkVFaTF4ajZmeEF2VDN2UmUxNklQY0lra25uM1pEbDdKb2R1N1lJNnNwR1VaNFpMbDlCX21TRzAzNlZRUHdfeDlqb3RNcTRmaDJ1YXBzajRNMlI4ek9vNGdSRXRRbmJqUWhYRkxLY0QzWWQ5VFhGMzE3dU16N2VpUlVWNlln0gGLAkFVX3lxTE9uVDFFaXFCZ2c0dFlKczNxMG5fWTRBLTdNcUl0cmdJdDBCRVphS1ZRTkViUFUzZWZpM3RJWmVnejRVeThGclh0YVphNm03SGtQdWYzVWxjOUVMc2dqV2ZqY3NMTXpIdTczdWU3ZTFRM2hxYWwzV3JWVWxOeUVJMDRzQjN4MzBBVng4NFlndUN2QUZHNmNHenlPalhKN3h2Vk9ZVl9sMkgxX1FqdnJIeWdZajVFZ29MRzhHR3BfT2pibXE2UG16RVd5R3B5bmtwTjNwLWgwemtvNDNOWVRTWERuQ3ZWeDZNVFJIOEpNVkk1dGRLdHdBRWhvQzR3SjZFUUtfLXdEd0FLWXozOA?oc=5",
+   "title": "Facturation électronique : les PME doivent anticiper l’émission de leurs factures pour protéger leur t... - Daf-Mag.fr"
+  },
+  {
+   "cat": "compta",
+   "imp": 2,
+   "rule": false,
+   "sum": "Cerfrance dresse un bilan des premiers mois de la facturation électronique et prépare l'exercice 2027. Les cabinets comptables accompagnent leurs clients dans cette transition.",
+   "synth": "Concernés : Cabinets d'expertise comptable et leurs clients.\nImpacts : Retours d'expérience utiles pour ajuster les process de facturation.\nActions : Consulter les retours de la profession pour anticiper 2027.\nÀ vérifier : Les recommandations pratiques formulées par le réseau Cerfrance.",
+   "date": "2026-12-14",
+   "src": "Compta Online",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kSXpEdUdabWJsOHozQVJ5WThta2w1ZjdqRjJ5TlZ2ZExKTDNGdHRfaS1Rb2NISElkOTZpemRFZjhQNGZRSkRZcXlYV0NFSnBNWUF5cTBWTG9wR3FlOFZHcTJOZWN1aFVBRXA1SHNGdnhYUVpjZ3c?oc=5",
+   "title": "Facture électronique : Cerfrance tire le bilan des premiers mois et prépare 2027"
+  },
+  {
+   "cat": "fiscal",
+   "imp": 2,
+   "rule": true,
+   "sum": "Le projet de budget 2027 prévoit un relèvement de la TVA pour la chaîne Canal+, suscitant une vive opposition. Cette mesure modifie le taux applicable à ce secteur.",
+   "synth": "Concernés : Entreprises du secteur de la télévision payante.\nImpacts : Hausse du taux de TVA et répercussion sur la tarification.\nActions : Ajuster les paramètres de TVA dans les logiciels de facturation si la mesure est adoptée.\nÀ vérifier : Le texte définitif de la loi de finances pour 2027.",
+   "date": "2026-12-14",
+   "src": "Le Figaro",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMnVEbDVHeG44OWZ5UXl3X0NZSFRCcjE1dmpxYXpZMEduY283cnVnaGpNdWgtT1VZN0xJNWxPMjFjUlBrVFhsM19GSFp1bEVVLW10Y3dHREZsLUR0MktJcmNnUlVrTHN0cjRLR2dOMFQ5aUh3ZThqRllSUVhkbzZ1RUpVQVNiRWlCQVZxQU1aeE54R2pHRnUxNGRHN1FseEpzTTRvajJadTFxRVNwZmlTcWZ5U3gwLURWSDh4VTludGdldHVrSFBCZQ?oc=5",
+   "title": "Budget 2027 : Canal+ dénonce «l'hostilité persistante» du gouvernement, qui veut relever sa TVA"
+  },
+  {
+   "cat": "fiscal",
+   "imp": 2,
+   "rule": true,
+   "sum": "Le gouvernement maintient dans le budget le projet de porter la TVA de 10% à 20% sur la télévision payante malgré les critiques. Le changement de taux impactera directement la facturation des abonnements concernés.",
+   "synth": "Concernés : Opérateurs de télévision payante et leurs abonnés.\nImpacts : Passage du taux de TVA de 10% à 20%.\nActions : Préparer la mise à jour des grilles tarifaires et des taux de TVA applicables.\nÀ vérifier : L'adoption définitive de l'article budgétaire.",
+   "date": "2026-12-14",
+   "src": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxPTHNyQnpHWDdyRUJXQ1BYSDBNQ25CZjAxTm14eUlHV1JtVy1BSHN4WmNmaTFIdHlIWGZ5R244TmVsQkFpeGZQQ25PdVpUOUR4TDdyVGJ4alpPMVctSEcyNFFqcVYwemZtQlFTLVpMelJIcnN0SmxfSlV1Zi1UckRVeDExenNNUWdtY2JyM21MTjhJX3NwTVFtR3lFb0NHQWYtODlWQmlOOUhwY3RTOUdBdGk1MUpsRUNUX25tcC1nWlgtbGJpV0o3VDRwU09SR2YwVHl3WkExTll3ZGVnNmpBZW8xRnZsNmNPZW5qWW0wamc5b0s2a0I4UE1aWEtsT055SWNDeVJKNmx2dHozcThQX0QxRnhJUDlNdkFKeGhyNmlfaVVFdnNaUDd3aTNsRDlBTXdOU0JwMkJpM0JhdXF3anM1T2p6cndGb3F2dGhXR1BCMnhJby1pLW9PZTB1Umt1bm1vbEFtdGdoRTFvZTZkVkl4TGV3cE9UNUpjamNTdFJUSVZHQW5YZGhTSmEwZ2s5NGJ3Xw?oc=5",
+   "title": "Sébastien Lecornu a maintenu la mesure dans le budget malgré son rejet par le Parlement: Canal+ dénonce \"l'hostilité persistante\" du gouvernement qui veut relever la TVA de 10 à 20% sur la télévision payante"
+  },
+  {
+   "cat": "rh",
+   "imp": 2,
+   "rule": false,
+   "sum": "Une décision récente en droit du travail précise que les droits de la défense du salarié sont respectés même si les pièces de l'enquête interne ne sont pas communiquées avant l'entretien préalable, dès lors qu'un recours judiciaire est possible. Cette jurisprudence sécurise la procédure de licenciement pour les employeurs.",
+   "synth": "Concernés : DRH, employeurs, conseils juridiques.\nImpacts : Assouplissement des formalités procédurales lors des enquêtes internes préalables aux sanctions.\nActions : Intégrer cette jurisprudence dans la gestion des dossiers disciplinaires.\nÀ vérifier : L'attendu complet de l'arrêt de la Cour de cassation.",
+   "date": "2026-12-14",
+   "src": "Ogletree Deakins France",
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNWmgxanVrREd2VGdjY0lvRFhyRU13TW1KaTZaWmJNWEtvZVR3Wjk2UU84bGNEb2N1bjU2ZGotQ0ttd3ZTWElkcGZuMnM3N1hhUWJRTUlDUkFVXzVyQVJFbXUzX1o1aFZPMHJTdHhDVWt6OUVwNklFeGRZa2tNdzlSWU8wUzVtaGxLckp5Vm1UNFQzUmQwYWthOFB1RHo3bWpMLWFwU1FsNDU3eHhlVHZVUDRLbnhGd3F3dW5uSWJFUXJjRm1DNmplTjJLdTB0WmVLNms5QXRFcFRjWXJrUGN2QUtxS01TSklvbm83el9OVTNWeWR0VFBidTRkTkxBOGhKQjJ1Qkt1OGNCT0lncFZWczJaTUgzVGE4czFoVVEwcEgwemIw?oc=5",
+   "title": "OD FLASH | Droit du travail : les droits de la défense du salarié sont respectés même en l’absence de communication des pièces de l’enquête interne avant l’entretien préalable, dès lors qu’il peut ensuite les contester devant le juge."
+  },
+  {
+   "cat": "rh",
+   "imp": 1,
+   "rule": false,
+   "sum": "Un homme politique remet sur la table le projet de contrat de travail unique. C'est un débat de fond sur le droit du travail qui n'a pas encore force de loi.",
+   "synth": "Concernés : Employeurs, syndicats, professionnels des RH.\nImpacts : Aucun impact immédiat, simple débat prospectif.\nActions : Suivre les prises de position sur l'évolution du contrat de travail.\nÀ vérifier : La viabilité politique et juridique d'une telle proposition.",
+   "date": "2026-12-14",
+   "src": "Les Echos",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNSGgzdGxzT01UUlF2RXhfbXg5MlkxNHBQcGlsVGlZRmtia0ZVZTBHcnpxOU9BYWtuTEd0R29uNFdnc054ZkdvTmlwbEJnUmhFTjV3dEpoMm1iemtUYjE4Mi1iSm5UODFfSlJEMzdRd3dpNUNDZDU4cENzSnFzUy1MNzNXU28wSWdvSGVVaE1fUkNHd2kzeV9IQ2d1MHBXeEUteGhkdUJ2QnZSVzFCMjBCQkkydGVyRUxHOHRIbktRWk43S2g0TEF1RW9IUWJvYkw0ZVB6MzF4NjFhSEFBOFpIV1dvTU9nYVJST0pXdXBNYXJpNEJtUzZERUxIYmVjdmEyZXFxQ2ZYN1ZCeTkwWDZkam1JeS03NjVnajRmUXpPZ0JEZFY1QlE?oc=5",
+   "title": "Contrat de travail unique : quand David Lisnard ressort des cartons un projet abandonné de Nicolas Sarkozy"
+  },
+  {
+   "cat": "rh",
+   "imp": 2,
+   "rule": false,
+   "sum": "Un salarié licencié pour faute grave après avoir critiqué son employeur a fait condamner l'entreprise en justice. Cette affaire rappelle la nécessité de motiver strictement les licenciements disciplinaires.",
+   "synth": "Concernés : DRH, employeurs.\nImpacts : Risque prud'homal en cas de requalification d'un licenciement pour faute grave.\nActions : Evaluer la proportionnalité des sanctions en cas de critique publique ou privée.\nÀ vérifier : Les faits exacts retenus par les juges pour prononcer la condamnation.",
+   "date": "2026-12-14",
+   "src": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOSHk2emFsdi1rd2RBTDRFUzhXR09aU1lodmpZUE52a21DTlJ6c0hCM0pORDBGTWtkQWwxamNiclZCRFFGd0VKMmhVamNGeFlsckVTaXpjSDlwVkRWeXZLczg1NFZWYXlpYlhBS21IaTdOTzBYU3RFUnZpNEhpM1lmRHFFb0FMNm5UamM2MWpWUlBlTjUtOTYzT1pSTzZWZlFXUS05VVh2M3VuOXNpYjBjdXV3ZHU3ZFBSUkR4UjNFRFdqb0NTSE9ZYXE1eDRJRkRZenREZHdPZGVHRzVyeTBOS2xPS040Z1BjTU9NLWQwQ2NlUUhtdEZtVU5yT2pSQmZFM19hWjBDSXRobFdHMlI5SmQ0Tzlkcm5PU3REb0dSb1FON1RQQnNiZmJCVXIwTkNNLS1IR05kSDExRVp4QkwyeWY5LUs?oc=5",
+   "title": "Un homme licencié pour faute grave après avoir mal parlé de son employeur : il saisit la justice et fait condamner l’entreprise - Ouest-France"
+  },
+  {
+   "cat": "social",
+   "imp": 1,
+   "rule": false,
+   "sum": "Un professionnel local se voit confier une responsabilité nationale liée à la Déclaration Sociale Nominative (DSN). Cela illustre l'évolution de la gouvernance de la DSN.",
+   "synth": "Concernés : Professionnels de la paie et de la DSN.\nImpacts : Évolution potentielle des interlocuteurs institutionnels.\nActions : Aucune action requise.\nÀ vérifier : Les annonces officielles du GIP-MDS.",
+   "date": "2026-12-13",
+   "src": "Actu.fr",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkhfRkNPR2Fuc3ZXTjV3WjFsODNqS1gxRXJGRjR2ei01cF91Tm9idUpOZklyOWNfZDZ5U2VpUWlHTlFOR1pBVjAxXzVldktGUTU4SkoxYnprTkl1R3dZMnJfM1pCSnI0UGlldV9QdjJobi1TbFg4TU5mZ2RpR3N2cDJDYTBJTmVrT1JCd0RQOFhzVHhKZzBTWE5WQUpsN2lpTW9fLWYwS3dSN3pUeGpuTUdXNVdtZ0lPX0hTWDhGUzNpUQ?oc=5",
+   "title": "Une nouvelle responsabilité nationale pour le directeur de DSN à Dieppe"
+  },
+  {
+   "cat": "rh",
+   "imp": 2,
+   "rule": false,
+   "sum": "L'article examine la question de la prise en charge du licenciement des salariés et du sort de leur contrat lors de la fin d'un bail commercial. C'est un point critique en matière de transfert d'entreprise ou de cessation d'activité.",
+   "synth": "Concernés : Bailleurs, preneurs à bail, employeurs, salariés.\nImpacts : Clarification des responsabilités en fin de bail commercial (application éventuelle de l'article L. 1224-1 du Code du travail).\nActions : Analyser les clauses du bail et la situation juridique du personnel concerné.\nÀ vérifier : La jurisprudence applicable au cas particulier de reprise du site.",
+   "date": "2026-12-13",
+   "src": "Reda KOHEN",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZG5MdlVCTWVXVzdWOWxmRmpFcUIyQjRIc2FjbXQ5NUVTZllKTXczc3o3dENodU81eWNTdVM3ekRJbUxJa2NZWVBJNWtYazlubkxzcEpuYVBaTHk2WGRVR2VDTE82Wjl3Y05kSnJtRG5NZ0lteU90V3h6cjFxaWdFU09ISEFZYUM1SHZDS0s1YWU5OW1DUkVfa0toLUhRdE1HZFlkZXVNa2ZxWDRJeXMyX3NR?oc=5",
+   "title": "Fin du bail commercial : qui paie le licenciement des salariés et le bailleur doit-il les reprendre"
+  },
   {
    "cat": "rh",
    "imp": 2,
@@ -22,6 +187,28 @@
    "src": "Selectra",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONE9GbmlHeWszV0pGQTBoc3VqcmlrQU53NzNYbTlWYVo4R0RHbXVKMGdoT3ZraFowLTZRZ3FxbjkxdkEycHZ3eU05RTdrcEI2LUJjZ0xUVlRhYkp0Q3BIYXAyVXlUb0daRG9MTXFhSVdQc0YteHB3Q0trNTdIVGNhYTI4QTl4VnJKWkpuODBPVDJ2b0pJbFBBRF9iZ3I?oc=5",
    "title": "Bulletin de paie : un nouveau modèle obligatoire dès le 1er janvier, ces lignes qui changent de place"
+  },
+  {
+   "cat": "compta",
+   "imp": 3,
+   "rule": true,
+   "sum": "L'échéance de la facturation électronique est rappelée pour les entreprises. Il convient de vérifier sa préparation face aux obligations légales.",
+   "synth": "Concernés : Toutes les entreprises assujetties à la TVA.\nImpacts : Obligation d'émission et de réception de factures électroniques.\nActions : Valider le choix de la Plateforme de Dématérialisation Partenaire (PDP).\nÀ vérifier : Le calendrier exact d'application selon la taille de l'entreprise.",
+   "date": "2026-12-11",
+   "src": "Les Echos Solutions",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSXlWejdKME9TM2F0S1NUMm5XV3pucmluV205eXZHeTZ1eUlXRTdhaFlWTVlUdmhqNkRjd2R5UjZ6U0RnNk9vUk10RzdOR0UxNFFiTFd1ZHpHeFljd0s1T1pwS2dtQWJrc0NYWkR1cld5dzR5bFBOSk5fOTRmclZwWVBfWXRVZmx4N3NBTFZ1aTE2RFlQYVBPTm00eTR5VjgtcVRpek5tUDVNWVBOLWFPRlU4S1VMQQ?oc=5",
+   "title": "Facturation électronique : êtes-vous réellement prêt pour le 1er septembre 2026 ?"
+  },
+  {
+   "cat": "rh",
+   "imp": 2,
+   "rule": false,
+   "sum": "Un rappel est fait sur les obligations de l'employeur concernant les informations et consultations obligatoires du CSE en 2026. Les entreprises doivent veiller au respect de ces prérogatives.",
+   "synth": "Concernés : Employeurs, représentants du personnel, DRH.\nImpacts : Sécurisation des procédures de consultation du CSE.\nActions : Vérifier la conformité des calendriers de consultation obligatoires.\nÀ vérifier : Les thématiques soumises à consultation selon l'effectif de l'entreprise.",
+   "date": "2026-12-11",
+   "src": "Éditions Tissot",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQNTJhMHNpRjR3dDNFX2t2VDhpRHBRTjhPQUl4WmF3TzVSdlgyRGIxQVFpRGJFbW1mSXk3QnZ2eHhQSi1sVnRqNTVEV3ZhY1dubGpqYUNRa09odTc4bzFIcWt3amc0NWlQakJWYTdnR09FYjZFUjFUa0o2eFM3ZWtWLVdZdFhhWktSTTJDT0NOblFQLUQxVFRRV3ltd2hQRWhZazl0aHlDYW5zZ0V3VERLNmhMMU0xNUx0aGxtdHF0LU1QcGRtUzVLUUN5cEpBWUdpcHlpbEpYZnh3V0dFa1NEeU1oVlJWd0tGN2h3bG43b1NJNG5PS0NEeUdPYUJnUQ?oc=5",
+   "title": "Informations et consultations obligatoires du CSE : retour sur les obligations de l’employeur en 2026"
   },
   {
    "cat": "social",
@@ -110,6 +297,17 @@
    "src": "AEF info",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNWxwOVE5QjJjS21LLUQ5RjNOS2RRYmJOOTVFR1RHcEE5THA2M2hkTTZHNWYxRXZfMWdlNjFpWk54ZFdaa3NURzdMTk1TUlprcVBiemhhSkRBYkh3bk53dTQxX19zSzhhejEzMC1MN2xhUmhEcERKZmNCSVJFa2lyY2xPX1VRUUVEVTdEMHl0NXBJRlN4VEVhWm5Td2dicVR2T3lLSk9fNkVRWmtfLWdxTGJfZl8yb245WmdOcXVxSHVKcDJ6NUF0QmgyMGI1NVAzOEIwVmRhX19nVnowZ0ljRVVDME1CaUZacElEZA?oc=5",
    "title": "Emploi, formation, code du travail... Le Medef Île-de-France auditionne les représentants des candidats à la présidentielle"
+  },
+  {
+   "cat": "compta",
+   "imp": 3,
+   "rule": true,
+   "sum": "La DGFiP annonce des discussions plus strictes avec les entreprises récalcitrantes à la facturation électronique début 2027. La conformité devient un enjeu de contrôle fiscal.",
+   "synth": "Concernés : Entreprises et cabinets comptables.\nImpacts : Risque accru de contrôles et de sanctions en cas de non-conformité.\nActions : Accélérer la mise en conformité des outils de facturation.\nÀ vérifier : Les modalités exactes des contrôles de l'administration fiscale.",
+   "date": "2026-12-10",
+   "src": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9WcDFiRUI1ZVpTRFhjVTBsdmpLcHBtQ2VzQTNQaVNFR2xDYW9rRWh5UEdKYi0xdzZBNFVMZ3JmSVg0d2gwendBSEVScXdmY2dMQ1FLcTJJaGJORnpZTXBDVlhB?oc=5",
+   "title": "Facturation électronique : discussions \"plus appuyées\" à venir avec les récalcitrants début 2027 (DGFIP)"
   },
   {
    "cat": "compta",
@@ -341,6 +539,17 @@
    "src": "www.ardeche.gouv.fr",
    "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQUEh0bHRHLWpseEhVSUE4LWFocHZaRlBscTA3ZElrYklXZXpCd3d0eEdnZHg3cXdmTmlObHQtX1VwY2N4Z3lkWW5vX05XSURxZWF6bkFNR2N5bDluc25naVVmRFVyNHFVNC1SVDFlcWJVTjlNUTNTWklYdXdVNWw4bzZOc2c4eV9MeTJkLWxxajZ1N0UxLWk5ZGl1NUdwRUZSZWx1ajg0c3B5c2RwWmNOdW9kQVlmSHJuckxvd2JwY2xGTTRjQjZQSjh1TnhhMGJPSDgxckdBY01OQ0NvcklrT0xvc2pUOEJsZU5RZWx0UVBlMDZwaE10MExkTzRYczVCNS1EdWlqMUcxcktWN2ZqLWgxLVBJQ3MyaFh6NkRmVjBYZ3FiaF8yMkJBckh3ZENoTmh1OHlPSHFMY1NLTl9ZZjA3QQ?oc=5",
    "title": "Guichet unique d'information employeurs recrutement des personnes étrangères en situation régulière"
+  },
+  {
+   "cat": "fiscal",
+   "imp": 3,
+   "rule": true,
+   "sum": "L'article rappelle l'urgence d'accomplir les dernières démarches et échéances fiscales avant la fin de l'année. Une vigilance particulière est requise pour les clôtures d'exercice.",
+   "synth": "Concernés : Entreprises et contribuables.\nImpacts : Respect des délais de déclaration et de paiement pour éviter les pénalités.\nActions : Faire le point sur les obligations fiscales de fin d'année.\nÀ vérifier : Le calendrier exact des échéances auprès du service des impôts des entreprises (SIE).",
+   "date": "2026-12-08",
+   "src": "Les Echos",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYjRCOXRJUl9HMEJxdF9Qb3RIcFp2VFVOd1dQdldZY1hQUDFTQjhHc2xadGVUMU1Bc2RlMld0MnR6UnJqM2FqN3RVY3lKRFVyTWoxRmxYVWRnb21ab1Y3RlpDb3hZeV9NamRlSkp1UHlndmhsVjZoMzVvZVo5TEtyTXd4QmhyVHZHLS0zTDZMUU1iV1RkNkRzc1BMVVdWWnZDSmRyOHBHSDFlcTNPUGlJRXhrRlE3cU1MTlp6RTRWMVZ6dTBkaFgyNUp5TFBaaVdzek1UbGtZNA?oc=5",
+   "title": "Impôts : les échéances fiscales et les démarches à effectuer d'urgence avant la fin de l'année"
   },
   {
    "cat": "fiscal",
