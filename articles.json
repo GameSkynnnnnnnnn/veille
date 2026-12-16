@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "articles": [
+  {
+   "cat": "social",
+   "imp": 1,
+   "rule": false,
+   "sum": "Analyse portant sur le niveau des prélèvements obligatoires, impôts et cotisations sociales sur les salaires en France. Le sujet aborde la proportion des prélèvements par rapport à la rémunération.",
+   "synth": "Concernés : Salariés et services paie.\nImpacts : Compréhension du coût du travail et des charges.\nActions : Information générale.\nÀ vérifier : Méthodologie de calcul de l'étude.",
+   "date": "2026-12-15",
+   "src": "Le Revenu",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUmNINEVfcnpMaDNFQ3VPOXB2djNNejJOMl93RXNsUzREVmhjQW5KS2lRNE52T3FmQ1NmaEJmcmxLSkdBQWZKMlVSalNqS295Vm50NUpleUlMZjVmb0VTSkEzVkljVlRqdW1BaUFUaDZKbkY2dzUwTFUzNjNQTzJpWU90a2tlSm44TnFZaEY5Y242dHN6YUxBM2pJQ1UxVEFBaVQweERhYWlDaElnOXRFbVFudGR5RFFmVjVDd1EwenMzYWVLRHBCdHI0VEN1Vzg5ODIwNUc0VldkMk5DeGVEbzJqTS1YZzd2R2VkODNRWUZyTkJDMF9xYzRn?oc=5",
+   "title": "Impôts et cotisations sociales : l’État prélève-t-il 50 % des salaires ?"
+  },
+  {
+   "cat": "rh",
+   "imp": 2,
+   "rule": true,
+   "sum": "Informations syndicales concernant le régime et les règles applicables aux ruptures conventionnelles pour l'année 2027. Un suivi des évolutions réglementaires est nécessaire pour les gestionnaires RH.",
+   "synth": "Concernés : DRH et gestionnaires de paie.\nImpacts : Évolution potentielle des conditions ou indemnités de rupture conventionnelle.\nActions : Veille sur les textes applicables en 2027.\nÀ vérifier : Publications officielles à venir.",
+   "date": "2026-12-15",
+   "src": "SE UNSA",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wTktvUE1oUFBWNnBKLWd4UUJMTnBTYjJhMi13OTI3d0tOSnVwY3J2ZnR3VlhLd2lxRy1VZm1xSHlBdkpTY01QLWdodkZ6S0pjNWQxSVRGbVh2dmIyeUZFNFcyWkl5cm9IbFdKOUhDT1ZNTWNHZXc?oc=5",
+   "title": "Rupture conventionnelle (année 2027)"
+  },
+  {
+   "cat": "rh",
+   "imp": 2,
+   "rule": true,
+   "sum": "Synthèse des 13 changements intervenus en 2026 en matière de droit du travail impactant les pratiques des ressources humaines. Les employeurs doivent s'assurer de la conformité de leurs procédures internes.",
+   "synth": "Concernés : Professionnels RH et employeurs.\nImpacts : Adaptation des processus internes aux nouveautés légales.\nActions : Passer en revue les 13 points recensés dans l'entreprise.\nÀ vérifier : Application effective dans les conventions collectives.",
+   "date": "2026-12-15",
+   "src": "Helloworkplace",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5STGtyNG15eDU4MzRNbXVzUUdwNWZ5eUZWanZIR05tSkVLMTR1OFVnODZQcFNpODJ6RXl6X2RXb0V3VGRpSHctYjZacFNlckY4V0NBaUNfckItcURBdmRPQzFjQVgyNHVzcHVPYXVoWEt2bHFidFE?oc=5",
+   "title": "Droit du travail : les 13 changements de 2026 qui impactent vos pratiques RH"
+  },
+  {
+   "cat": "rh",
+   "imp": 1,
+   "rule": false,
+   "sum": "Débat comparatif sur la longueur du Code du travail français par rapport au droit suisse. Le sujet aborde la complexité de la législation sociale française.",
+   "synth": "Concernés : DRH et juristes en droit social.\nImpacts : Aucun impact normatif immédiat.\nActions : Simple revue de presse.\nÀ vérifier : Source de l'étude comparative.",
+   "date": "2026-12-15",
+   "src": "Radio France",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdlJjUzBkTDFKenRSRUYwZHdfUUppRnJsSEFzaDhScXZ5eDc2QzBucGFjMVU1TG5Xb2M1RDVjZml4RDJOeHBMcDdsZklPUkw2dnlYUkNqTm9waXVpaFdHeDBvV0E3UExhRmEzZV9mUjdtMUMwcE5ZMDNMM29uMkEyOWRRamx2TVdqNlVYQ3JpeDVUMnc5aEZVTVU1a2VJaHVZTUdodWliVWcxWlBYcEx5U3d3?oc=5",
+   "title": "VRAI OU FAUX. Le Code du travail français est-il trop long par rapport au suisse, comme l'affirme David Lisnard ?"
+  },
+  {
+   "cat": "social",
+   "imp": 2,
+   "rule": true,
+   "sum": "Un projet vise à moderniser et renforcer le dispositif d'exonération de cotisations sociales patronales à Saint-Pierre-et-Miquelon. L'objectif est de soutenir l'emploi privé et la diversification économique de l'archipel.",
+   "synth": "Concernés : Employeurs à Saint-Pierre-et-Miquelon.\nImpacts : Modification potentielle des exonérations de charges sociales.\nActions : Suivre l'évolution du dispositif législatif.\nÀ vérifier : Textes officiels d'application.",
+   "date": "2026-12-14",
+   "src": "Assemblée nationale",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOelNsTmdBMEdjX2hyTHRTaURsbDNwZGNNd3dFVm0tdGNTWkVHSmhzelJ5LV9oVXZqSUl2TkVyQnBLcUJkUG5ZdzdxLTZBOHY3QUpYYkRxVnNOY1pPbWx3VmNIQUc1QmtuWkFFYVZjUldoRmJ0LTZFWXhQbW41U21hMXRDRnVfZC1CWHVacUtFbmxDRWQ3RmZtc3FRLU1iaE5JczgwTzd3cldWM0djNF96STVIQ3V0Y2dFZjNMOXpwbWRjOUdOUkRtZms2YUQyQm13aER3eUpxOWtfZHYyRGlqM2F4dkI2UFU2Y2dNRkpKcUM4ZmNrZlE?oc=5",
+   "title": "Moderniser et renforcer le dispositif d’exonération de cotisations sociales patronales applicable à Saint-Pierre-et Miquelon afin de soutenir l’emploi privé et la diversification économique de l’archipel"
+  },
+  {
+   "cat": "compta",
+   "imp": 3,
+   "rule": true,
+   "sum": "Le réseau Cerfrance accompagne et prépare activement les très petites entreprises (TPE) à l'échéance de la facturation électronique pour 2027. Un accompagnement comptable est mis en place pour anticiper cette transition.",
+   "synth": "Concernés : TPE et cabinets comptables.\nImpacts : Anticipation des obligations de facturation électronique.\nActions : Contacter son cabinet pour préparer la transition technique.\nÀ vérifier : Modalités d'accompagnement proposées.",
+   "date": "2026-12-14",
+   "src": "Compta Online",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kSXpEdUdabWJsOHozQVJ5WThta2w1ZjdqRjJ5TlZ2ZExKTDNGdHRfaS1Rb2NISElkOTZpemRFZjhQNGZRSkRZcXlYV0NFSnBNWUF5cTBWTG9wR3FlOFZHcTJOZWN1aFVBRXA1SHNGdnhYUVpjZ3c?oc=5",
+   "title": "Facturation électronique : Cerfrance prépare les TPE à 2027"
+  },
+  {
+   "cat": "rh",
+   "imp": 3,
+   "rule": true,
+   "sum": "Préparation des règles et dispositifs relatifs aux aides à l'apprentissage pour l'année 2027. Les employeurs d'apprentis doivent surveiller l'évolution des conditions de financement et primes associées.",
+   "synth": "Concernés : Employeurs d'apprentis et services paie.\nImpacts : Modification potentielle des montants ou critères d'attribution des aides.\nActions : Anticiper l'impact sur les budgets de formation et de recrutement.\nÀ vérifier : Décrets d'application pour 2027.",
+   "date": "2026-12-14",
+   "src": "Éditions Tissot",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc3IzaHc3TDJrR250VlJwSUxGQjJvNkl1enFoeUFObWxIcmxhNmd6RzJZRG1JNzNDTGxNSHM3a0dIUkxkRWdTNDJndUtodUdiM0ZpX3VfbW9PVkw3ZHFfdXc3bUVFX0dZTHJZQmxkOVl6WGRwM2NYUTZ3eDhmTC1JMW95OFhLTWE2VUV3RDAzMmg4cWd3eHJqajNuT3FsUzE5ZVN3Mg?oc=5",
+   "title": "Aide à l’apprentissage 2027 : ce qui se prépare"
+  },
+  {
+   "cat": "societes",
+   "imp": 1,
+   "rule": false,
+   "sum": "Lancement d'un guichet unique par Elia Pay pour accompagner les futurs entrepreneurs dans la création d'une agence de voyages. Concerne la création d'entreprise et l'accompagnement des créateurs.",
+   "synth": "Concernés : Futurs créateurs d'agences de voyages.\nImpacts : Facilitation des démarches de création de structure.\nActions : Examiner l'offre d'accompagnement proposée.\nÀ vérifier : Conditions de service de la plateforme.",
+   "date": "2026-12-14",
+   "src": "infostourisme.com",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQkhiRGN0eFdLbEdXLVlCamtvdlNLSlBTZjhycUlmVDVHbFRxaUo4YjBCLWZNaklhY0RvQjQtQ2ROd1hYZS13ZXZ2bFhjUFBLdkw0ZGF0Ykw5WlZleTg3VDgzZUZCNVVxQk1jQ1BiMXFvdDM0cjBPQUZtaC1JUllvS3hhRzJrc2tLV1JHb3JB?oc=5",
+   "title": "Créer une agence de voyages : Elia Pay lance son guichet unique pour accompagner les futurs entrepreneurs"
+  },
   {
    "cat": "social",
    "imp": 2,
@@ -148,6 +236,28 @@
    "cat": "social",
    "imp": 1,
    "rule": false,
+   "sum": "Comparatif européen sur le chômage, les cotisations et les allocations dans plusieurs pays d'Europe. L'étude met en perspective les prélèvements et les durées d'indemnisation.",
+   "synth": "Concernés : Professionnels des ressources humaines et observateurs sociaux.\nImpacts : Comparaison internationale des charges et prestations.\nActions : Lecture documentaire.\nÀ vérifier : Données chiffrées selon les pays.",
+   "date": "2026-12-13",
+   "src": "JeChange",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdHUydHpmNll1VHpTZDk5VEJ3dnVpc2E5WmdzSDVSNmJFTzRjLWNsdHN1RUJGZnhCRG8xQ0JySlVfRFRibXdCa3llMVBqZ2hoak5EaFk0NWZXYnQzSzlqdHZydlBRNHRxQlFrSDVhVDVFOElBRVlLVXNwdDhZckZCbUhKYXVYSzdRUl9Nc3VWamV2TWdVdUUtcm1XWXctOTZaanRKQnA4RURIVGVpaFBVanhfNFJuMXFqamZrZWM5dWo1bkl5UWdxei1JWHg?oc=5",
+   "title": "Chômage, cotisations, allocation : ce que paie un salarié et ce qu'il touche dans 8 pays d'Europe, de 6 à 27 mois d'indemnisation"
+  },
+  {
+   "cat": "fiscal",
+   "imp": 3,
+   "rule": true,
+   "sum": "Rappel concernant le plafonnement de la Contribution Économique Territoriale (CET comprenant la CFE et la CVAE) pour l'année 2025. La date limite pour effectuer les démarches est fixée au 31 décembre 2026.",
+   "synth": "Concernés : Entreprises redevables de la CFE et de la CVAE.\nImpacts : Respect de la date limite pour déposer les demandes de plafonnement.\nActions : Transmettre les demandes avant le 31 décembre 2026.\nÀ vérifier : Formulaires et justificatifs fiscaux requis.",
+   "date": "2026-12-13",
+   "src": "LégiFiscal",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPakMteEY3Zl9XZEdySTNrZ1ZsbFJDREdaN0hlRl9GVDhfOHc1blBoVjJWZ2pPNk82a1MyNEwyb3JvLTdLYlFYLThfd2t2V1pBR0FudXBmNnF3Y3U1Qk45OU45SHRfSDFLRDRXWkMyOHBuVGZ4N09lVXRQS1N5U29NZTlUbExscU9OY0gyWXk2LWp0UFd5djFLdXFfLUpUaFc3V1FJbXNfOU1ld1RjaDhWRg?oc=5",
+   "title": "Plafonnement CET (CFE et CVAE) 2025 : date limite du 31 décembre 2026"
+  },
+  {
+   "cat": "social",
+   "imp": 1,
+   "rule": false,
    "sum": "Un professionnel local se voit confier une responsabilité nationale liée à la Déclaration Sociale Nominative (DSN). Cela illustre l'évolution de la gouvernance de la DSN.",
    "synth": "Concernés : Professionnels de la paie et de la DSN.\nImpacts : Évolution potentielle des interlocuteurs institutionnels.\nActions : Aucune action requise.\nÀ vérifier : Les annonces officielles du GIP-MDS.",
    "date": "2026-12-13",
@@ -176,6 +286,17 @@
    "src": "Le Moniteur des pharmacies",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTjM2UlRQQmxQcGZWWmMxTVJEdVNBOE44dWdSYTFUVFNocDRCZkJpcTJKYVNZY3h5Rk8zX2c3eXRQWWJXLU82NFVURGE1RHo2dGZqeWM1RU9jUHBQN0M5SDZnMHNSQ1IzWUVfUG9JbGM3bGlubkhtQ1NsdU5kM1JZN195M3djWDV6M1UzaVQ3UUlhSmRfQXd1dlRuTE1jSEF3TWhpR3BvOXBLMm5PWEUzWHhHR2FZMl9VY3lENndnUm1veUNRZ1BMSlM0YjZONi1NTGpUQg?oc=5",
    "title": "Proposer une rupture conventionnelle pendant un arrêt maladie n’est pas interdit !"
+  },
+  {
+   "cat": "compta",
+   "imp": 1,
+   "rule": false,
+   "sum": "Portrait retraçant le parcours d'un futur expert-comptable entre Nouméa et Douala. L'article illustre la mobilité et la formation dans la profession comptable.",
+   "synth": "Concernés : Étudiants et professionnels de la comptabilité.\nImpacts : Aucun impact réglementaire direct.\nActions : Information métier.\nÀ vérifier : Néant.",
+   "date": "2026-12-12",
+   "src": "Le Figaro Etudiant",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVWY2T2JmR0FpX3VOSVV5NXplTXlaTWR1eEV0aTRoSUpFOVBqcE84UEw0d3ZoOXluM0NSaTFiWC13UTcwN21ZaGg2X1dhTkhpcFBmNDdwNTlPTjhIamV0OFBZalR6YXpBRVhjbU5Ma095ZjNzeWt3Yl9kREgweVpjeHFEVjdjYW11TVJVWGhYNlBGZFRWVUpOVVRIclFVcDQ3d2EwSHNOaGRHN01ZUlVNMHR3?oc=5",
+   "title": "De Nouméa à Douala : le parcours d’un futur expert-comptable"
   },
   {
    "cat": "social",
@@ -297,6 +418,39 @@
    "src": "AEF info",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNWxwOVE5QjJjS21LLUQ5RjNOS2RRYmJOOTVFR1RHcEE5THA2M2hkTTZHNWYxRXZfMWdlNjFpWk54ZFdaa3NURzdMTk1TUlprcVBiemhhSkRBYkh3bk53dTQxX19zSzhhejEzMC1MN2xhUmhEcERKZmNCSVJFa2lyY2xPX1VRUUVEVTdEMHl0NXBJRlN4VEVhWm5Td2dicVR2T3lLSk9fNkVRWmtfLWdxTGJfZl8yb245WmdOcXVxSHVKcDJ6NUF0QmgyMGI1NVAzOEIwVmRhX19nVnowZ0ljRVVDME1CaUZacElEZA?oc=5",
    "title": "Emploi, formation, code du travail... Le Medef Île-de-France auditionne les représentants des candidats à la présidentielle"
+  },
+  {
+   "cat": "social",
+   "imp": 1,
+   "rule": false,
+   "sum": "Les entreprises doivent prêter attention aux attentes de la société pour préserver leur réputation, leurs ventes et leurs talents. Le silence des employeurs sur ces sujets comporte des risques de gestion des ressources humaines.",
+   "synth": "Concernés : Directions des ressources humaines et dirigeants.\nImpacts : Nécessité d'intégrer les attentes sociétales dans la marque employeur.\nActions : Réfléchir à la communication interne et externe.\nÀ vérifier : Stratégie RSE de l'entreprise.",
+   "date": "2026-12-10",
+   "src": "Les Echos",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPdUNyc2dvY0RFR1kyVUt1OGMtTnBfX2k1dDRtZGVyc0VROEU5WlM1LW5uNzV1YURiS3pRS3kxZFFYcHVzM2JfZnRxczFJOUdzdWVWVzBRTjVGc0VVTHAzUVY1Vlh4UHR1YTQxOUx4S3F5Y05RcTZmWTZnaTZ0TWpKT0t6Q1hscHoxc3RYOEZNMmN5MEZBczNIU3NIUzFFQ1AyLWtiejhoN3BHWWZQWWVLYXdnNEhpc1dQcG9ZWGgyQnNOc1IxTTB6b0NIWTlZOHZIMTNqdkk2TGdFQ2o1b0s3TGF6VFNlcTRPaUFZdUVpektJaTh6bW5DUTIwUE1OUTZHZjZCMHA1SjhUZzZTcmNnRzhyRVFMM2J6NmYtbTE0M1UzRnd5OXc?oc=5",
+   "title": "« Le silence se paie en réputation, en ventes et en talents » : pourquoi les entreprises ne peuvent plus ignorer les attentes de la société"
+  },
+  {
+   "cat": "compta",
+   "imp": 3,
+   "rule": true,
+   "sum": "Rappel sur les obligations relatives à la facture électronique pour se préparer aux échéances fixées en 2026. Les entreprises doivent adapter leurs processus de comptabilité et de facturation.",
+   "synth": "Concernés : Toutes les entreprises assujetties à la TVA.\nImpacts : Obligation de mise en conformité des logiciels et processus de facturation.\nActions : Vérifier la préparation des outils de facturation électronique.\nÀ vérifier : Calendrier officiel et modalités techniques.",
+   "date": "2026-12-10",
+   "src": "Generali",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVWdNNnJsZlZfcmdUY0tDNVI4SGdlWUFhUkYxUTJXMVQ3UER6dWRLMXJHMEl5THRQTUdjRi14aEdqV05nZGRFM1NnWUw3SHVYRGI3ZThld251UDNCMFl5S0R6NkZMQ1FXc2VEUk5mSTJsR1A3X2NMbmpKZkRaZWVDVkRn?oc=5",
+   "title": "Facture électronique: vos obligations pour être prêt en 2026 ?"
+  },
+  {
+   "cat": "societes",
+   "imp": 2,
+   "rule": true,
+   "sum": "Changements pour les entreprises calédoniennes avec la fin du Ridet, l'instauration du droit à l'erreur et la mise en place d'un guichet unique. Ces mesures modifient l'environnement juridique et administratif local.",
+   "synth": "Concernés : Entreprises implantées en Nouvelle-Calédonie.\nImpacts : Modification des formalités d'immatriculation et de gestion administrative.\nActions : Se renseigner sur les nouvelles procédures du guichet unique.\nÀ vérifier : Textes réglementaires locaux.",
+   "date": "2026-12-10",
+   "src": "Outre-mer La 1ère",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZzQ2Tm9BS0JrSWl6cHkzX0l1aTNsVXRUM1hJb3BSWGZHMGRtcE9oNXBvNXUzaFZGU3l2QzVORHJNbEMzNm1vR0NiUl9SMENJREdMam9EZXBVQkk5ZFAycGNndHJWdExtOWprbzlFN2hQOTFmbGI1amtOWl9ETXJ1V3NFQ1FIRmRYeTdScE5ycHlTamxNdEloLXZEUFdhODhaSnNxZnc4VURsUHZqREx6YzZKeFd6ZVFBUlk2Z1V5WDBMdFFlaUw2cnpoZGhUNHc4LVRUSkdRYllPdHRHbjc0bFpaeDNNRjBjQnZaRjFR?oc=5",
+   "title": "Fin du Ridet, droit à l’erreur, guichet unique : ce qui va changer pour les entreprises calédoniennes - Outre-mer La 1ère"
   },
   {
    "cat": "compta",
