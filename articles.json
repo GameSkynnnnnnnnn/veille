@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "articles": [
+  {
+   "cat": "social",
+   "imp": 2,
+   "rule": false,
+   "sum": "La gestion des rappels de salaire est simplifiée par l'utilisation d'un bulletin de paie rectificatif unique. Cette modalité permet de régulariser la situation administrative et salariale.",
+   "synth": "Concernés : Les services paie et les employeurs effectuant des régularisations salariales.\nImpacts : Simplification des processus de correction des bulletins de paie antérieurs.\nActions : Appliquer la règle du bulletin rectificatif unique en cas de rappel de salaire.\nÀ vérifier : Consulter la doctrine juridique de référence mentionnée par la source.",
+   "date": "2026-12-17",
+   "src": "Éditions Francis Lefebvre",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc1JlbFI4eFFDNlYwQmhnN2d4OUxFTFNzODZhWDk4LXRSdmhfODROWV9Qb056Tl9aTk0yc2V6LUtEcFE5N3d0UDRoNXRQa2lvUDZTNHhELTRuUXpKbHZaX3JySVVzOHlrRnd0eHc2WnVySHBZQU9qYzNNc1hqX0Z3SlFLQlFRY3gwRktiV3N0MlNHQmttdGduRmo4SE5TOEh2TXlsRDYyTW03Rmx5UkdQckJVMGR4VFJGcXJ0cWpR?oc=5",
+   "title": "Rappels de salaire : un seul bulletin de paie rectificatif suffit"
+  },
+  {
+   "cat": "compta",
+   "imp": 2,
+   "rule": false,
+   "sum": "Un point d'étape est réalisé sur la mise en œuvre de la facturation électronique trois mois après son lancement. L'état d'avancement des entreprises est analysé.",
+   "synth": "Concernés : Toutes les entreprises assujmises à la TVA en France.\nImpacts : Visibilité sur l'état de préparation général du tissu économique.\nActions : Vérifier la conformité des outils de facturation de l'entreprise.\nÀ vérifier : S'assurer du respect du calendrier légal en vigueur.",
+   "date": "2026-12-17",
+   "src": "L'Essentiel de l'Éco",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaG1DbzZZZGhIWGpJRFB5bG9KVzdhdWxmazNSbFdZYXhFY0ZwU1BDOHBQOGVFVW51T0xfUElmbmdNVlVQcG5NOE1CdnNWbFc4ZWpjUF9wWWhCOTRleHVUSGE3R3diYmZVTDE1X1QxXzZCYlJsUDVUOFoyWVlsVWtNWlBhNnhubmY0NUE1X0FUX3RTVVpvZzZGS0VwWmFtZ3FRZTNrTA?oc=5",
+   "title": "Facturation électronique : trois mois après, où en sont les entreprises ?"
+  },
+  {
+   "cat": "compta",
+   "imp": 2,
+   "rule": false,
+   "sum": "Une proportion significative, évaluée à 87 %, des entreprises est engagée dans le processus de facturation électronique. Ce chiffre témoigne de l'appropriation du dispositif.",
+   "synth": "Concernés : Les PME et dirigeants d'entreprises.\nImpacts : Indicateur positif de transition numérique des entreprises.\nActions : S'assurer que votre structure fait partie des entités engagées.\nÀ vérifier : Le détail de l'étude menée sur l'adoption de la facturation électronique.",
+   "date": "2026-12-17",
+   "src": "Beaboss.fr le site des dirigeants de petites et moyennes entreprises",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ1A3d3ZVeTc2U1RiQ19kM1ViX0dqaV9DdWZ5eFlyVlZEcXROOFBKVnd5VGpwWFNfNTdsaUpjZnFaX3V0SXVKZ25nMDUyMHpDMVplVDJwUUtsMHlhN3MxZGthWkM2WTVQWWpYN3hhR3dsSTlpUlVuaWpQOHRhTEZ1UXQzUHdWTDNTdERmUG5YM3FqRV9WeGt0V2p0Qlk4WndFbDI0dUdLbTc4bnNL0gGyAUFVX3lxTE51Yy1EeE4ySjZEMEVpVjRhbldwbkpDbDBpS19MYmlSNDRydGllSFRZT19HQnNBLWZRd3FEVVhKLWVsOEZVQ2xkRjI4NGZoYmJONXdTY00xV0puUkpzeS1yYTQ1RzlQRmxfZkg2YkpRMVVMLVUtSXN3M0Y2SU1sSGo5NHdkU0o0MGI2ZTdYbGl0N01zbldiTVUxdG5ESTd2YUYxQ2hUMXlua1JVUElDTEN4Q0E?oc=5",
+   "title": "Facturation électronique : 87 % des entreprises engagées"
+  },
+  {
+   "cat": "compta",
+   "imp": 3,
+   "rule": false,
+   "sum": "Des éditeurs de logiciels facturent la mise en conformité liée à la facturation électronique. Les entreprises peuvent s'interroger sur leurs droits et exigences face à ces pratiques.",
+   "synth": "Concernés : Les entreprises utilisatrices de logiciels de gestion et de facturation.\nImpacts : Coûts supplémentaires imprévus liés à la mise en conformité logicielle.\nActions : Analyser les contrats de maintenance et conditions générales de vente des éditeurs.\nÀ vérifier : La légitimité et la justification contractuelle de la facturation de ces mises à jour.",
+   "date": "2026-12-17",
+   "src": "Reda KOHEN",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV2doTlpNRVNkSmx1V0Y1ZmdFYXJrU0d6R1VPZ2YwMkMxN2lnamNpSmk2VldlUlZTb3BMRGFZVTR2bENPOFlETmVDSmgzcy1TZHpiUWh0alhwQW1tcFZ6QkdTXzVkc0ZVMHZ2LWtqT0NITGU2UTRtWGstaGNBdkJRMG9kcDlhaTRYUXZGNlZGd19JckxaTzdueXFXcnYyRVZ0YVJMeHFacm14TmM1c2pNZHBaaGY?oc=5",
+   "title": "Facturation électronique : votre éditeur de logiciel fait payer la mise en conformité, que pouvez-vous exiger"
+  },
+  {
+   "cat": "fiscal",
+   "imp": 1,
+   "rule": false,
+   "sum": "Une analyse met en lumière l'ampleur du manque à gagner de TVA pour les États européens, évalué à des milliards d'euros.",
+   "synth": "Concernés : Les directions fiscales et comptables.\nImpacts : Renforcement potentiel des contrôles fiscaux sur la TVA à l'échelle européenne.\nActions : Maintenir une vigilance accrue sur les déclarations et la conformité de TVA.\nÀ vérifier : Les évolutions réglementaires européennes en matière de lutte contre la fraude.",
+   "date": "2026-12-17",
+   "src": "JDN",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNHNPeFppbm5kT0w4NUU1dndzbVlhdE4wb0t6U3ROT0RNMzF5d1dGX2JJWWJfVEdCQ2c0OC0tTWM4ZUpzblAwLU0tbXlKd01EMjRHOG1FSXMyYm43X0FLTTdCUFdNM1FPcEpqdmJxVlZfUVB4MHhOTU9kTTFBQ2hPS1EtSjFRbHZHVmlKcFFGbkJDd1dlcXhNU0ZjMVg2NzQwWENnUDQ0OWJ1dXNrOE1ZaDI1UVpKdHFqelRmVFR4ZGg3Zw?oc=5",
+   "title": "Pourquoi les Etats européens perdent 125 milliards d'euros de TVA chaque année"
+  },
+  {
+   "cat": "fiscal",
+   "imp": 2,
+   "rule": true,
+   "sum": "La Capeb formule des propositions au Parlement incluant une baisse de la TVA et la rénovation par étapes. Ces mesures ciblent la relance de l'artisanat du bâtiment.",
+   "synth": "Concernés : Les entreprises du secteur du bâtiment et de l'artisanat.\nImpacts : Évolution potentielle des taux de TVA applicables aux travaux de rénovation.\nActions : Suivre les débats parlementaires sur le projet de loi.\nÀ vérifier : L'adoption effective de ces propositions dans les textes fiscaux.",
+   "date": "2026-12-17",
+   "src": "Le Moniteur",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQVGN2WjFVQnZuUEprZkRua3l2X0xYRm9teXJSY3R3Z3FyWEVvRTJ4ODhJcjZFeEZKU2dRT0NIUnhjSHhRalhoQmZjQWhydUltNWk0S1ZldzE4SVIyRVoxcUsyRk43Q3lWZnVxVWRrdHRYQ29qc2NOV1VUdEVOUnl0Zk9rQzNTeDg3QUtoVzBmLVdTaTByUUtPMU1DakFNYzR1VFdqN0xmd1luUkJYVk9PbXNlYUlSRzF5d0FKVzB4Z0w0NThPdkkwc0tPdmZYcmM3SGlOSDl2WE4xa3ZUTjRESE1TTlQwb1JvdDVmVEJBeUhzVUdKaEkyX1lTaEJQYXBvc0puWVJmV2JmaXZzUDlVZ1B3?oc=5",
+   "title": "Baisse de la TVA, rénovation par étapes, GME... La Capeb veut faire sa loi au Parlement pour relancer l’artisanat du bâtiment"
+  },
+  {
+   "cat": "fiscal",
+   "imp": 2,
+   "rule": true,
+   "sum": "Le dispositif d'aide aux entreprises 'France Ruralités Revitalisation' en Guyane fait l'objet d'un retrait du projet de loi de finances.",
+   "synth": "Concernés : Les entreprises implantées en Guyane bénéficiant du dispositif.\nImpacts : Perte potentielle d'exonérations ou d'avantages fiscaux spécifiques.\nActions : Analyser l'impact sur le budget et la fiscalité de l'exercice à venir.\nÀ vérifier : Le sort définitif de cette mesure dans le texte final promulgué.",
+   "date": "2026-12-16",
+   "src": "franceguyane.fr",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOVjVhQUthY1ozamN1UlFrUmJ6Z0dDSWk4ZUtTRXIyUHV3MFppcW04RVhOUjlVTXd1T2FwRENRNm5vUElscy1qa094ZTBwb1VwRGwxMlBzNXZPMXFVR0xHOVRDZkJITWgwajVLOFdzdHlEaFZ2LW5QV29vSmpzQjY1VnFqTHhGUlpKNDk5cnpJRGtNbHNJbXdHMFZSLXc5R1pEaDJLU0lhQmdNMEZoQURINW9PaXpfNlJRMGdqZ1I1Rko1VGhWcVlHVlVFak9EWnBzYnAzUFhUVThJU0RtQ3JpbzNwdXE5TmdzN0ZvN3pRTlppQVdZeHZ4SHdZcDBVSk82MnV3SWRweGpaT3hqekxpME1DYw?oc=5",
+   "title": "France Ruralités Revitalisation : une mesure d'aide aux entreprises de Guyane disparaît du projet de loi de finances"
+  },
+  {
+   "cat": "social",
+   "imp": 3,
+   "rule": true,
+   "sum": "Le budget envisage des modifications sur le régime fiscal et social des indemnités de licenciement et de rupture conventionnelle perçues.",
+   "synth": "Concernés : Les employeurs, services RH et salariés concernés par des ruptures de contrat.\nImpacts : Modification potentielle du coût des ruptures conventionnelles et des indemnités de licenciement.\nActions : Anticiper l'impact de ces modifications sur les provisionnements et les bulletins de paie.\nÀ vérifier : Le texte définitif voté dans la loi de finances ou de financement de la sécurité sociale.",
+   "date": "2026-12-16",
+   "src": "Le Figaro",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPSFhiUkhLVldXNVZPZGNtbm4zQXE5Yi1hUlpNekU1ZFdiSTZicXFreldhZ1lLcmowWVZtbTZPV1ozSlJqOHJBMTRMLWx2anVMa05fVEpBQUlMVzdGZTh2ZFpPcWFTUkFvWlMtMGtvZ0JsU2xPUk1RNFpnZ2lNV2pPby1tb2l1UEdicGRKdzl1OUl5U1pwa2VLWENuaHhDMzZHWmpxS3VLeFlkVmNvaHdGYW5nQjBuUFNPVnIzam5wNVg1TnBuU29mMEVaTG1IYWhRU0FNWVJhVzFBM1I1VmE2Rmp3aVlyUDU3cDRRQ0RYbFN6Z2VRZUlqMjVRSFJjeWVTREE?oc=5",
+   "title": "Budget 2027 : ce que vous pourriez payer en plus sur les indemnités de licenciement et de rupture conventionnelle perçues en 2026"
+  },
   {
    "cat": "rh",
    "imp": 1,
@@ -154,6 +242,39 @@
    "src": "Radio France",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdlJjUzBkTDFKenRSRUYwZHdfUUppRnJsSEFzaDhScXZ5eDc2QzBucGFjMVU1TG5Xb2M1RDVjZml4RDJOeHBMcDdsZklPUkw2dnlYUkNqTm9waXVpaFdHeDBvV0E3UExhRmEzZV9mUjdtMUMwcE5ZMDNMM29uMkEyOWRRamx2TVdqNlVYQ3JpeDVUMnc5aEZVTVU1a2VJaHVZTUdodWliVWcxWlBYcEx5U3d3?oc=5",
    "title": "VRAI OU FAUX. Le Code du travail français est-il trop long par rapport au suisse, comme l'affirme David Lisnard ?"
+  },
+  {
+   "cat": "social",
+   "imp": 2,
+   "rule": false,
+   "sum": "Les micro-entrepreneurs se voient appliquer une limite de paiement des cotisations Urssaf par carte bancaire. Ce plafond est fixé à 1 000 euros.",
+   "synth": "Concernés : Les micro-entrepreneurs soumis au paiement de l'Urssaf.\nImpacts : Impossibilité d'utiliser la carte bancaire au-delà du seuil pour régler ses cotisations.\nActions : Privilégier un autre mode de paiement (prélèvement, virement) pour les montants supérieurs.\nÀ vérifier : Confirmer les modalités exactes et les seuils applicables auprès des services de l'Urssaf.",
+   "date": "2026-12-14",
+   "src": "Entreprendre Service Public",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aWEVaZnExalp5NVFiYWxHVU4wSlRieDJHY0drekxoODd6NnE0QmNtYlpESE9EbzlEM1g0T0h3T29mc2hOMUI2NlJlSEU5cDlmcW1vNzhweGFBVG40N0xlN3VRUy0xSzl1Nlk1OXR3?oc=5",
+   "title": "Les micro-entrepreneurs ne peuvent pas payer l’Urssaf par carte bancaire au-delà de 1 000 euros"
+  },
+  {
+   "cat": "social",
+   "imp": 1,
+   "rule": true,
+   "sum": "Un dispositif législatif vise à moderniser et renforcer l'exonération de cotisations sociales patronales à Saint-Pierre-et-Miquelon. L'objectif est de soutenir l'emploi privé et la diversification économique locale.",
+   "synth": "Concernés : Les employeurs du secteur privé à Saint-Pierre-et-Miquelon.\nImpacts : Évolution potentielle des allègements de charges patronales sur la zone.\nActions : Suivre l'adoption définitive du texte législatif au Parlement.\nÀ vérifier : Consulter le détail des décrets d'application une fois le dispositif voté.",
+   "date": "2026-12-14",
+   "src": "Assemblée nationale",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOelNsTmdBMEdjX2hyTHRTaURsbDNwZGNNd3dFVm0tdGNTWkVHSmhzelJ5LV9oVXZqSUl2TkVyQnBLcUJkUG5ZdzdxLTZBOHY3QUpYYkRxVnNOY1pPbWx3VmNIQUc1QmtuWkFFYVZjUldoRmJ0LTZFWXhQbW41U21hMXRDRnVfZC1CWHVacUtFbmxDRWQ3RmZtc3FRLU1iaE5JczgwTzd3cldWM0djNF96STVIQ3V0Y2dFZjNMOXpwbWRjOUdOUkRtZms2YUQyQm13aER3eUpxOWtfZHYyRGlqM2F4dkI2UFU2Y2dNRkpKcUM4ZmNrZlE?oc=5",
+   "title": "Moderniser et renforcer le dispositif d’exonération de cotisations sociales patronales applicable à Saint-Pierre-et Miquelon afin de soutenir l’emploi privé et la diversification économique de l’archipel - Dossiers législatifs - 17e législature"
+  },
+  {
+   "cat": "compta",
+   "imp": 3,
+   "rule": false,
+   "sum": "Un acteur du marché prépare les directeurs administratifs et financiers (DAF) à la fin de la période de tolérance concernant la facturation électronique.",
+   "synth": "Concernés : Les DAF, comptables et services administratifs.\nImpacts : Fin prochaine des tolérances administratives et exigence de conformité stricte.\nActions : Accélérer la transition et valider les process de facturation électronique.\nÀ vérifier : Les dates exactes de fin de tolérance auprès de l'administration fiscale.",
+   "date": "2026-12-14",
+   "src": "Daf-Mag.fr",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORnZvanhEb1JEODY5SGR3eHl3dEpqOC1zSDhqR2lLNTY3ck9DTEUxZlVRU0J1cFlSOTdqbW5WWW9lNEJRaWJncnBuTk1IZVhGVVpQUmJSS01DYWlsMngzb0l4eXpSYVgxazV2ZFV0VUlxZGszZG9DSk9TbkxEalVPWkRGUHNGdXZVTGFTa0tMa04tU01HMkdGeEFOT1ZVbkFzWF81YlRSclRiZzg?oc=5",
+   "title": "Facturation électronique : Comarch prépare les DAF à la fin de la tolérance - Daf-Mag.fr"
   },
   {
    "cat": "fiscal",
@@ -453,6 +574,17 @@
    "title": "Proposer une rupture conventionnelle pendant un arrêt maladie n’est pas interdit !"
   },
   {
+   "cat": "societes",
+   "imp": 1,
+   "rule": false,
+   "sum": "L'installation et la transmission agricole sont impactées par la mise en place d'un guichet unique France Services Agriculture en Bretagne.",
+   "synth": "Concernés : Les exploitants agricoles et professionnels du chiffre en Bretagne.\nImpacts : Simplification des démarches de création, reprise et transmission d'exploitations.\nActions : Se rapprocher du nouveau guichet pour les dossiers en cours.\nÀ vérifier : Les modalités pratiques de fonctionnement du dispositif régional.",
+   "date": "2026-12-12",
+   "src": "Actu.fr",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZmxsM0VieEQyRzR0TTJzRkxDSGhlMURnNGN3MEVLUzZQa25FWXdfdW5ZbWZSc3VHR1NMdkpkNGhVdi1xdE54RWxJRHlYNXFTNWIwRGNfVDFKelZMdGJjSlN4RnUycjJ0Q1dHOThIWTRjUXc4NzBmU3hhdkVNMzhzOTJHUThoS2M0T296bTNkZVhCdndrWW1vd2c1d0t5dXFWWkxDYTdJeFJ0RUxRNTdIVTZmRTluU1ROaHZOQUJPRTF3N3I4ejBEeDFvR2hTR0ZvUXM1akoxYXUxR056MWJITEM2YUNuNUI2?oc=5",
+   "title": "Installation, transmission : ce que le guichet unique France Services Agriculture va changer en Bretagne"
+  },
+  {
    "cat": "compta",
    "imp": 1,
    "rule": false,
@@ -473,6 +605,17 @@
    "src": "Selectra",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONE9GbmlHeWszV0pGQTBoc3VqcmlrQU53NzNYbTlWYVo4R0RHbXVKMGdoT3ZraFowLTZRZ3FxbjkxdkEycHZ3eU05RTdrcEI2LUJjZ0xUVlRhYkp0Q3BIYXAyVXlUb0daRG9MTXFhSVdQc0YteHB3Q0trNTdIVGNhYTI4QTl4VnJKWkpuODBPVDJ2b0pJbFBBRF9iZ3I?oc=5",
    "title": "Bulletin de paie : un nouveau modèle obligatoire dès le 1er janvier, ces lignes qui changent de place"
+  },
+  {
+   "cat": "fiscal",
+   "imp": 3,
+   "rule": true,
+   "sum": "Le Projet de Loi de Finances suscite l'inquiétude des entreprises et des élus face à un manque perçu de visibilité globale.",
+   "synth": "Concernés : Toutes les entreprises et services comptables et fiscaux en France.\nImpacts : Difficultés de planification financière et budgétaire pour l'exercice à venir.\nActions : Suivre les navettes parlementaires et l'adoption du budget.\nÀ vérifier : Les arbitrages finaux du PLF.",
+   "date": "2026-12-11",
+   "src": "lalozerenouvelle.com",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZlppNktIZlBkNGFEY3A1WTVYTmJvQ3NuYkQ0ZlBzdGI0dkRWelBZRFFPYTIzYXVVVFJvUDRjOHZFUHFTYVZrYk5QQlV6OFR0aVpyVmZ3Z1RoSFpQZlNzcWpiYVAzY1I2REg3UzgzWXU5YVIzSmhBNkt0ejY1NndBTmc3em1vYk1XNVJrU1BadXRPVENTNktlZjZwM3Rhd1NndVZjcFprdzRsQWxGSnRNSXZqSnp4V29ZZkdXdXdCUjQ4SjAxWVluMHMxZW9DNXV1S25WLTNmRWxhYmd1VXVr?oc=5",
+   "title": "Projet de Loi de Finances 2027. « L'absence totale de visibilité » inquiète les entreprises et les élus"
   },
   {
    "cat": "societes",
