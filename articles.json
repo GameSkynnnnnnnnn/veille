@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "articles": [
+  {
+   "cat": "rh",
+   "imp": 2,
+   "rule": true,
+   "sum": "La convention collective de la distribution est étendue à l'ensemble du secteur, questionnant son rôle de modèle. Cela modifie le cadre conventionnel applicable aux salariés concernés.",
+   "synth": "Concernés : Employeurs et salariés du secteur de la distribution.\nImpacts : Application obligatoire de nouvelles règles conventionnelles (salaires, primes, prévoyance).\nActions : Mettre en conformité les contrats de travail et la paie avec l'extension.\nÀ vérifier : Le texte exact de l'arrêté d'extension et son champ d'application.",
+   "date": "2026-12-18",
+   "src": "Le Temps",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ19vX2tKY1YxZl9tOFZwRTVyZXlwMzU1Um81eWg2M25xWVRtc3Zzc29HN2ZzSlRwQ2JsVzhUR3lLbkU2SGpUZ0ZXVVNwQlhrLXNGaTJmYTcwWUhUU3lYNGJVQi1Pb3lGRTE5STd4ZmlmUnNoQUp0MnkyZ3FYVk5DaVJpVU1mMmNIWXZYYWdFM0VweE1QRVlpaGZJSi1ncXBxU0lNbU4xaVg3MXlDRDMyNnZoZTZsc1BvVHE5dEVQY0pGMWYtRzUyWk1YSQ?oc=5",
+   "title": "La Convention collective de travail de la distribution étendue à tout le secteur, un modèle à suivre?"
+  },
+  {
+   "cat": "rh",
+   "imp": 3,
+   "rule": false,
+   "sum": "Analyse sur la possibilité pour un employeur de prolonger unilatéralement les mandats du CSE. Une question juridique sensible encadrée par le Code du travail.",
+   "synth": "Concernés : Employeurs et représentants du personnel (CSE).\nImpacts : Risque de contentieux pour délit d'entrave ou nullité des décisions en cas de prolongation abusive.\nActions : Respecter scrupuleusement la durée des mandats et initier les élections à échéance.\nÀ vérifier : La jurisprudence de la Cour de cassation sur la prorogation des mandats.",
+   "date": "2026-12-18",
+   "src": "Editions Tissot",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQVjY3RlhOQnJjWEtnNlg0djBxck9aWC0tN213Y1FENkM4N2oxekhXeWtDdjZuLUF6OXQwTnZGNzRadkp5eHhvOXFwX2JWQkZrSFNvc0hLY1J0VXMzNHBSaEVTcERicllNNFh1RlVSTFR2bHBJMnplOThCd3RyX2xFVnM1b185U3B6Q0ZaelkzWDFhUGRrVzczNTFYZnpFQW9JT09BWjFjbjJwUmlQU2x2dXBBeTV5bnNPUXZJSGxQWUR2YjY3bzBzNFZYV2F4NzZDbnItU21sa0Nha2EtODFZQXVETTR2U0ZaNmN3VlBUSXN2VEppd1dBbGZBM0x1Slk2Zm9HbmN5SzM?oc=5",
+   "title": "Les mandats du CSE peuvent-ils être prolongés unilatéralement par l’employeur au-delà de leur terme initial"
+  },
+  {
+   "cat": "societes",
+   "imp": 3,
+   "rule": false,
+   "sum": "Nouvelles obligations déclaratives concernant les bénéficiaires effectifs des sociétés. Un renforcement de la transparence juridique et administrative.",
+   "synth": "Concernés : Toutes les sociétés commerciales et structures tenues d'identifier leurs bénéficiaires effectifs.\nImpacts : Alourdissement des formalités déclaratives auprès du registre.\nActions : Identifier et déclarer les informations requises dans les délais.\nÀ vérifier : Le détail exact des nouvelles données à fournir.",
+   "date": "2026-12-18",
+   "src": "Revue Fiduciaire",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcG0yWTBVYVg2Mnk2VFpvVVZDb0VOQWE1Z05jZmRjb01Kd2E5ajltRkVROHVPa1Z6UDJDX25UT0UyQjJjRThrOFNIeTBHT2Mza09pZ2g3UjFlMTM5Nm1hNENsUF94Ykotbll1eHNJb1l5N2dSSXZLUVJNY0xySThYaWVxOWt2YmhXRjZwck5SdmlBb21KbUdTZWctMEV6VFQ3MzNPRENiS0dIQlFOS0w0eVl3?oc=5",
+   "title": "Bénéficiaires effectifs : plus d'informations seront à déclarer"
+  },
+  {
+   "cat": "social",
+   "imp": 1,
+   "rule": false,
+   "sum": "L'Urssaf propose un accompagnement dédié aux architectes à chaque étape de la vie de leur agence. Cette communication rappelle l'importance d'une bonne gestion des cotisations sociales pour ces structures.",
+   "synth": "Concernés : Les architectes et agences d'architecture employeurs.\nImpacts : Meilleur suivi de la conformité sociale et des échéances de cotisations.\nActions : Consulter les modalités d'accompagnement proposées par l'Urssaf.\nÀ vérifier : Les spécificités des cotisations applicables aux professions indépendantes et assimilées.",
+   "date": "2026-12-17",
+   "src": "Ordre des architectes",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOemVscWZESFRFQWcxZk9zM0F6dkIwOUhkZjBGS2FLYmJta3l6MVRvcWJwZjVJWWlfMlZnNFdvUElpcFhpRmdrWkdCbUlmZjlTNGYya0xiWG9NdE1TRENONHQ0WXFrcmY0OEJxNTF4U2FoTFdPT0pPOEdub1JEZ194ZmtpcG1zTlFQeWhOVFY1T09JUVJoMjFxS0hkUzgwRVZpZktsUFJKS09ZWnd5ekxQdU1CMFpvbmdfZFU1cQ?oc=5",
+   "title": "Architectes : l’Urssaf vous accompagne à chaque étape de la vie de votre agence"
+  },
+  {
+   "cat": "social",
+   "imp": 3,
+   "rule": false,
+   "sum": "Un contrôle conjoint des gendarmes et de l'Urssaf dans un restaurant a révélé de nombreuses infractions, entraînant la condamnation du patron. L'affaire illustre les risques liés au non-respect de la législation du travail.",
+   "synth": "Concernés : Tous les employeurs, en particulier dans la restauration.\nImpacts : Risque de sanctions pénales et financières lourdes en cas de non-conformité.\nActions : S'assurer de la stricte application du droit du travail et des déclarations sociales.\nÀ vérifier : Les points de contrôle fréquents lors des inspections conjointes.",
+   "date": "2026-12-17",
+   "src": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOSXRhSXctYzBYWGFFZ2JlWGZPSW1FTEVaT3VTZWtpSFc3SExjb1piaXo4QzhDWnJ0N1dSR2d2SDhQVld5eEhDVS0tY0IxRl95TW9tdEx6U1BCc1Z6Q0dlbTZXMXZ6VThlS3dXTm8tSkExY3BaSlNTdF84eFFsSXhKLTRCdWxQNldXZFhKa1RXc3hVWXJKVFBVUVRGS0hmUzAzNHVJYms3SFUxV19kLXV5MWpzTWN1UzJlMmtWS2lUdmRjeThEV2FxbFVLRS1haDlwSDE4YlN3UmRWajVmZ2lWM09Nam84UThpVlJBOTN3MzBpTkJReG0xcklnWlc5QVhfYU5xZ2NCTlF2QmRNN3Awa2ctN0t6RGRON3pCTWZ3SW9lY1p6TERGTGxOYmlOYmREN2FGRHdoWHRyanJNN3dUZ0lqY0hyVHJGUmM1bWdR?oc=5",
+   "title": "Les gendarmes et l’Urssaf déboulent dans un restaurant en Deux-Sèvres : de nombreuses règles n’étaient pas respectées, le patron condamné - Ouest-France"
+  },
+  {
+   "cat": "compta",
+   "imp": 3,
+   "rule": true,
+   "sum": "Conseils pour bien choisir sa plateforme agréée de facturation électronique. Une étape indispensable pour se conformer au nouveau dispositif.",
+   "synth": "Concernés : Directions financières, comptables et entreprises.\nImpacts : Nécessité de s'équiper d'une Plateforme de Dématérialisation Partenaire (PDP).\nActions : Comparer et sélectionner les plateformes immatriculées ou en cours.\nÀ vérifier : La liste officielle des plateformes agréées par l'administration.",
+   "date": "2026-12-17",
+   "src": "Le Quotidien des Entreprises",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUjlYZ0lpR2hkcVp5SmZvQ0tDemUwSXhyaVp1dFFZcm1JcHBEamFhZHRWNFFsUnJydWtfeDBkdHdlemN2ZEJ6OXBGV0t6S1NnMXZXdnBUdDBQRnRZZ2pybHhSSjVRSWtsRXVrOHYxVk1IaHZnTzBSV2s0NmJUYmZTYVVnTzJuUzRZV2N5SXNNak1uRjBLc2JUV0l6VEtJb1NIdkllVDNVbXFpdmZFRzZxSExEeVZ6SkYwdERF?oc=5",
+   "title": "Facturation électronique : quelle plateforme agréée choisir en 2027 ?"
+  },
+  {
+   "cat": "fiscal",
+   "imp": 2,
+   "rule": true,
+   "sum": "Bruxelles souhaite alléger la facture de TVA sur les voyages d'affaires. Une évolution européenne potentiellement favorable aux frais professionnels.",
+   "synth": "Concernés : Entreprises supportant des frais de déplacement professionnels.\nImpacts : Évolution future des règles de déductibilité de la TVA sur les voyages.\nActions : Suivre les propositions de directive européenne.\nÀ vérifier : La date d'adoption et de transposition en droit français.",
+   "date": "2026-12-17",
+   "src": "www.deplacementspros.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX0FfSmtkTTRtUWU4VUlvU1hScV9FRkVla2NCbEhRTDFsMEdGaHZvX2drMndYU0NCdThieGhPMVBzRkRPY00waENBbTBZZmdkSm02TzlvbUc4S1RlZHNKM2FjdndtUm9xd1pYbXdmZS1GSlZadkpidHFlLS04NFZCMVI5bXpWa2xBZ3VtMW5KSEQ3NXFmRzlMaGxBV2ZjNzA3cWJ5NXFIcjhqNDFNMlRLbnN5MA?oc=5",
+   "title": "TVA : Bruxelles veut alléger la facture des voyages d’affaires"
+  },
+  {
+   "cat": "rh",
+   "imp": 3,
+   "rule": true,
+   "sum": "Annonce d'une baisse des montants perçus au titre de l'indemnité de licenciement après une rupture conventionnelle en 2027. Un changement notable pour le calcul des fin de contrat.",
+   "synth": "Concernés : DRH, services paie et salariés en rupture conventionnelle.\nImpacts : Modification du coût et du calcul des indemnités de rupture.\nActions : Mettre à jour les outils de calcul des indemnités de départ.\nÀ vérifier : Les textes réglementaires de référence applicables en 2027.",
+   "date": "2026-12-17",
+   "src": "CNews",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaktqLW5MQkJQSTZlNnp6RVFWdkZwRk5oVEJ1ZGpvb09xcHViajVwdG5zeXJuM3BjV2JiTS1pS3BBZ3NFZ3JmSkNReWZfT1F0c3dwRFJzaGQtc3RxR2M2THRiVTQzSzZOVUk0ckx3d0o4NzktMUdBdjFaMDRSck9JZk85aXRzblFtQUpUZk5TdnEybGdGNE9waHQ1bmhZLUJ1TThjUVF1MlhmeHRaRTNuNlJJdzVOUQ?oc=5",
+   "title": "Indemnité de licenciement : pourquoi vous allez toucher beaucoup moins en 2027 après une rupture conventionnelle"
+  },
   {
    "cat": "social",
    "imp": 2,
@@ -66,6 +154,17 @@
    "src": "Le Moniteur",
    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQVGN2WjFVQnZuUEprZkRua3l2X0xYRm9teXJSY3R3Z3FyWEVvRTJ4ODhJcjZFeEZKU2dRT0NIUnhjSHhRalhoQmZjQWhydUltNWk0S1ZldzE4SVIyRVoxcUsyRk43Q3lWZnVxVWRrdHRYQ29qc2NOV1VUdEVOUnl0Zk9rQzNTeDg3QUtoVzBmLVdTaTByUUtPMU1DakFNYzR1VFdqN0xmd1luUkJYVk9PbXNlYUlSRzF5d0FKVzB4Z0w0NThPdkkwc0tPdmZYcmM3SGlOSDl2WE4xa3ZUTjRESE1TTlQwb1JvdDVmVEJBeUhzVUdKaEkyX1lTaEJQYXBvc0puWVJmV2JmaXZzUDlVZ1B3?oc=5",
    "title": "Baisse de la TVA, rénovation par étapes, GME... La Capeb veut faire sa loi au Parlement pour relancer l’artisanat du bâtiment"
+  },
+  {
+   "cat": "compta",
+   "imp": 2,
+   "rule": false,
+   "sum": "Analyse des premiers enseignements de la facturation électronique pour les cabinets d'avocats. Un retour utile pour l'ensemble des professionnels du chiffre et du droit.",
+   "synth": "Concernés : Cabinets d'avocats, experts-comptables et professionnels du droit.\nImpacts : Adaptation des outils de facturation interne et du conseil client.\nActions : Lire les retours d'expérience sectoriels.\nÀ vérifier : Les spécificités d'application pour les professions libérales réglementées.",
+   "date": "2026-12-16",
+   "src": "Village de la Justice",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ1BraDFrNTFPLWxIMnNzNlZPbTFacmJkWGtVaC1EZmZndW9vc2RMdTNWZWZsQlpzWm5YMVBfeXZwYnhVeUxDbE1HdllOTWkxQlRqOVJrbHlBOHZLLWttTVBHVTRqblI2ZWdaa3VKQU10ZXlxelM2YmJsMVBUZ0xsQ3QtbU9zcmo5dkt2eGxWd3VvUldFU3hHODZxcFVmVmduR3ZJN3NDTXdtWnBfOVBWX3pldVVqWGNtelZvdUlMVWNHam5ORmRDZ3Z5Zw?oc=5",
+   "title": "Facturation électronique : quels premiers enseignements pour les cabinets d’avocats ?"
   },
   {
    "cat": "fiscal",
@@ -157,6 +256,17 @@
   },
   {
    "cat": "compta",
+   "imp": 2,
+   "rule": false,
+   "sum": "Une matinale dédiée au bilan de la facturation électronique est organisée pour les DAF. L'occasion de faire le point sur les retours d'expérience.",
+   "synth": "Concernés : Les directeurs administratifs et financiers et les experts-comptables.\nImpacts : Partage de bonnes pratiques sur le déploiement de la réforme.\nActions : Suivre les webinaires ou retours d'expérience sur le sujet.\nÀ vérifier : Les difficultés opérationnelles rencontrées par les pionniers.",
+   "date": "2026-12-15",
+   "src": "Daf-Mag.fr",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY0FiR09hSmFsT3Y0eDR5NUJrMXRYS0RBa1lmSXlPTDdEWmtKU1d2elI4SUszVUtYN0M2VVl6WFhEeDVGM1ByN2o0em1SdE1ITGk0d3FtNVFUV1FWTUJaRUE1TFBOR0hLNDl1MF9MMHM4UXVUaVFPeldnbE92MEsxTWFvOHJlZ2pFWDRaU1F0d1RzLU1MaDRWTEEwS2RJWUQ2dWFpVXU5SEt5TTg?oc=5",
+   "title": "Matinale DAF 2027 : quel bilan pour la facturation électronique ? - Daf-Mag.fr"
+  },
+  {
+   "cat": "compta",
    "imp": 1,
    "rule": false,
    "sum": "Thème détecté : compta, à surveiller.",
@@ -242,6 +352,39 @@
    "src": "Radio France",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdlJjUzBkTDFKenRSRUYwZHdfUUppRnJsSEFzaDhScXZ5eDc2QzBucGFjMVU1TG5Xb2M1RDVjZml4RDJOeHBMcDdsZklPUkw2dnlYUkNqTm9waXVpaFdHeDBvV0E3UExhRmEzZV9mUjdtMUMwcE5ZMDNMM29uMkEyOWRRamx2TVdqNlVYQ3JpeDVUMnc5aEZVTVU1a2VJaHVZTUdodWliVWcxWlBYcEx5U3d3?oc=5",
    "title": "VRAI OU FAUX. Le Code du travail français est-il trop long par rapport au suisse, comme l'affirme David Lisnard ?"
+  },
+  {
+   "cat": "compta",
+   "imp": 3,
+   "rule": true,
+   "sum": "Point sur la mise en place de la facturation électronique obligatoire et ses changements induits. Un enjeu majeur pour l'organisation comptable des entreprises.",
+   "synth": "Concernés : Toutes les entreprises assujetties à la TVA en France.\nImpacts : Modification profonde des processus de facturation et de transmission des données.\nActions : Anticiper la transition technique et logicielle.\nÀ vérifier : Le calendrier exact d'application selon la taille de l'entreprise.",
+   "date": "2026-12-14",
+   "src": "Banque des Territoires",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ2VGM0tSUEhON2l4anlyUnJrdFlFS1lEcTVtTzFFVVJsWV9aQTlXWlFoTENtNjcyY1R5VDZRbnZxUmlpY1ZWVlREeXZnMXJWRTRvcG5EVC1MdUFnb0VOckFnMDJxbFF0dWJZTWtNdW5jVGZ4bklwRWJ4VTFVSnhoXzlrb192cGgzdFBfSFJVYk1iQ3dPUXRKWnlsWE8wcFNPMHZobDJnTXBjZ29yWmc?oc=5",
+   "title": "Facturation électronique obligatoire : quels changements ?"
+  },
+  {
+   "cat": "fiscal",
+   "imp": 3,
+   "rule": true,
+   "sum": "Un tour d'horizon des actions à mener en matière de TVA avant la fin de l'année. Un rappel crucial pour la régularisation fiscale des entreprises.",
+   "synth": "Concernés : Services comptables et fiscaux des entreprises.\nImpacts : Sécurisation des déclarations et régularisations de fin d'exercice.\nActions : Réaliser les vérifications d'usage sur la TVA collectée et déductible.\nÀ vérifier : Les seuils et régimes applicables selon l'activité.",
+   "date": "2026-12-14",
+   "src": "Éditions Francis Lefebvre",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWnhYeE1mYTN5ZHQydlVTZktPM0duc2paRTlzZzVLY25zdGlLTGNNd0xkOHF6RWlWSXdRaXl2M3J3SFpZdG12WEg5TC1veFdfVnNsYWRkODE1WW51YWRsUFdkbUNqRkpHZUF4VExvS3RoNkdneVlGZ2JGQV9FRFU0bmdYbzY3VTBZTzI4X2F4cng4amhXOExETEtVX3NyQWZ2bnNVZE82R2txbElkMkhFYmZFUUQ?oc=5",
+   "title": "TVA : tour d'horizon rapide des actions à mener d'ici la fin de l'année"
+  },
+  {
+   "cat": "rh",
+   "imp": 3,
+   "rule": true,
+   "sum": "La Cour de cassation opère un revirement majeur concernant le report des congés payés en cas de maladie. Une décision à fort impact pour la gestion des RH et de la paie.",
+   "synth": "Concernés : Tous les employeurs et services RH.\nImpacts : Acquisition de congés payés pendant les arrêts maladie et report de ces derniers.\nActions : Réviser la gestion des compteurs de congés payés et adapter les pratiques internes.\nÀ vérifier : L'alignement exact de la jurisprudence française sur le droit européen.",
+   "date": "2026-12-14",
+   "src": "Éditions Tissot",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSGE4V2swcGdrVFpSWmtaX0FSYWZWRWpvVjREMmxPeVM0R0s0YUFBUldPNWhONTRtdnAzS3o3RkVEeXFIOHp3c3BLR3ZPbzdTNjFiQ1E1NUp3YUZBYXpDUmY4UG5iZWkwVW1PRXlVMVV3VFFCSC00N2tFRUhEVGk2RE9mTVNaQ0xKX2dpcVg0V2JtUWVaT2tJOWVrbzJka241TzJqbVhBa0dWX24wRDgwejdxN2FYSWRyRjV2b1N4dF9XdThEN0JNc2hyNzR4SkxHTnRmcG1fZHM1YVpEc0E?oc=5",
+   "title": "Report des congés payés en cas de maladie : la Cour de cassation opère un revirement majeur"
   },
   {
    "cat": "social",
@@ -486,6 +629,17 @@
    "title": "Un homme licencié pour faute grave après avoir mal parlé de son employeur : il saisit la justice et fait condamner l’entreprise - Ouest-France"
   },
   {
+   "cat": "fiscal",
+   "imp": 3,
+   "rule": true,
+   "sum": "Le texte du PLF 2027 adopté via le 49.3 relève les taux de la contribution exceptionnelle des grandes entreprises. Une modification fiscale majeure pour les structures concernées.",
+   "synth": "Concernés : Grandes entreprises redevables de la contribution.\nImpacts : Hausse de la charge fiscale pour les exercices à venir.\nActions : Estimer l'impact financier de ce relèvement de taux sur le résultat net.\nÀ vérifier : Les seuils précis d'assujettissement à cette contribution.",
+   "date": "2026-12-13",
+   "src": "LégiFiscal",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSU91RzQ1WExVMG1aX3U3ZzhlQzFZd3NZSVpGaHEwZHJxeW5IUlhlT2lQSEp6YXoyYUE3R0d3ZGcyVkttSVJpQS14ZXcxaGhGUjBHbExOSDFJRlV2bUF2SVMwaE5wWklqRUw2c3R1blZ3VUdWQ3hBV1VNNDJnMDlMRzBUZmpBQm0zc2d4bS1ZbHlSMnpQRTZnVEJoWmFZTGp0Z3RkWTFsVDRjZlg1RVBITUM2SUdqRlFmQjNmdTlGMWE5WWhoTGhSVTFwdUtFbVU?oc=5",
+   "title": "PLF 2027 : le texte du 49.3 relève les taux de la contribution exceptionnelle des grandes entreprises"
+  },
+  {
    "cat": "rh",
    "imp": 1,
    "rule": false,
@@ -605,6 +759,17 @@
    "src": "Selectra",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONE9GbmlHeWszV0pGQTBoc3VqcmlrQU53NzNYbTlWYVo4R0RHbXVKMGdoT3ZraFowLTZRZ3FxbjkxdkEycHZ3eU05RTdrcEI2LUJjZ0xUVlRhYkp0Q3BIYXAyVXlUb0daRG9MTXFhSVdQc0YteHB3Q0trNTdIVGNhYTI4QTl4VnJKWkpuODBPVDJ2b0pJbFBBRF9iZ3I?oc=5",
    "title": "Bulletin de paie : un nouveau modèle obligatoire dès le 1er janvier, ces lignes qui changent de place"
+  },
+  {
+   "cat": "fiscal",
+   "imp": 3,
+   "rule": true,
+   "sum": "Rappel sur les modalités de déclaration et de télépaiement de la CFE. Une démarche fiscale annuelle obligatoire pour les entreprises.",
+   "synth": "Concernés : Toutes les entreprises redevables de la Cotisation Foncière des Entreprises.\nImpacts : Paiement et respect des obligations déclaratives professionnelles.\nActions : Vérifier l'acquittement de la taxe sur l'espace professionnel en ligne.\nÀ vérifier : Les dates limites exactes et les éventuels avis dématérialisés.",
+   "date": "2026-12-11",
+   "src": "Android MT",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb2YtVGdIbTFSdUNXVDgyamM1UUtZVUZQbmhQTkw4NE1KUDBydGNGYkd5cFVEc0o1X25HNDBBSkNReTNRanVJYktCLWU1cU1wRmRqbUROTVhGUm41SGtoNGlpaGxEbkxfN1BTaU5qT0ZtZXlUUnJkOE5TSFVGSFJFUENlMzctekVWTzU5NGdZWkQwZDBLbndWY3pmUUQ0elZIVlRLRg?oc=5",
+   "title": "CFE 2026 : quand la déclarer et comment le faire en ligne ?"
   },
   {
    "cat": "fiscal",
