@@ -1,6 +1,105 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "articles": [
+  {
+   "cat": "fiscal",
+   "imp": 3,
+   "rule": true,
+   "sum": "Un rappel est fait sur le régime des cadeaux aux clients, dont la TVA n'est récupérable que jusqu'à un certain seuil annuel et par bénéficiaire. Cette règle est essentielle pour la bonne tenue de la comptabilité.",
+   "synth": "Concernés : Entreprises et services comptables.\nImpacts : Limitation de la déductibilité de la TVA sur les cadeaux clients.\nActions : Vérifier le respect du plafond par bénéficiaire dans la comptabilité.\nÀ vérifier : Confirmer le montant exact du seuil réglementaire en vigueur.",
+   "date": "2026-12-19",
+   "src": "business-times.fr",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15c19yODBOcXFmSHhTc3Q4ZDc3akYxaVdySXBGTnM3bkV5RmRSNUlQSG5oaDFCd2hkNFhJWlI2LUxiVkZlQW1uRVEyRlE0ckZHNFROMUt5dm02VUl2cDBFeWREN1ZnLVU1Mzc2UFJQMXhIM280?oc=5",
+   "title": "Cadeaux aux clients : la TVA n’est récupérable que jusqu’à 73 euros par an et par bénéficiaire - business-times.fr"
+  },
+  {
+   "cat": "compta",
+   "imp": 3,
+   "rule": false,
+   "sum": "Une table ronde au Sénat aborde les retours d'expérience des entreprises sur la facturation électronique. Elle permet d'identifier les difficultés pratiques rencontrées par les professionnels.",
+   "synth": "Concernés : Toutes les entreprises assujetties à la TVA.\nImpacts : Retours d'expérience utiles pour la mise en place de la facturation électronique.\nActions : Suivre les préconisations issues des travaux parlementaires.\nÀ vérifier : Consulter le compte-rendu de la table ronde.",
+   "date": "2026-12-18",
+   "src": "Sénat",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOUVNORTVRSTk4Rnp4VDdwcHVyc0hvR2hOaGU4VzdqY2M0VThncWZnTHNCeFFDQ2FPYjQzWEZ6OG1xZGlPblluTzRENGREQ0F5em9SeU5mNjdHX05QM2V6MVc3UG83a1g4dG9iNGY0M3otZ3h2T3liS2JkZ2ZkamR6MzQyWVBWWmkxZ3hqZlpMUC15cWpUejJDR3FtdlBER0JodGRhMm16clM5VVR4UHY0UkRSd2JjajhYZnpIaGVmUWNrWEM3ZFN6aFVIV3JsR3lfVDB3QUVZeENfa3RSbDNkXzJxdlFjNGdRSDFUVnZRRVQ4LTRLRjhtMDdEQTludDhwQzkyVG5FMEs?oc=5",
+   "title": "Table ronde « Facturation électronique : premiers retours des entreprises »"
+  },
+  {
+   "cat": "compta",
+   "imp": 3,
+   "rule": true,
+   "sum": "Un article invite à préparer la seconde étape de la mise en place de la facturation électronique. Les entreprises doivent anticiper ces évolutions techniques et réglementaires.",
+   "synth": "Concernés : Entreprises et services comptables.\nImpacts : Préparation nécessaire aux futures obligations de facturation.\nActions : Anticiper le calendrier et les outils de facturation électronique.\nÀ vérifier : Vérifier le calendrier exact applicable à votre structure.",
+   "date": "2026-12-18",
+   "src": "Agribourgogne",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRVZ6ZnVVdWxyZjhZZTduajVMYWI5SGpiNWlodGV4Y250QlZ0MktUYjV1enJRMXEzRVNRWnVwc3VPTlM0NW4ySC1FSklVMVRQcTVLeHhjUkNPaHlBeFBTLUxhZ29VVXZkV3dBWUtuZ0hIcGtzS1lOMWdDMDJfVHlScmxxRENldWVDeDl0S2dvdFU?oc=5",
+   "title": "Après les premiers pas préparer la seconde étape de la facturation électronique"
+  },
+  {
+   "cat": "compta",
+   "imp": 2,
+   "rule": false,
+   "sum": "Une nouvelle fonctionnalité liée à la facturation électronique est intégrée au compte professionnel Vivid. Les utilisateurs disposent ainsi d'un nouvel outil pour gérer leurs factures.",
+   "synth": "Concernés : Utilisateurs du compte pro Vivid.\nImpacts : Facilite la gestion de la facturation électronique pour les clients de cet établissement.\nActions : Explorer la nouvelle fonctionnalité si vous utilisez ce compte.\nÀ vérifier : Consulter les conditions et modalités sur le site de Vivid.",
+   "date": "2026-12-18",
+   "src": "MoneyVox",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOWJ0dkVSVkZTNnYxbHBsZ2duN1NOXzRmUDlaaXlCQ0FEM1kyclhkaEYzWjVVbnZpU0RJeTFuX0VOazFlY18tWmJwejJNR19MamdmRnEtNHNlS1UyVEhaTEsxM0RBU3BOdXVZTnJJUVdXS0FRcXhiSG01clM0eVZ6anotZlFTZWs1dlAtUUQ3TzNVLVB3MjVESk1veVNXSFVGM1Zhdnd3UTdpNExVMFNpcGFGNWRKdzJpWTBZbGdaLU9zS0xYSW4xbkcxRUJNS1U?oc=5",
+   "title": "Facturation électronique : une nouvelle fonctionnalité intégrée au compte pro Vivid"
+  },
+  {
+   "cat": "compta",
+   "imp": 3,
+   "rule": true,
+   "sum": "Les commerçants de Lyon s'adaptent à l'arrivée de la facturation électronique prévue. L'échéance se rapproche pour l'ensemble des professionnels concernés.",
+   "synth": "Concernés : Commerçants et entreprises de toutes tailles.\nImpacts : Adaptation des process de facturation et des logiciels.\nActions : Se rapprocher de son expert-comptable pour valider la mise en conformité.\nÀ vérifier : Vérifier le calendrier officiel de déploiement.",
+   "date": "2026-12-18",
+   "src": "Presse Agence",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOODlnd3E2elVQOHBpZVhZM0tSTWhVWkFfMDhqdWpFRlRXMG1nTVJpV3dBaUxtbE11QThnRm11ZXVBLXJyenN1MzlHckVpNEM3a1JHUEIxMXd0cWxLWDR1TWxIdHBEdFV4dHF5ZkZLNTJSbmNwZjJmazJ0WmJMWTZsYk1PR1p2MWFLV20ySTUzRERHanFMSzJtYXJnVFlOb2lR?oc=5",
+   "title": "Facturation électronique 2027 : les commerçants de Lyon s'adaptent"
+  },
+  {
+   "cat": "fiscal",
+   "imp": 2,
+   "rule": false,
+   "sum": "Une analyse rappelle le montant élevé des impôts de production payés par les entreprises en France, même en cas de pertes. Cela souligne le poids de la fiscalité sur la structure des coûts.",
+   "synth": "Concernés : Entreprises françaises.\nImpacts : Poids important de la fiscalité de production sur la rentabilité.\nActions : Intégrer ces charges dans les prévisionnels de gestion.\nÀ vérifier : Consulter l'étude source pour le détail sectoriel.",
+   "date": "2026-12-18",
+   "src": "JeChange",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVVpnODAwalhvQmMzTlctdlp1dVZ6eTA4ZDBmMGxycmc0Q0g0Uk1JM1AwMm9xUlQ5N2FRLWdSRWtuOEtIWU56cTUtRG9DdkQzanl5dVhoLTAtNW9CUjdMRDEwc1F3aVN0d1dfYmdCVEl4c2JtT0ljbXY1Umpwb20zR3V3aHR4U01UQmlSUGtNSGQ2LVJIUU5UaEJkNjFzYmVYRDNOWWZ4VjBlUEk?oc=5",
+   "title": "Même en perte, une entreprise française paie des impôts : 96 milliards d'euros en impôts de production en 2024"
+  },
+  {
+   "cat": "fiscal",
+   "imp": 3,
+   "rule": true,
+   "sum": "Le projet de loi de Finances définitivement adopté comprend des mesures concernant l'assurance vie, la TSCA et la surtaxe d'impôt sur les sociétés. Ces dispositions modifient le cadre fiscal applicable.",
+   "synth": "Concernés : Entreprises redevables de l'IS, acteurs de l'assurance.\nImpacts : Évolution des taux et des taxes spécifiques.\nActions : Mettre à jour les paramètres fiscaux et informer les clients concernés.\nÀ vérifier : Consulter la publication officielle du texte de loi.",
+   "date": "2026-12-18",
+   "src": "L'Argus de l'assurance",
+   "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNNlo3SUdwbXpSR2hzaUhJbnpsV2pZaENRM0F1eENXQnVwSTQ4MUY0dk9iVzg0SFRyeTBGUnJoRTBqeUJmMlFZa2QtalA0OXJiUTVienhGZTVNRnYtdDQ0M1BHN0xrUFdaczI4N21HeTcyZ3BOcXdSUkkzaGlxQnZwNEJlUWRNMGo1Y2NtdlU0anZ2WFN4cEM1d3RQMG84MkNLZjI4M3h3bzhMcGhNem9QR1J4NUNfd2FSSUJmZnFBbXMxZGNxZkZDTjY4WlFONjU4QVN0Vi1LYjVRczhZQ2pvbGVRakhnSEhSMmdFeS1fYlZfdVR6WGdldERhWk1nMUtHRkpoQnFRQjJSX1Vsc1plOTAteVdGSlVnX191aXBBYU00MXR2OE9sa1ExTEp4ZjdNVUY4NUFYdU9YWlNYWXNhLVVyV1hucUd5LWdzUWFNaENqbmotS2MxQ3JKRlBKLUNkbVl0WEhNSDc2bFdRdU90N2FNOE1XQQ?oc=5",
+   "title": "Budget 2027 : les mesures en matière d’assurance vie, de TSCA ou de surtaxe d’impôt sur les sociétés contenues dans le projet de loi de Finances définitivement adopté"
+  },
+  {
+   "cat": "fiscal",
+   "imp": 2,
+   "rule": true,
+   "sum": "Bruxelles propose une réforme de la TVA visant à réduire les inégalités fiscales entre les voyagistes et les plateformes. Ce projet pourrait modifier les règles d'imposition du secteur touristique.",
+   "synth": "Concernés : Agences de voyage, voyagistes et plateformes en ligne.\nImpacts : Modification potentielle des règles de TVA applicables.\nActions : Suivre les travaux de l'Union européenne sur cette réforme.\nÀ vérifier : Suivre l'avancée de la proposition législative européenne.",
+   "date": "2026-12-18",
+   "src": "L'Echo touristique",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMzBhQnNBWXZEeW9OR2NoYzBHakRXMjJHVVJSVW9hMkVaRzVUbHBnYWREQ1Z4dlFvd2syU1VsaVJyNmVURWVsYTlPeG42dGxWS3FvTVNXenRQekg5SF9wMkdsYTJ0c0tHUkU3RFlkTm5abW1RcmNueWFieUJRbkl2eUlnWHlPVG9JLWJjVWY0NnkxUVh5cEs0ZTRaR0lxUWdnd01mc0pNNU9oVENqT3VXUGx3bXR1VW5KTlRxRjR2ejV3N1hlNER1RHFTX19hTWZzZ1lBMW1KRkcyVnVPMzFBQ2t3?oc=5",
+   "title": "Réforme de la TVA : Bruxelles veut réduire les inégalités fiscales entre les voyagistes et les plateformes"
+  },
+  {
+   "cat": "social",
+   "imp": 3,
+   "rule": true,
+   "sum": "De nombreuses branches professionnelles possèdent des minima conventionnels inférieurs au SMIC, nécessitant une action rapide. Les employeurs doivent régulariser la situation pour se conformer à la législation.",
+   "synth": "Concernés : Employeurs des branches dont les minima sont inférieurs au SMIC.\nImpacts : Obligation de verser au moins le SMIC et risque de contentieux.\nActions : Revaloriser immédiatement les salaires concernés au niveau du SMIC.\nÀ vérifier : Identifier les accords de branche applicables et les grilles de salaire.",
+   "date": "2026-12-18",
+   "src": "Editions Tissot",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPckduamNibnJNZjRtdHQ5cDNFZDVXaW1ranZxMEhneEI2dUkyZzZRREdPbnJtOVltR0d6RXp6NTJQN2ZqQlJjS3VoQkRXbFJfQkxEYnFZNjM4bkJJT3ZCaTVWd0V4am1CSGthT2dxSVBhYTNqblB0UW1odXQ3aFAwZzNvN1E3RHdERUJIMm5sVXdDZEdYRGI2MW1ISTFvWWtVRXFTdnQ5TmNDcFFwSlZMUnZHT3R0U21ZMDVEUG9JT0JXaWJhcjhkeWtlRWlSbDRQSlhhZGRTUHdfYTdXVksxcEJseXA?oc=5",
+   "title": "Minima conventionnels inférieurs au SMIC : il est temps d’agir pour les 147 branches concernées"
+  },
   {
    "cat": "rh",
    "imp": 2,
@@ -33,6 +132,17 @@
    "src": "Revue Fiduciaire",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcG0yWTBVYVg2Mnk2VFpvVVZDb0VOQWE1Z05jZmRjb01Kd2E5ajltRkVROHVPa1Z6UDJDX25UT0UyQjJjRThrOFNIeTBHT2Mza09pZ2g3UjFlMTM5Nm1hNENsUF94Ykotbll1eHNJb1l5N2dSSXZLUVJNY0xySThYaWVxOWt2YmhXRjZwck5SdmlBb21KbUdTZWctMEV6VFQ3MzNPRENiS0dIQlFOS0w0eVl3?oc=5",
    "title": "Bénéficiaires effectifs : plus d'informations seront à déclarer"
+  },
+  {
+   "cat": "fiscal",
+   "imp": 3,
+   "rule": true,
+   "sum": "Le projet de loi de finances détaille les prévisions budgétaires et fiscales. Ces mesures impactent directement la fiscalité des entreprises et des particuliers.",
+   "synth": "Concernés : Entreprises, contribuables, services comptables et fiscaux.\nImpacts : Modifications des règles fiscales et budgétaires.\nActions : Analyser les dispositions du texte pour anticiper les impacts.\nÀ vérifier : Consulter le texte définitif adopté.",
+   "date": "2026-12-17",
+   "src": "Juritravail",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUlo2bFFoV05FQWFaaFpndG5fcy16SXlPU2tFaXZRSW9FOFA3SU8taVF6aW5Fc1ltVUZBdFRaYmxnTzRqajRGaEJLQUNRcEF2MDFtV0dpU281OFd1clQ2clhGRFRZVVJrWWU4aXVQS0FJbzdXRy1oWkFlRVVCNVNSYVBNbUNscllDeU5RVVZrTXVRQTZoR0d2Z1VnQ3Y3TTdDOVE?oc=5",
+   "title": "Budget : que prévoit le projet de loi de finances (PLF) pour 2027 ?"
   },
   {
    "cat": "social",
@@ -352,6 +462,17 @@
    "src": "Radio France",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdlJjUzBkTDFKenRSRUYwZHdfUUppRnJsSEFzaDhScXZ5eDc2QzBucGFjMVU1TG5Xb2M1RDVjZml4RDJOeHBMcDdsZklPUkw2dnlYUkNqTm9waXVpaFdHeDBvV0E3UExhRmEzZV9mUjdtMUMwcE5ZMDNMM29uMkEyOWRRamx2TVdqNlVYQ3JpeDVUMnc5aEZVTVU1a2VJaHVZTUdodWliVWcxWlBYcEx5U3d3?oc=5",
    "title": "VRAI OU FAUX. Le Code du travail français est-il trop long par rapport au suisse, comme l'affirme David Lisnard ?"
+  },
+  {
+   "cat": "social",
+   "imp": 2,
+   "rule": false,
+   "sum": "Une analyse portant sur des millions de bulletins de paie révèle qu'une large part des salariés a perdu du pouvoir d'achat depuis une certaine période. Cette étude éclaire la situation salariale globale en France.",
+   "synth": "Concernés : Salariés et employeurs.\nImpacts : Analyse des tendances salariales et du pouvoir d'achat.\nActions : Suivre l'évolution des rémunérations et des politiques salariales.\nÀ vérifier : Consulter l'étude complète pour le détail des données.",
+   "date": "2026-12-14",
+   "src": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQVUFtRHljbG9rdkk1S21qNklrSHZrUDhtdHlOR1RUeW13alA4OVN5TkE1amw2NFZrM1UyWGloT1BxVFdFNFo2SFU5c3hZNTJ4bE1lcGQ5TVplbGVsWjNiTzR3WUR5NjBNUWk4S0Q2QjJySHhvYmRNQ19fMy1UR00tdTIyQmZqOFlrNVZwRzdoWUttbjQ2akxJTWZld0ZyR0YxRk5RSmRCaVMyR1NtcXM4bWsxbFc4VmhZYUNJYUI4MGttTWFRQTZLUVpXQWhKcHhRT21xcTZrVXVWM0xLWnRvODh5NUtrUmw4UWYwcjh3Y0Z5dUJKWmJLSEhpN1ZSUmtFeGNudWZUb2IxN3BEbnlYbzk0dXpXX3FoMzFCLW1jWDAtNUR4WkwzOVQxME5HNzh4NGJ2SGpDOA?oc=5",
+   "title": "EXCLUSIF. « Près de quatre salariés sur dix ont perdu du pouvoir d’achat depuis 2021 », révèle l’analyse de millions de bulletins de paie - Ouest-France"
   },
   {
    "cat": "compta",
@@ -1199,116 +1320,6 @@
    "src": "Les Echos",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYjRCOXRJUl9HMEJxdF9Qb3RIcFp2VFVOd1dQdldZY1hQUDFTQjhHc2xadGVUMU1Bc2RlMld0MnR6UnJqM2FqN3RVY3lKRFVyTWoxRmxYVWRnb21ab1Y3RlpDb3hZeV9NamRlSkp1UHlndmhsVjZoMzVvZVo5TEtyTXd4QmhyVHZHLS0zTDZMUU1iV1RkNkRzc1BMVVdWWnZDSmRyOHBHSDFlcTNPUGlJRXhrRlE3cU1MTlp6RTRWMVZ6dTBkaFgyNUp5TFBaaVdzek1UbGtZNA?oc=5",
    "title": "Impôts : les échéances fiscales et les démarches à effectuer d'urgence avant la fin de l'année"
-  },
-  {
-   "cat": "fiscal",
-   "imp": 3,
-   "rule": true,
-   "sum": "Rappel pour les micro-entreprises créées en 2026 concernant la déclaration de CFE avant le 31 décembre.",
-   "synth": "Concernés : Auto-entrepreneurs et micro-entreprises créés en 2026.\nImpacts : Paiement ou déclaration de la Cotisation Foncière des Entreprises.\nActions : Effectuer la démarche auprès de l'administration fiscale avant la date limite.\nÀ vérifier : Éventuelles exonérations de première année.",
-   "date": "2026-12-08",
-   "src": "Démarches Administratives",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcjlYSFJMUG1haGpycFFXQngzQVFLZG5TNnJRNmJqVDB5cWlhQ2FuT3RhaTduVjdKNDJFeVlubGhkOXlWcGFzbUc4STRuczRpeWF5VFJOWFNEZ1NHM3d3OGJnQy05aEFsbmhXRk4wYkZ1eENnQ1AtaEhseTVQMjZ2N0N1MDdGLWZBdUk4VmMzMDFZZFdwNG8tYjRieHNxazJXNWJNclZSZ0R3V2xLREtBdm1VT1hBQjVjYzVOajQwUEExOXNXUjh5aUkwSG1DcXk0Ni1nMzczZmVYWWd50gHiAUFVX3lxTE4tSVJOSU1hamJTdmhhMEQ4REI3dXZTTV9NVnljT0dicndvLVA0RmNrX2NQUjUyMzl4QVI5akkzSzZ2LU1oQ1FYTEhNV2d0cm4yanhUMnR0Rmh1aWZDdnl4eXg1VUpVeENFOVFHaEl2bkJ3T1FtYnVhWkJBaFVrcEdMVDkwY0M0TzNDX3lQOF94d1RRX0ZWc1F6SkIzRjl3bU9fVUVQU0lFa3lxcUUzc3hfWC1LaS13ckRYT1htdWVManBsZTVRSnhrZGg4ZXhjZlpwSVNfS1N1U0ZBNnZ6WFIzT3c?oc=5",
-   "title": "Vous avez créé votre micro-entreprise en 2026 ? Pensez à la déclaration de CFE avant le 31 décembre"
-  },
-  {
-   "cat": "rh",
-   "imp": 2,
-   "rule": false,
-   "sum": "Point sur les droits des salariés face au changement climatique et au travail.",
-   "synth": "Concernés : Employeurs et représentants du personnel.\nImpacts : Gestion des risques liés aux conditions climatiques (chaleur, intempéries).\nActions : Adapter les plans de prévention et documents uniques d'évaluation des risques (DUERP).\nÀ vérifier : Instructions spécifiques de l'inspection du travail.",
-   "date": "2026-12-08",
-   "src": "CFE-CGC",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYkFqU3B6UGdlQWFCbUNIREVQRW41RTdJV0VWemozZ1JBdlE1b3ZGVnllemtyNHJvcWdTZDNXRjdoUURteTZCOHVnYVFMV2xtQ1JlWkQ2cW9SY3RRRFZUTV9JYks3RmRfbjc5YlpLLTJMck1pSWZoRGxZT2w1SENoN1pjWUh4NE1zaGVjNGpNSTZ4Z05kU1ZtanJIMzZwcmdkUTl0R2VsRk41Zw?oc=5",
-   "title": "Changement climatique et travail : quels sont les droits pour les salariés ? - CFE-CGC"
-  },
-  {
-   "cat": "societes",
-   "imp": 2,
-   "rule": false,
-   "sum": "Analyse des risques et recours concernant la responsabilité du dirigeant pour insuffisance d'actif en cas de Transmission Universelle de Patrimoine en 2026.",
-   "synth": "Concernés : Dirigeants de sociétés et conseils juridiques.\nImpacts : Risque de mise en cause de la responsabilité patrimoniale du dirigeant.\nActions : Être vigilant lors des opérations de TUP et consulter un conseil.\nÀ vérifier : Jurisprudence récente en matière de comblement de passif.",
-   "date": "2026-12-08",
-   "src": "Reda KOHEN",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVks2UzVfNFhjWngyRW1GeHhaU2I2R3l4ODRvR2kyYWpSOUlGLTUxU19qaDYwai1PY0dIbTJMQXhNZTFaZzhjMVhYc2k3ME5McHVRcFJYUXZZcnpNRlZLakdKWk92cUJlQXdsWks3Z0hHTjZCSGk1RFJ6ZWNjUnVKVjVpZnJBbk9iRElRVlcwTHVpUQ?oc=5",
-   "title": "Responsabilité du dirigeant pour insuffisance d'actif en cas de Transmission Universelle de Patrimoine : risques et recours en 2026"
-  },
-  {
-   "cat": "fiscal",
-   "imp": 3,
-   "rule": true,
-   "sum": "Mise en place d'un guichet unique européen pour déclarer la TVA sur la recharge électrique dès janvier.",
-   "synth": "Concernés : Entreprises concernées par la mobilité électrique et la gestion de flotte.\nImpacts : Simplification des obligations déclaratives de TVA intracommunautaire.\nActions : Mettre en place le guichet unique pour les déclarations de TVA liées.\nÀ vérifier : Modalités pratiques d'accès au guichet.",
-   "date": "2026-12-08",
-   "src": "L'Energeek",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZlA3OXF2VTRhNGtZSlhQa0ZOT1dkcy1Hd3pfM2RYVkhBbjlVcm9QcndrdWJ3ZzI2ZHJJeHRTUU1aWDNRLWlZY1pzeUpMb2RnY1RPaVVNaUNKVlRaRDlQai14WjBPZFpWX1JxN2dCN1FjODc2dG9nQk5oMEtuWTBnVnJRQQ?oc=5",
-   "title": "Recharge électrique en Europe, un guichet unique pour déclarer la TVA dès janvier"
-  },
-  {
-   "cat": "social",
-   "imp": 1,
-   "rule": false,
-   "sum": "L’Urssaf Normandie présente ses activités au-delà du simple recouvrement.",
-   "synth": "Concernés : Entreprises relevant de l'Urssaf Normandie.\nImpacts : Information institutionnelle.\nActions : Aucun.\nÀ vérifier : Services spécifiques proposés.",
-   "date": "2026-12-07",
-   "src": "ici.fr",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMGhfWW8xOXFxUUFlS3dTblJmZU51VmdiNkFMeFZHcjZLVW91NlRWQWRoMThGQ0JTcDg5Rnc5d3lXTHNmcVQ1QWxEbjFYalVXS0x6M1JvN3lETjZjRk1pdGppLXFiNU5GZzZCRThSeHdOU2tTYUNTeUcxMEx0V3g3aW9TQzJZR3doNGNRV3YtemE2N0JqakgtdE9jLWxjOHdTT2ltN0hqQV91RXVORXdYTFR4UE5VbDZWaHVPNXVIUF8?oc=5",
-   "title": "L’Urssaf Normandie, bien plus qu’un organisme de recouvrement"
-  },
-  {
-   "cat": "compta",
-   "imp": 2,
-   "rule": false,
-   "sum": "Point sur le monopole de l'expert-comptable et le périmètre des missions réservées.",
-   "synth": "Concernés : Experts-comptables et cabinets.\nImpacts : Sécurité juridique et délimitations des prestations.\nActions : Veiller au respect du cadre légal des missions proposées aux clients.\nÀ vérifier : Jurisprudence et textes applicables.",
-   "date": "2026-12-07",
-   "src": "Compta Online",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE95bzctQnNlZXhSY0dad2dneW14aEhMTXBHaGN5Um1wWE00U2JVd2wzRzlPa00tTmNKM2w5QXFSWnRFT1VpTlpUb0tnRTJGYzllU1FFa2hWX2pPSk5EcFU5bGRLeGtNY1FkRlRzOHN5UVFZSzAtV2I2SFlLRQ?oc=5",
-   "title": "Monopole de l'expert-comptable : un périmètre réservé à mériter"
-  },
-  {
-   "cat": "compta",
-   "imp": 2,
-   "rule": false,
-   "sum": "La facturation électronique est présentée comme un enjeu différenciant au-delà de la contrainte réglementaire.",
-   "synth": "Concernés : Entreprises et cabinets comptables.\nImpacts : Optimisation des processus de gestion.\nActions : Sensibiliser les clients aux opportunités de la transition.\nÀ vérifier : Choix des plateformes de dématérialisation.",
-   "date": "2026-12-07",
-   "src": "Archimag",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM0JjSEJGWHpyeFNRNHVRRXRnMTdteXRHVGF0XzBuYWpqTEtwUzVaUlU5bmRJZ2kxY2dhZ2R4R3pfWkk2Q0ZHVUVuSTVPMWZCRE1aNWF5VGpXdl9XYWNlZ3FKNHNVeGtjUmFpdm9IZ2d3dnVxRWo2SVpQcEZQQVp5V3JXWE1OSi03dHp4YzJZWE5MaWFnQXRRNVdVVG41bjhyRFJZZXRsQ0NFRjZ6cUUxNXpwUGg2RGRmZ1M2MzBHVQ?oc=5",
-   "title": "Facturation électronique : de la contrainte réglementaire à un véritable enjeu différenciant"
-  },
-  {
-   "cat": "compta",
-   "imp": 2,
-   "rule": false,
-   "sum": "Une étude indique qu'une part importante des dirigeants est préoccupée par la sécurité des données liée à la facturation électronique.",
-   "synth": "Concernés : Dirigeants et DSI.\nImpacts : Vigilance accrue sur la cybersécurité.\nActions : Vérifier la conformité et la sécurité des solutions choisies.\nÀ vérifier : Certifications des Plateformes de Dématérialisation Partenaires (PDP).",
-   "date": "2026-12-07",
-   "src": "Previssima",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVnBaUzNINng0ZlgxVUpXbG1CUE9YNHV4dlM5cUVrZW5ZUEUtMmRqck8tTlUwV3BTclBKYVZpek84a1RXR0I5dy1kaHIwM01ETFR0Y3AybklvUlJ1S216Y3FILW9pLWdhY1JySkZCdHl5Z2gwYXNzNWloZUlCOTRjNnduTXNVd3RxTHhya2t1MS1rTWRNblBLM0VsVG9ZaXRRUHdIQk1YeVNQQ3I0bWFKYjFyMWtpSlllbzlGUldLZzIxc0hJVGc?oc=5",
-   "title": "Facturation électronique : 48 % des dirigeants préoccupés par la sécurité de leurs données"
-  },
-  {
-   "cat": "rh",
-   "imp": 2,
-   "rule": false,
-   "sum": "Analyse juridique sur la possibilité de demander sa réintégration après un licenciement annulé en étant à la retraite.",
-   "synth": "Concernés : DRH et conseils juridiques.\nImpacts : Gestion des contentieux prud'homaux complexes.\nActions : Étudier chaque situation au cas par cas avec un conseil.\nÀ vérifier : Jurisprudence applicable.",
-   "date": "2026-12-07",
-   "src": "Cadre Averti",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeXFDc3lTeGhlYXE2dHplalRLcXQ3UnJ5eGhhcEhJVWdzdDVSYW8xNncyR3NNamZrM3ItMG1PY041ZDVROVdSTE5OZmV3NlhsQWhjQmVSR09UVmJqRlVJT2pMNzRqTi1nQm5nRXpaWmZYcl9xNGVPMGp2UWJVSlpocy1XYk9Zb3NoeWY0dTg4NXJ4SzNrLTZrVU9aVi1rSlctNmkw?oc=5",
-   "title": "Licenciement annulé : peut-on demander sa réintégration alors qu’on a pris sa retraite ?"
-  },
-  {
-   "cat": "rh",
-   "imp": 3,
-   "rule": true,
-   "sum": "Précisions sur le congé supplémentaire de naissance et le financement de la complémentaire santé.",
-   "synth": "Concernés : Gestionnaires de paie et employeurs.\nImpacts : Impact sur le maintien des garanties de prévoyance et frais de santé.\nActions : Vérifier les accords de complémentaire santé et les obligations de financement.\nÀ vérifier : Textes officiels encadrant ce congé.",
-   "date": "2026-12-07",
-   "src": "Éditions Tissot",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQamxXZUhyX0dNaXRmLUVtSlRPc2VtY1B6MVRCY3hIVDFRNlRfSEtMWlI4UDdHelBtb3VkZ29GWjJhc1N3M0prVld4bWRWNTkwVkYwbURhaENhYzktLUVibTlNUkRaTjB5REhGd3ZOZDZLUzRxclJ4aldhVkRKbE9XcUhZdzNZem9mNC13dXNQSFN1WFBha19xLXBUZWlhT1IxeTYzbk1aem95SlJpZGFWWExqUGpfSUZGckt3UjRMeHlXb19ndk5kNENR?oc=5",
-   "title": "Congé supplémentaire de naissance : le financement de la complémentaire santé"
   }
  ]
 }
