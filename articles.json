@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "articles": [
   {
    "cat": "fiscal",
@@ -11,6 +11,17 @@
    "src": "business-times.fr",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15c19yODBOcXFmSHhTc3Q4ZDc3akYxaVdySXBGTnM3bkV5RmRSNUlQSG5oaDFCd2hkNFhJWlI2LUxiVkZlQW1uRVEyRlE0ckZHNFROMUt5dm02VUl2cDBFeWREN1ZnLVU1Mzc2UFJQMXhIM280?oc=5",
    "title": "Cadeaux aux clients : la TVA n’est récupérable que jusqu’à 73 euros par an et par bénéficiaire - business-times.fr"
+  },
+  {
+   "cat": "fiscal",
+   "imp": 3,
+   "rule": true,
+   "sum": "Un point est fait sur le calcul, les seuils et les derniers acomptes de TVA CA12 avant l'année 2027. Cette échéance fiscale est cruciale pour la comptabilité des entreprises assujetties.",
+   "synth": "Concernés : Les entreprises soumises au régime de TVA CA12 et leurs comptables.\nImpacts : Gestion de la trésorerie et respect des échéances fiscales de fin d'année.\nActions : Calculer et verser les derniers acomptes de TVA selon les seuils en vigueur.\nÀ vérifier : Les dates exactes d'exigibilité et les formulaires applicables.",
+   "date": "2026-12-18",
+   "src": "Compta Online",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbFVwOGJvVlZtZGhTOUFCaWwzWjB4bG1Qa25hZXVtOFJRYl9NcFR2MHBfN29GdjBQMVpQb0VYQk42Y1JhaFpsMGhRbTNRQW9RdHpHQ1dKOFFrNDhLcF9zMXRvSFB3UVNVWm42MGtZbEVuRkV5VjItaElKeW04dmxPdlVYcXpvUC1KUkNiSzAxLXpsV2Fzc1E?oc=5",
+   "title": "Acompte TVA CA12 : calcul, seuils et derniers acomptes avant 2027"
   },
   {
    "cat": "compta",
@@ -132,6 +143,28 @@
    "src": "Revue Fiduciaire",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcG0yWTBVYVg2Mnk2VFpvVVZDb0VOQWE1Z05jZmRjb01Kd2E5ajltRkVROHVPa1Z6UDJDX25UT0UyQjJjRThrOFNIeTBHT2Mza09pZ2g3UjFlMTM5Nm1hNENsUF94Ykotbll1eHNJb1l5N2dSSXZLUVJNY0xySThYaWVxOWt2YmhXRjZwck5SdmlBb21KbUdTZWctMEV6VFQ3MzNPRENiS0dIQlFOS0w0eVl3?oc=5",
    "title": "Bénéficiaires effectifs : plus d'informations seront à déclarer"
+  },
+  {
+   "cat": "social",
+   "imp": 3,
+   "rule": true,
+   "sum": "Des changements concernant l'établissement des bulletins de paie sont à anticiper au 1er janvier 2027. Les employeurs et services RH doivent se préparer à ces nouveautés réglementaires.",
+   "synth": "Concernés : Les employeurs, services RH et gestionnaires de paie.\nImpacts : Modifications potentielles sur la structure ou les mentions du bulletin de paie.\nActions : Vérifier les instructions officielles applicables au 1er janvier 2027.\nÀ vérifier : Le contenu exact des modifications auprès des sources officielles de l'administration.",
+   "date": "2026-12-17",
+   "src": "Entreprendre Service Public",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LT3BMWngtWFlXR09yQTF3OEJUX0t2Vjh1dUp4M1NZMU5nNDVmamJicml2SFFwdUpISEd3OG54U0hMOTRHSHpMbEpib0dJTllJTkk0R0J6a0Rjb3RGXzljTVRzYXhyRWZpVUZBVXFn?oc=5",
+   "title": "Travail -Bulletins de paie : changements à anticiper au 1er janvier 2027"
+  },
+  {
+   "cat": "social",
+   "imp": 3,
+   "rule": true,
+   "sum": "Le projet de loi de financement de la sécurité sociale (PLFSS 2027) détaille les mesures prévues pour l'année à venir. Ses dispositions impacteront directement le calcul des cotisations et la paie.",
+   "synth": "Concernés : Les employeurs, services paie et experts-comptables.\nImpacts : Évolutions à venir sur les cotisations sociales et le financement de la protection sociale.\nActions : Suivre l'adoption définitive du texte et anticiper les modifications de paie.\nÀ vérifier : Les arbitrages finaux et décrets d'application du PLFSS 2027.",
+   "date": "2026-12-17",
+   "src": "Juritravail",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUThSNU9mdy1mWUV6RDhIazRDeUZ1MFNTUUJFZUllOTE4YjZPeFd2UVJ1THFBXzQtR0pKTU9TSUJQY1ZSUzExMHB1ZkppeWdPSFdUSmJXWXBUS2FzRnNDYTJheFZRX0ZhajRyRTFXTXRBT0tPN29vc2pjb3ItRlV6WjhwOHJuX09yVXg3TUV6XzlDOVVBQW4zV3k4NU5fMjdhN3F3Nm5CeU52TnhuMjZOekFqaVZ2b1ZINlBtZVdPZFFsX2c?oc=5",
+   "title": "Projet de loi de financement de la sécurité sociale (PLFSS 2027) : qu'est-il prévu ?"
   },
   {
    "cat": "fiscal",
@@ -1287,39 +1320,6 @@
    "src": "Atlantico",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVmNaRGhISjh1VW8yNXVzV1ozWW9kcF9rNDVENDBwb2F5ay1jRmtPblpiQjlxZmd3Y3RseVc2WkFiSkNFX2ZCX2s3YU9RUHFDVnJEa1NZOVlFdUxDSFNCTkRmdGxGNnVRalpFUVcxSHpqd0N3UUYwR3B0VkJxSHp2M2ZXRDMwYjF4WnpJUndmM2VsVXJHOTUtX183QTYzZTIxWlRPZGlwUlQ4c1BTNGJTLXlCRUVhMHAyY3JKTUZVRHA3TWs5TWFNWFpyVQ?oc=5",
    "title": "Voilà pourquoi l’inflation pathologique du Code du travail a fini par le transformer en pire ennemi des salariés français"
-  },
-  {
-   "cat": "rh",
-   "imp": 3,
-   "rule": true,
-   "sum": "Rappel de vigilance concernant les obligations de prévoyance fixées par les conventions collectives.",
-   "synth": "Concernés : Employeurs et services RH.\nImpacts : Conformité des régimes de prévoyance d'entreprise.\nActions : Auditer les contrats collectifs au regard de la convention collective applicable.\nÀ vérifier : Mises à jour des accords de branches.",
-   "date": "2026-12-09",
-   "src": "JDN",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVkgtQm9oSmFkNlVZcTlmRi1JRlJ0QnBOck82RVhycC0wdzhpMzIwUWR0bTYwVVJFUWJ3b0M5V0VEVXpSaFNwbC10cWpvWjFkZnU4aE9ERjVZQzZoYkxQVTd6bTh0Z3pNZ19fNndoMFVnMm9lTC0wYmp6dXpleUd5cHJNMTBfWF9RQ2VHenNuU0JpU2c2N3dsdU9JVjNZQQ?oc=5",
-   "title": "Prévoyance : attention à votre convention collective"
-  },
-  {
-   "cat": "societes",
-   "imp": 2,
-   "rule": false,
-   "sum": "Mise en place d'un guichet unique d'information employeurs pour le recrutement de personnes étrangères en situation régulière.",
-   "synth": "Concernés : Employeurs recrutant des ressortissants étrangers.\nImpacts : Simplification des démarches administratives de recrutement.\nActions : Utiliser le guichet unique pour les formalités d'embauche concernées.\nÀ vérifier : Procédures exactes sur le site officiel.",
-   "date": "2026-12-09",
-   "src": "www.ardeche.gouv.fr",
-   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQUEh0bHRHLWpseEhVSUE4LWFocHZaRlBscTA3ZElrYklXZXpCd3d0eEdnZHg3cXdmTmlObHQtX1VwY2N4Z3lkWW5vX05XSURxZWF6bkFNR2N5bDluc25naVVmRFVyNHFVNC1SVDFlcWJVTjlNUTNTWklYdXdVNWw4bzZOc2c4eV9MeTJkLWxxajZ1N0UxLWk5ZGl1NUdwRUZSZWx1ajg0c3B5c2RwWmNOdW9kQVlmSHJuckxvd2JwY2xGTTRjQjZQSjh1TnhhMGJPSDgxckdBY01OQ0NvcklrT0xvc2pUOEJsZU5RZWx0UVBlMDZwaE10MExkTzRYczVCNS1EdWlqMUcxcktWN2ZqLWgxLVBJQ3MyaFh6NkRmVjBYZ3FiaF8yMkJBckh3ZENoTmh1OHlPSHFMY1NLTl9ZZjA3QQ?oc=5",
-   "title": "Guichet unique d'information employeurs recrutement des personnes étrangères en situation régulière"
-  },
-  {
-   "cat": "fiscal",
-   "imp": 3,
-   "rule": true,
-   "sum": "L'article rappelle l'urgence d'accomplir les dernières démarches et échéances fiscales avant la fin de l'année. Une vigilance particulière est requise pour les clôtures d'exercice.",
-   "synth": "Concernés : Entreprises et contribuables.\nImpacts : Respect des délais de déclaration et de paiement pour éviter les pénalités.\nActions : Faire le point sur les obligations fiscales de fin d'année.\nÀ vérifier : Le calendrier exact des échéances auprès du service des impôts des entreprises (SIE).",
-   "date": "2026-12-08",
-   "src": "Les Echos",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYjRCOXRJUl9HMEJxdF9Qb3RIcFp2VFVOd1dQdldZY1hQUDFTQjhHc2xadGVUMU1Bc2RlMld0MnR6UnJqM2FqN3RVY3lKRFVyTWoxRmxYVWRnb21ab1Y3RlpDb3hZeV9NamRlSkp1UHlndmhsVjZoMzVvZVo5TEtyTXd4QmhyVHZHLS0zTDZMUU1iV1RkNkRzc1BMVVdWWnZDSmRyOHBHSDFlcTNPUGlJRXhrRlE3cU1MTlp6RTRWMVZ6dTBkaFgyNUp5TFBaaVdzek1UbGtZNA?oc=5",
-   "title": "Impôts : les échéances fiscales et les démarches à effectuer d'urgence avant la fin de l'année"
   }
  ]
 }
