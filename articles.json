@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "articles": [
+  {
+   "cat": "social",
+   "imp": 3,
+   "rule": true,
+   "sum": "Le journal Ouest-France détaille le calendrier complet mois par mois des échéances Urssaf et fiscales pour les auto-entrepreneurs en 2027. Cette ressource permet de mieux anticiper les obligations déclaratives et de paiement à venir.",
+   "synth": "Concernés : Travailleurs indépendants et auto-entrepreneurs.\nImpacts : Organisation de la trésorerie et respect des obligations déclaratives.\nActions : Consulter le calendrier pour noter les dates clés de l'année.\nÀ vérifier : Les dates exactes et seuils applicables selon le statut.",
+   "date": "2026-12-22",
+   "src": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTi02bFJBRTRiWUNFdEJXV2kyR3NWTmE3cEFqb09YUFRETVJmNWpvMXltQnNNdFlvcTg1X3VKQnNEbHNIb2tmQWw0UmRGLWhNVGpwY1U1YllFQUtjOTlmRHJRQlRibmM1LVFxTnB0b3QyQUVTVXNhV0YyREN3LU1Uc1QyYmJobURWdWVmMnY5NnRKemlhRlhwVWF2MmFkSGJHSUwwdnBCaTUtUnRkWkJhQUR0RzFHR0ZKMkRhY090Ui1FUkxiX3pzVFhrOU9jNW9lQ3ZZa0tqWVhheUhzaFRTclVkbXVud3pJYmcyZHBxMVpwZw?oc=5",
+   "title": "Auto-entrepreneur : toutes les échéances Urssaf et impôts de 2027, mois par mois - Ouest-France"
+  },
+  {
+   "cat": "rh",
+   "imp": 3,
+   "rule": true,
+   "sum": "Le Journal du Palais fait le point sur les nouvelles règles concernant la rupture conventionnelle et l'indemnisation chômage. Ces évolutions modifient l'articulation entre fin de contrat et droits ARE.",
+   "synth": "Concernés : Employeurs et salariés en fin de contrat.\nImpacts : Modification des conditions d'accès aux allocations chômage après une rupture.\nActions : Informer les équipes RH et adapter les conseils aux salariés.\nÀ vérifier : Les textes réglementaires de référence.",
+   "date": "2026-12-22",
+   "src": "Le Journal du Palais",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZkktYU1UYU5Fbk1MYWVDcE9oRllwZ2ZNSEUxR1VVb0VnVlBUSlN6MEd5N29la2V3UFR3MzJxSVFmNjgxSWNWa09tb3dxR0hNenlMaVRPbmswY1ZrbUpoX01rUVVjdERVUDdaUHRKTlhGZjM3R3BDOWZCMzQ3LUFYcFJJbGRVQ1o0aDZKZERraGp3d2RHeEszajVBcGVhTEhPN1hRR2hLUElSbldL?oc=5",
+   "title": "Rupture conventionnelle et chômage : les nouvelles règles"
+  },
+  {
+   "cat": "rh",
+   "imp": 3,
+   "rule": true,
+   "sum": "L'Echo du Mardi rappelle les nouvelles règles d'indemnisation chômage liées à la rupture conventionnelle entrées en vigueur récemment. La vigilance est requise pour le calcul des délais de carence et des droits.",
+   "synth": "Concernés : DRH, gestionnaires de paie et salariés.\nImpacts : Changement dans le calcul des différés d'indemnisation.\nActions : Veiller à la conformité des informations transmises sur l'attestation Employeur.\nÀ vérifier : Les consignes de France Travail.",
+   "date": "2026-12-22",
+   "src": "L'Echo du Mardi",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZEFzU01VZlhJZDdVdHp0VGlTY3ZqMXVCX0xIR0FQX296di1iUDNNcl9Ba0JMdUpGVFk2ckpWZ0xoVWlZUjh4dEIyM2FlZVJFdkJlNlRQVzJ4WWIzR0NFVHdfdzBxR01UajlvaTdTU2JqSlFSRnphd3VzTUZNaDQxdW1YQ2JjVDFBU2pGcmNIOGttQ01yTlpuU29RaVZkalp4eGMtbzNHdFB4Z3h1MHItWXlpUk80QVgzaGtKZDJxZ3d4RzZGbXlaakxSWGZYTGVWWXpmUDh5dWRKTExudWRn?oc=5",
+   "title": "Rupture conventionnelle et chômage : nouvelles règles d’indemnisation depuis le 1er septembre 2026"
+  },
+  {
+   "cat": "fiscal",
+   "imp": 2,
+   "rule": false,
+   "sum": "Suite à une hausse de la TVA, Canal+ enclenche la résiliation d'accords de financement du cinéma. Cet événement illustre l'impact indirect des modifications de taux sur les contrats sectoriels.",
+   "synth": "Concernés : Entreprises du secteur culturel et assujettis à la TVA.\nImpacts : Modification potentielle des engagements contractuels et financiers.\nActions : Analyser l'impact de toute variation de TVA sur les contrats en cours.\nÀ vérifier : La portée juridique exacte de la mesure.",
+   "date": "2026-12-21",
+   "src": "Le Figaro",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPemdUTkU5bjdWTDdybWFNWER3TkxYdFNWSExrUnNGVzhlYng2Wm1SV3hkbzFnTnVUcmJPaGFkcWNPNk55QmhxSmdHTjk0ZGpDODk2TF9rVW56TFFIN2RHbDhfV0h3eC0zek1NNU05X00yaU9CM3VWV2hZTVBzMkk1d1JscXBhMHJDakJtaVRmYWRGbjBpNGRaeFlTQkZZZVZuaDdKazZ0R1lEWW5iZm8td002TjlXMGFiMWtPbFJCaGkxN3l3LUxsSWR2aVJrc1JFNnVSd2tndG5DS0hPYXJxNkVIX0R0OHM?oc=5",
+   "title": "Hausse de la TVA : Canal+ a lancé la procédure de résiliation des accords de financement du cinéma"
+  },
+  {
+   "cat": "fiscal",
+   "imp": 2,
+   "rule": false,
+   "sum": "Sud Ouest rapporte que Canal+ va résilier ses accords de financement du cinéma à la suite d'une hausse de la TVA. Une illustration des répercussions économiques des évolutions fiscales.",
+   "synth": "Concernés : Entreprises impactées par des hausses de TVA.\nImpacts : Révision des partenariats et des flux financiers.\nActions : Suivre l'évolution des répercussions sectorielles.\nÀ vérifier : La confirmation officielle des résiliations.",
+   "date": "2026-12-21",
+   "src": "Sud Ouest",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVzdxWWlka0htWFE4VE5KQzJkVHpEWjZfNzREQmx3Zy1zcExyaTdFR0h5TldTdUUxSWtQdjRXaTFlN01EdjZnZFFTRDBncjBrWVUtWDAwWTZQeWxLYkZRZHlSWmNOSU9MZ0MyZGFqdjc0VzRiclVDUktQTnZGdUcyNVBKM0NFWnIxenJSUEk0bm03YzJnMkhCcnN5bVpHYm5ZVXNMZThYWXlLdHE2b0RDT1Z2R0wwNHNuSm9hY1dpRG5LbGk3U3V0UzBsdDgtOXJzRHhIamlic0h3cVBuTkRz?oc=5",
+   "title": "Hausse de la TVA : Canal+ va enclencher la procédure de résiliation des accords de financement du cinéma"
+  },
+  {
+   "cat": "fiscal",
+   "imp": 3,
+   "rule": true,
+   "sum": "La Revue Fiduciaire analyse les régimes social et fiscal des indemnités de rupture au prisme des lois de budget pour 2027. Une lecture technique indispensable pour le calcul exact des bulletins de paie de fin de contrat.",
+   "synth": "Concernés : Cabinets comptables, directeurs des ressources humaines et paie.\nImpacts : Ajustement des paramètres de paie sur les indemnités de départ.\nActions : Consulter l'analyse détaillée pour sécuriser le traitement de la paie.\nÀ vérifier : Les instructions officielles de l'Urssaf et de l'administration fiscale.",
+   "date": "2026-12-21",
+   "src": "Revue Fiduciaire",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPeWgybkxyMEswR2pLVU5iaEt1M3pEdC1YTlpWak0ycEt2WHkzcHM0aEN0TE5ySm1kOEtBZy1vbG11Rnk3OVJxbm13eUxEdFBfMENFb3QzNkJFZW9YX2c4T1FrVlkzM1gtSXlEMWpPdVBtUjIyZkhBenF5MVQ3RTVCeHFJSEZ5ZGY3RnpJY1YzVTN2QlJSNnJNSUFmdGhMb1hZY2xZTHFzQnE1aWVQQURXU2ZBQlhWQ0VwQlhhWjZ6SG84TkpYbGVfS0p3Rjh6YWQ3dFlqV2N4LVV6T21Ma2VydVRCYjZKWWhNS0psNms2UGVSMFdaeFVaVVNmNkNkZEYzZVg4WnQ4YVpNbXZyNEpEbU4wbG1XUQ?oc=5",
+   "title": "Les régimes social et fiscal des indemnités de rupture passés au tamis des lois de budget pour 2027"
+  },
   {
    "cat": "compta",
    "imp": 1,
@@ -33,6 +99,39 @@
    "src": "ABC Bourse",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLVhvSWFnTjRQU1VxcjBMSW5XNlhqRFY4SjVIdndvZThDR1VtNW85Y1ZGZzRQY3IzZ2VpODctbjVtUm5jN3lyNllVVlpnSXhoZ1FGVEZBMTlBLWlkNnlzS1kyb3FZU3EyZ3A4Ujh1QzZvb0hkT3pMQUItd0FON3djRVk5V1RGZW93eFJJOGlrRkN4dTlHVGxZVHRGOGllbEtYc0t5TGlBeTBpWk1tZ2d3VHlObTRnaWJpMm9kUzh3?oc=5",
    "title": "Groupe ADP estime à 80 millions d'euros l'impact de la loi de finances pour 2027 sur ses comptes de 2026"
+  },
+  {
+   "cat": "compta",
+   "imp": 3,
+   "rule": true,
+   "sum": "Les entreprises locales de Montendre s'informent sur la mise en place de la facturation électronique. Cette démarche souligne la préparation nécessaire des structures face aux évolutions réglementaires.",
+   "synth": "Concernés : Entreprises assujetties à la TVA.\nImpacts : Adaptation des outils de facturation et des processus comptables.\nActions : Se sensibiliser au calendrier de la facturation électronique.\nÀ vérifier : Les modalités techniques de transition.",
+   "date": "2026-12-20",
+   "src": "Sud Ouest",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeFY4cDFsbF9lbVRCUjFMcmxXRkU3bURmQUZKdXp4WTdSTG83VHg4RmR3dTI3MkZvdVVqWjlUVGxDd0h1TVJjYUVlRHVCUjRldmhJWkR3R0pZaURIanVIUURnSG5pWGRxcXBVbWdrZWpsSmNjYWdQQjkzZjF6VDJTNmlreGxKYkxuRTNKX0xHQ0oxaDNVcmFPWXNHdGZieUZiNktpQnZKRUpSRnI5Ukh4U0xfOWZxaGd3ZXZkd0wySzcydEhRR3BleHhBM000cUFIeUlsR2Nn?oc=5",
+   "title": "Montendre : les entreprises locales s’informent sur la facturation électronique"
+  },
+  {
+   "cat": "rh",
+   "imp": 3,
+   "rule": true,
+   "sum": "Le Budget 2027 prévoit une fiscalité plus lourde pour les indemnités de licenciement et de rupture conventionnelle concernant des dizaines de milliers de salariés. Cette mesure alourdit le coût global ou modifie le net fiscal des indemnités de départ.",
+   "synth": "Concernés : Employeurs, services paie et salariés concernés.\nImpacts : Modification du régime d'assujettissement social et fiscal des indemnités de rupture.\nActions : Anticiper l'impact sur les calculs de solde de tout compte pour 2027.\nÀ vérifier : Les seuils exacts d'exonération modifiés par la loi de finances.",
+   "date": "2026-12-20",
+   "src": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQVll4a3djR0NfaGdTQ0lLUzRoSmpsREZNQWhwREFTZlZEZjRTRlhVRmQyVDZtZ3IxeERZR1VyUzI3aXI2bUFnZy0tZHN6RU5NUFhuY3YtTDVQWG1jZFllbkJQNzBtdjlRamFLcWhKQU5TTW02LXVmekxQLW5HLUNyWFNRNC1EMVRzYlE2T0NxRTdYbURkU0w2aHIzdk5abDMwUnRELUVRaE4wVkhndVN5UHg2aHVFLWRUN0pjdmtQRnhUVEdPUzJvOUFaQ3NuMFNiMjR1R25yeVFYeWFNQkFBMmVEQmUxcDBEYTdGZUxnbkliOUE1Z1RYZlpaQ0s2a0piMng0VWhNSm9jQ3BPRHBCcGhVUlNST2NfTk1EVE56TFFQSk1Gc0RaRmhUMndzaXBIbG53QzhtNGhMUFhEWnJJMmozRFN0Zw?oc=5",
+   "title": "Budget 2027 : 40 000 salariés concernés par une fiscalisation plus lourde des indemnités de licenciement et de rupture conventionnelle - Ouest-France"
+  },
+  {
+   "cat": "rh",
+   "imp": 2,
+   "rule": false,
+   "sum": "Analyse juridique portant sur le retour d'un salarié chez son ancien employeur après une rupture conventionnelle et sa rupture pendant la période d'essai. Le sujet aborde la possibilité de faire écarter l'essai et d'obtenir réparation.",
+   "synth": "Concernés : Services juridiques, RH et employeurs.\nImpacts : Risque prud'homal en cas de requalification de la période d'essai.\nActions : Sécuriser la rédaction des clauses de période d'essai en cas de réembauche.\nÀ vérifier : La jurisprudence applicable en la matière.",
+   "date": "2026-12-20",
+   "src": "Hassan KOHEN",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX0FoV2YzTTZCU2lFVXh2b0VvZlowUXNPYm9GcEVodUEyZ1NMTkV2Ympxc19UVkFGalRXZnJFMG0tdVp3bmtNaldzWDFhZFA0NGVKMXgta1hOUGdCWktjTjJaVXZEdGM2d28zMFpVd0hidkdWWkNQdnc0WkJwNDRHcWt5QnlRcWNnQ290V3p4RlEzamRjYmNqOVZpZS12V0tXYWxUQlBGMA?oc=5",
+   "title": "Revenu chez votre ancien employeur après une rupture conventionnelle et remercié pendant la période d'essai : faire écarter l'essai et obtenir réparation"
   },
   {
    "cat": "compta",
@@ -297,6 +396,17 @@
    "src": "Revue Fiduciaire",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcG0yWTBVYVg2Mnk2VFpvVVZDb0VOQWE1Z05jZmRjb01Kd2E5ajltRkVROHVPa1Z6UDJDX25UT0UyQjJjRThrOFNIeTBHT2Mza09pZ2g3UjFlMTM5Nm1hNENsUF94Ykotbll1eHNJb1l5N2dSSXZLUVJNY0xySThYaWVxOWt2YmhXRjZwck5SdmlBb21KbUdTZWctMEV6VFQ3MzNPRENiS0dIQlFOS0w0eVl3?oc=5",
    "title": "Bénéficiaires effectifs : plus d'informations seront à déclarer"
+  },
+  {
+   "cat": "fiscal",
+   "imp": 3,
+   "rule": true,
+   "sum": "LégiFiscal présente les principales mesures de la loi de finances pour 2027. Ce texte introduit des dispositions majeures impactant la fiscalité des entreprises et des particuliers.",
+   "synth": "Concernés : Entreprises et contribuables en France.\nImpacts : Évolution des règles fiscales, des prélèvements et des obligations déclaratives.\nActions : Prendre connaissance du détail des mesures votées pour 2027.\nÀ vérifier : Les décrets d'application à venir.",
+   "date": "2026-12-17",
+   "src": "LégiFiscal",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUktVLWZUUmhDaVFKTWxEczVXVk9UMjRhcFFMdHJUdUROWnZoS3UzaWNkTlp6d0F1MmhuOE5fcWQ2RjczeWZFdkt0eHVFbGFPbjhtbGFuRFdySGNCVHA4bU8xTHBIcDZJM1htbkF3T0hnSlJ4MTRVTnpJU0JsaWFCbS1QVTZUSU9HdXc?oc=5",
+   "title": "Loi de finances pour 2027 : les principales mesures"
   },
   {
    "cat": "societes",
@@ -1210,116 +1320,6 @@
    "src": "Ouest-France",
    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNcUluM3F3bWhFOURhV0QzcFRvSXk4R25Mcm9PX0JLaDJLbDk5M0hUbE5XbFdjSkdveGhILVFVNWFSX2lOaXpnM3Zfc0N3aTg0RXYxWERRNXBwV0xpNkcwV1hlZ1djX21GWnp6alU0NGJrbzJWbFh3VlRNR3NTUUhsRzVhWnE4WXU0cExRc2RaSENMVHdrTW43YnBJUjRsS2FSdmh1ZjZ2WWtlSmRaMm5TUVdhSWloMTN5bzA2d2xGZkFxUjJRRm1rNUZ6V0ZNaHZtY084anZVeEhDdHMtV0djNVp5eUp6XzZ3d1BHWFhnU2Q5WjdhNU9CUXdpMXNKbVY2X3FFTEoxcnVnR1plRVEzMTh3Z1o3MDlvdFlIbFEyMA?oc=5",
    "title": "Votre bulletin de paie évolue à partir du 1er janvier 2027 : tout ce qu’il faut savoir sur les changements à venir - Ouest-France"
-  },
-  {
-   "cat": "social",
-   "imp": 3,
-   "rule": true,
-   "sum": "Le BOSS apporte des précisions sur l'opposabilité de sa nouvelle doctrine 2027 concernant le fait générateur des cotisations et les salariés sortis des effectifs.",
-   "synth": "Concernés : Gestionnaires de paie et services RH.\nImpacts : Sécurisation du calcul des cotisations sociales.\nActions : Consulter la mise à jour du BOSS pour adapter les pratiques de paie.\nÀ vérifier : Les critères d'application pour les anciens salariés.",
-   "date": "2026-12-11",
-   "src": "Revue Fiduciaire",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOS2FEcnRGTS1WTFJ0N05POUd5UWRqckVDcDFuR0dfTm5nN2hFcTV0cG5tZnJsN0xITDNpYmhZZWVyczhOb0M2WGg3ZmxuNFE2RnBaM2xEelNDbGlacmZKUHJCNTB2aHN3WlBlRDROYm5UVWtteGJibmYzQVFWa3dZVHB4TEtsa0hhbkFlT3cwVjdweE96MHB6Y3ROcEt2ZExzcndOZ0hfZUlSXzUxT1c5X0kwNnZFekVQQ05ScDdoRTJhaWZiYkR0bDJ5YnZNRjRIVU0zUHpGMkFzMnVQV0JyQmF0M1lORmhqYmlRV1gxZEk0a3dLVUdoNzZlcVdRaHNxclV1NEJVSm5NMkQ3aEkyeFNZUkE?oc=5",
-   "title": "Fait générateur des cotisations : précisions du BOSS sur l'opposabilité de sa nouvelle doctrine 2027 et les salariés sortis des effectifs"
-  },
-  {
-   "cat": "compta",
-   "imp": 3,
-   "rule": true,
-   "sum": "TVA et facturation électronique : deux échéances à anticiper pour les centres auditifs en 2027.",
-   "synth": "Concernés : Centres auditifs et professionnels de la santé concernés.\nImpacts : Respect des obligations fiscales et de facturation.\nActions : Anticiper les échéances techniques de 2027.\nÀ vérifier : Spécificités sectorielles.",
-   "date": "2026-12-11",
-   "src": "L'Ouïe Magazine",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYUlNd0JsalJQZU83VkFsX0RlUVV0cWF1c09nU2dEb3pYRTMwb0JNWm44ZVBrSHpyN2MzbWVpNm5ycXBHNjFmdXduWTAwYURrY1k2XzJycEtka1VKZ0ZXU0hnYUNYR05YOEhhSHFFYlRiaU0zb0EyazhYNHBtSzB2U1JUTEZ6YzlzZFNScWhwSkhrdVFETWJ5aXZ0M29kcmNUaW8yWkFzRGtVTDdlT0pjVkRLN01JUVkxUFVvUGpqdEp1RWJ0cFJQSDhmUk5EZw?oc=5",
-   "title": "TVA et facturation électronique : deux échéances à anticiper pour les centres auditifs en 2027"
-  },
-  {
-   "cat": "fiscal",
-   "imp": 3,
-   "rule": true,
-   "sum": "Le passage au régime réel normal est prévu en 2027 pour les entreprises au régime simplifié de TVA.",
-   "synth": "Concernés : Entreprises soumises au régime simplifié de TVA.\nImpacts : Changement d'obligation déclarative (CA3 au lieu de CA12).\nActions : Anticiper les nouvelles modalités de déclaration de TVA.\nÀ vérifier : Seuils de chiffre d'affaires applicables.",
-   "date": "2026-12-11",
-   "src": "Le Journal des Entreprises",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNN2k4b21vMU5RVDIxeGJJYXczRzdqa053RVdzYzFHRS1JQTVvMGRyZUhfcU42YV96MXdlaXZOUk1CcGFIWEFpVFVDdFdwUW16ZVNsenRTc2MxRGROMDNnWnlkd092N083UDgxd1htdnh3Ymc4WXpSdHgzajlwVUt1eGtKZXhZU3dyMFFZN1FGTWwzMU1fX3h6MU52STREM2FVb2k1Um5sdjFVdWZ4WkRYRFgwUEhlMkw2MXU2SlpKTDU1ZVJ0cXhZWFl2UQ?oc=5",
-   "title": "Les entreprises au régime simplifié de TVA passeront au réel normal en 2027"
-  },
-  {
-   "cat": "fiscal",
-   "imp": 2,
-   "rule": false,
-   "sum": "Suite à une fuite à la DGFiP, la mise en demeure de l'État constitue un référentiel de sécurité pour les entreprises.",
-   "synth": "Concernés : DSI et responsables de la sécurité des données en entreprise.\nImpacts : Exigences de sécurité renforcées.\nActions : Mettre en conformité les systèmes d'information selon les référentiels.\nÀ vérifier : Recommandations officielles de sécurité.",
-   "date": "2026-12-11",
-   "src": "it social",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNR0VCMGJkU2NCYU9sM0tYeEtqWXAyUl9fWlNuTDVTMDdiNE9kcjI2OV9BcGN2YWRsSnRmd1FJQ0lkQ090VzVpakxWS1pNaUJBbmxKTGkzX3JFTVNoeUFKNXNxc3lwNWFvaEhjU0tOaTMxWHdUd3ltOG15UGttbm9vOGx0N0g4REU4aFFsdFRDcTgwTHljakRLQ3U0SjdLZDA0Nk02bm9tdzVTWG5OQUY1ZVY3YV9xMk5mS0kyNEFVcEN0MUt1WDBseEJEdkUwRXFiTkM5dDdRSXVZVm92eVIyOWwzQVZuNzg?oc=5",
-   "title": "Fuite à la DGFiP, la mise en demeure de l’État vaut référentiel de sécurité pour les entreprises"
-  },
-  {
-   "cat": "fiscal",
-   "imp": 3,
-   "rule": true,
-   "sum": "Rappel des déclarations de CFE à effectuer en cas de création, reprise ou cession d'établissement en 2026.",
-   "synth": "Concernés : Entreprises ayant opéré des mouvements d'établissements en 2026.\nImpacts : Établissement correct de la CFE.\nActions : Transmettre les formulaires requis aux services fiscaux.\nÀ vérifier : Respect des délais spécifiques.",
-   "date": "2026-12-11",
-   "src": "Éditions Francis Lefebvre",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTTUwRVNIUW5fV0QwQzU1bUsxUGVnekZTQzNuN3kwREJ4c3RCZDRnTXQwU3dSRFlJdGJTaTZnRHF0ODd1YkRWVDhLcjYtRTRlOWtwejVBWEItMkY4NENoemtaU0M3RVZURUpKN3V2X24yQTNqSExVQXc3QVJCZGVLNllXYlFZeE94UWxVaF9LbHl3RDRCUjcyT1hlcUw1ZWNlSXVKMUZQWEt2NmYtYkhZVENrS25SeHdyOFUwajM0S0c3aTRpd2k3UTJ0UkZnYWFVX2h6bklfaTE?oc=5",
-   "title": "CFE : quelles déclarations effectuer en cas de création, reprise ou cession d'établissement en 2026 ?"
-  },
-  {
-   "cat": "rh",
-   "imp": 1,
-   "rule": false,
-   "sum": "Débat autour d'un éventuel contrat de travail unique en remplacement des CDI et CDD.",
-   "synth": "Concernés : Employeurs et syndicats.\nImpacts : Projet politique sans traduction juridique à ce stade.\nActions : Aucun.\nÀ vérifier : Propositions de loi éventuelles.",
-   "date": "2026-12-11",
-   "src": "BFM",
-   "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQdXFYLVpmbHk5eW4xM1NLUUJhRV9HUHZQZ0pnUFdZanBZaHBidlI4YXZqb3gtOFp0elJtU2Y2R0lYYlBjeHcybTFGTXNjRGdxVW1vOVFhdHAyVG1uelVPMnVGYW9YeGpGSjVFbG44elFTUi03bGhVUnRkcW5wYk12ME5sc3ZHMm1YRmRqNFpxR1RMb0w3QkMyXzdWN0Vfd1J6RWFwRkN0djEzbmF6a1pSY0VKdUw3TjczQ1QwRUpZbFRZZkNzLWdoUm9FenNVbzZmbkFudWlkVUp4RTR2U2ZEVlo4c29XRDk0c1ZPTmFTblh6YWh5b0NDLVZZQnQwemY3S09rSGNMdzVSVWxBcWtfYnBHRUxMVlhUZ29udkwwM2pnSnNIMW83UVNRWVFmblFmRm1nZlVnRzBsYUpkZFdKdk9CRVpPcmtWWnNVWGEzWS1TTzhy?oc=5",
-   "title": "Sarkozy et Valls y avaient déjà pensé, sans aller au bout, le patronat lui-même est réticent: c'est quoi ce contrat de travail unique que Lisnard défend à la place des CDI et CDD?"
-  },
-  {
-   "cat": "rh",
-   "imp": 1,
-   "rule": false,
-   "sum": "Le Medef Île-de-France auditionne des représentants sur l'emploi, la formation et le code du travail.",
-   "synth": "Concernés : Organisations patronales.\nImpacts : Échanges programmatiques.\nActions : Aucun.\nÀ vérifier : Propositions des candidats.",
-   "date": "2026-12-11",
-   "src": "AEF info",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNWxwOVE5QjJjS21LLUQ5RjNOS2RRYmJOOTVFR1RHcEE5THA2M2hkTTZHNWYxRXZfMWdlNjFpWk54ZFdaa3NURzdMTk1TUlprcVBiemhhSkRBYkh3bk53dTQxX19zSzhhejEzMC1MN2xhUmhEcERKZmNCSVJFa2lyY2xPX1VRUUVEVTdEMHl0NXBJRlN4VEVhWm5Td2dicVR2T3lLSk9fNkVRWmtfLWdxTGJfZl8yb245WmdOcXVxSHVKcDJ6NUF0QmgyMGI1NVAzOEIwVmRhX19nVnowZ0ljRVVDME1CaUZacElEZA?oc=5",
-   "title": "Emploi, formation, code du travail... Le Medef Île-de-France auditionne les représentants des candidats à la présidentielle"
-  },
-  {
-   "cat": "societes",
-   "imp": 1,
-   "rule": false,
-   "sum": "Thème détecté : societes, à surveiller.",
-   "synth": "Concernés : Dirigeants, juristes et formalistes\nImpacts : à évaluer après lecture de l’article.\nActions : Contrôler statuts, registres et formalités concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
-   "date": "2026-12-10",
-   "src": "Actu.fr",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWXRaMnZUS3FUMnZfRURibWI3Q2Z5NE9ZVXJDYjlwVnlyVDVYSFFjaGZyTHhSaVhzN0RncmprQUtaWVk5c2h5TGNpUTRjWW5EUjRWc2F0bXpueVNlTVI1ZlRRM0lZbUtkb2JCSTlsT1JuSnpEeUlmdkNWTXhvX0REaVozYTlBRlZMS0VhWkpEM1NIa2ZyNUN4SENQbzBDMmp4bFNhNGwxWFN0OU0wRDFlZUFPNExPVTgwZFYtdEZqRmJOYlBDNVdrYURHaXI?oc=5",
-   "title": "Prouesse chirurgicale de 20 heures : une 4e greffe de visage réalisée avec succès au CHU d’Amiens"
-  },
-  {
-   "cat": "social",
-   "imp": 1,
-   "rule": false,
-   "sum": "Les entreprises doivent prêter attention aux attentes de la société pour préserver leur réputation, leurs ventes et leurs talents. Le silence des employeurs sur ces sujets comporte des risques de gestion des ressources humaines.",
-   "synth": "Concernés : Directions des ressources humaines et dirigeants.\nImpacts : Nécessité d'intégrer les attentes sociétales dans la marque employeur.\nActions : Réfléchir à la communication interne et externe.\nÀ vérifier : Stratégie RSE de l'entreprise.",
-   "date": "2026-12-10",
-   "src": "Les Echos",
-   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPdUNyc2dvY0RFR1kyVUt1OGMtTnBfX2k1dDRtZGVyc0VROEU5WlM1LW5uNzV1YURiS3pRS3kxZFFYcHVzM2JfZnRxczFJOUdzdWVWVzBRTjVGc0VVTHAzUVY1Vlh4UHR1YTQxOUx4S3F5Y05RcTZmWTZnaTZ0TWpKT0t6Q1hscHoxc3RYOEZNMmN5MEZBczNIU3NIUzFFQ1AyLWtiejhoN3BHWWZQWWVLYXdnNEhpc1dQcG9ZWGgyQnNOc1IxTTB6b0NIWTlZOHZIMTNqdkk2TGdFQ2o1b0s3TGF6VFNlcTRPaUFZdUVpektJaTh6bW5DUTIwUE1OUTZHZjZCMHA1SjhUZzZTcmNnRzhyRVFMM2J6NmYtbTE0M1UzRnd5OXc?oc=5",
-   "title": "« Le silence se paie en réputation, en ventes et en talents » : pourquoi les entreprises ne peuvent plus ignorer les attentes de la société"
-  },
-  {
-   "cat": "compta",
-   "imp": 3,
-   "rule": true,
-   "sum": "Rappel sur les obligations relatives à la facture électronique pour se préparer aux échéances fixées en 2026. Les entreprises doivent adapter leurs processus de comptabilité et de facturation.",
-   "synth": "Concernés : Toutes les entreprises assujetties à la TVA.\nImpacts : Obligation de mise en conformité des logiciels et processus de facturation.\nActions : Vérifier la préparation des outils de facturation électronique.\nÀ vérifier : Calendrier officiel et modalités techniques.",
-   "date": "2026-12-10",
-   "src": "Generali",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVWdNNnJsZlZfcmdUY0tDNVI4SGdlWUFhUkYxUTJXMVQ3UER6dWRLMXJHMEl5THRQTUdjRi14aEdqV05nZGRFM1NnWUw3SHVYRGI3ZThld251UDNCMFl5S0R6NkZMQ1FXc2VEUk5mSTJsR1A3X2NMbmpKZkRaZWVDVkRn?oc=5",
-   "title": "Facture électronique: vos obligations pour être prêt en 2026 ?"
   }
  ]
 }
