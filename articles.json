@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "articles": [
+  {
+   "cat": "social",
+   "imp": 1,
+   "rule": false,
+   "sum": "Thème détecté : social, à surveiller.",
+   "synth": "Concernés : Employeurs et gestionnaires de paie\nImpacts : à évaluer après lecture de l’article.\nActions : Contrôler le paramétrage de paie et la DSN concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-25",
+   "src": "Radio France",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYXUxYWxuMElLeFI0WkFkSUtkSnRzQ29SQ1VfZ2UtWlZxU3FJSUxLZGo4bS1vV3p5X0lNc1V3N0dNMldjeXNsc0trX3pOalllV2M4OVdxSDhlN3NidW1yUVpXVUpjMTZUeUI2NGRSd0c2d1lCaXVEcEkyc1ZocHZ6SEp1UUF5cXo2REE2OUREajdPV0k4bWJTakRta3FvZU1QYThSMndKUTg3NWlY?oc=5",
+   "title": "Comment paie-t-on nos courses ?"
+  },
+  {
+   "cat": "social",
+   "imp": 1,
+   "rule": false,
+   "sum": "Thème détecté : social, à surveiller.",
+   "synth": "Concernés : Employeurs et gestionnaires de paie\nImpacts : à évaluer après lecture de l’article.\nActions : Contrôler le paramétrage de paie et la DSN concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-25",
+   "src": "Reda KOHEN",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUUtWVFQtLVR3cnVneXZrMXBqVGJhYU14MFI4YkRsdk4zS3pUMFpycVFkak12bl9kMS14el84ODRvc0VNeEZnM2hkRTFSS0Y4T19XcUlrYWlUdG4tblRBWXJYX0poOWZGd3A5NzRrMFhsUFpZMUthWXdva2UtaC1PLUhXajd2Uk1EUzE1Wmp5c214THFDNXpMTkhIdFFqVDJRcVJGLQ?oc=5",
+   "title": "Arrêt de travail jamais déclaré à la prévoyance, refus hors délai : obtenir réparation de l'employeur"
+  },
+  {
+   "cat": "social",
+   "imp": 1,
+   "rule": false,
+   "sum": "Thème détecté : social, à surveiller.",
+   "synth": "Concernés : Employeurs et gestionnaires de paie\nImpacts : à évaluer après lecture de l’article.\nActions : Contrôler le paramétrage de paie et la DSN concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-24",
+   "src": "Le Figaro",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNR2lLZm5VeDZkZDB3X25fR09mcFlKWkdYRno1V1VzV283MFRodlc5NHlKcWFYRVV6eU5KeFJIeTFxTWZvaUFwNjJyOFBtdEkyUVVxUGhmWGxmXzdUMFJDdTRodzJTS2dlUTIxT21ESTdkUnBlWWhGS3Z4LW93OHl4VFBpMjNSelVIUUFtbnpsS2l6UENUZ09kR0RTeWZLSWNSamViNDkwdVNqX3JYSEhNUkRHcUlsdEg2LXllRVdQc0VaV0FzYnNYdTN0Y0xEOEJqeVhMWEIxZU55Y2xiVHFEejRIejcwLVdCZWdLUGJLMEdVbzZiNGNqS0U2dlg3WkU?oc=5",
+   "title": "«Je vais mettre KO mon boss» : dans les coulisses de la guerre verbale entre Cédric Doumbè et Jake Paul avant leur combat de Noël"
+  },
+  {
+   "cat": "social",
+   "imp": 1,
+   "rule": true,
+   "sum": "Thème détecté : social, à surveiller.",
+   "synth": "Concernés : Employeurs et gestionnaires de paie\nImpacts : possible changement d’un paramètre de paie ou de comptabilité (taux, plafond, barème, échéance).\nActions : Contrôler le paramétrage de paie et la DSN concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-24",
+   "src": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HcmdMcU9NSVFCUUdLZkRLRWdhRzdhdzExRFJiYzA3U3BtdFJuU1NTSE5Td3pMcG5rb2VjUUIzc3FCNlRXY3ZIMkJRbnA4djJ5V0ptR3c2QnBpek9UOGJkTzR3?oc=5",
+   "title": "Les cotisations sociales des micro-entrepreneurs directement prélevées par les plateformes à partir de 2027"
+  },
+  {
+   "cat": "societes",
+   "imp": 1,
+   "rule": false,
+   "sum": "Thème détecté : societes, à surveiller.",
+   "synth": "Concernés : Dirigeants, juristes et formalistes\nImpacts : à évaluer après lecture de l’article.\nActions : Contrôler statuts, registres et formalités concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-24",
+   "src": "20 Minuten",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSnprWjBJWkZTNlJtaEpVdnBRRlRJQmQzTW40dXE5Q1cwdXNSNWVSVEJ0cURodUFJWXBoX0FzS0Znc0VheWEySGVTbldTek1NaUpEZHJtXzFHTVkwNzk2Z3RaejEyUmxGY0tMcWdzbE1uQW5kYUZkd05TRVNtMDlIeXZoLTh3Nkl4SWxRWXZHMV9FUlpxUUxoWXkwVEIzMTJfUXJLZmVDUERvcmNib0V2X0R3?oc=5",
+   "title": "Opéré pour une greffe de pectoraux, il se réveille avec des seins"
+  },
+  {
+   "cat": "societes",
+   "imp": 1,
+   "rule": false,
+   "sum": "Thème détecté : societes, à surveiller.",
+   "synth": "Concernés : Dirigeants, juristes et formalistes\nImpacts : à évaluer après lecture de l’article.\nActions : Contrôler statuts, registres et formalités concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-24",
+   "src": "20 Minutes",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMGVUNkRMemZrT05uRU1ERXRFT19fUlRWUG5LOWRlWVQxVmRBcnZyQmFHbm1vSG5ubzhsSktITVJ4VjJ1UzRLSzlCS3BReGJDUnU1a21CQWZhQ2x1VVl0ZFJTSlF5Rm9WODdoYkd6MS04VjRWbVlvb0otal80MU96eUJwS1dVRWZISG85ZWdMa3Axa3dkQkJSRXRucVYtSmNOQkVJS3otZ3FGYWc2VTk4MUlBd1lRbTNOMVJ2bnNCNm4?oc=5",
+   "title": "« Mes cheveux étaient ma plus grande source d’insécurité »… Lizzo se confie après sa greffe"
+  },
   {
    "cat": "social",
    "imp": 1,
@@ -77,6 +143,17 @@
    "src": "Saumur Kiosque",
    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNRkxEUjR0YndDTUR6UmtROEJ5QTNIUVIyenNpQy1mempnNmJPcVJuSlNTb1hmSTdyTGRTMFVBYmJhbVJtNG9FSTFGdkk4Rndqb2g1VjdpcmJJOHFQRXdPc0lFUTk2QWQ3SmVHRmFrQlVuSERuZ1ByT0g4R0NpU1RHMGJ1eldiMkd3bnBQY25ldWxRWi1kRjdLTXpNOWgyMm9OcUNEWjBnRU94Szl5akcxM19qYU1mM2thbkQxdU83T1o5d0FsY2dFOWphY1B5Nk1tRHBlTjFrNFVvazRnR1lfdjhoRl81OUFtWVZjbldKWFZWRDNuTlVLRFk5VEgwY2xl?oc=5",
    "title": "Saumur Val de Loire. Des permanences du Guichet Unique de l’Habitat dans quatre Maisons France Services dès janvier 2027"
+  },
+  {
+   "cat": "social",
+   "imp": 1,
+   "rule": false,
+   "sum": "Thème détecté : social, à surveiller.",
+   "synth": "Concernés : Employeurs et gestionnaires de paie\nImpacts : à évaluer après lecture de l’article.\nActions : Contrôler le paramétrage de paie et la DSN concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-23",
+   "src": "Culture RH",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CbnluY1Zpb0hUN21hbEE1M0lkTnNaa3g2a25kV2Vnb3hjaHowVnhadXJUZG5TYlA0cXJmWk1zZHNNRnRGVnd2OGY5MWZnUkktVWFWSTZB?oc=5",
+   "title": "Tendances Paie 2027 : les 5 enjeux à retenir"
   },
   {
    "cat": "social",
@@ -222,6 +299,28 @@
    "title": "Trop-perçu de salaire : voici le délai strict du Code du travail au-delà duquel votre employeur ne peut plus rien exiger"
   },
   {
+   "cat": "societes",
+   "imp": 1,
+   "rule": false,
+   "sum": "Thème détecté : societes, à surveiller.",
+   "synth": "Concernés : Dirigeants, juristes et formalistes\nImpacts : à évaluer après lecture de l’article.\nActions : Contrôler statuts, registres et formalités concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-22",
+   "src": "info.gouv.fr",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd0hGZmF1QVFYTHRERWVOR3dFMlpqdFpiQ29Oa09nSEVUT3NvVmVWOUZ6UVgwNWh3b2h1dDlhZ1ZFcFNiVFdZYkdkY2hma1h2U2RfX2Rsa1NaUlRYU0JSWFg4VWtmdnN0TmlWbURuM19zaE9SM0xyVTNzMXptTk9raGEzNjRPRzByRkxLNktVWDUwdDdWajZrVGY3d3dqNDdNV0ZmeDJhX0ZJLWs?oc=5",
+   "title": "17Cyber, guichet unique pour les victimes de cybermalveillance"
+  },
+  {
+   "cat": "societes",
+   "imp": 1,
+   "rule": false,
+   "sum": "Thème détecté : societes, à surveiller.",
+   "synth": "Concernés : Dirigeants, juristes et formalistes\nImpacts : à évaluer après lecture de l’article.\nActions : Contrôler statuts, registres et formalités concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-22",
+   "src": "AutoNext.co",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1pREdyblpLZnAtdWxFUENHN1lpcU5naGdkSG9XUnlNUUhPLTFiLWo3cVFYRVdUdEFQZHZwREVzbzZFaEZqa1lZcDU5SHVvLVlSbHpXdkpuUk9kaDdWLWt0UGJObXlhcVdxOFZLbXdZZzhiVEtoa2ttamU1RQ?oc=5",
+   "title": "La Sunrise SR-01 greffe 233 ch de Hayabusa à la Mazda MX-5"
+  },
+  {
    "cat": "social",
    "imp": 1,
    "rule": true,
@@ -360,6 +459,17 @@
    "sum": "Thème détecté : social, à surveiller.",
    "synth": "Concernés : Employeurs et gestionnaires de paie\nImpacts : à évaluer après lecture de l’article.\nActions : Contrôler le paramétrage de paie et la DSN concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
    "date": "2026-12-21",
+   "src": "Editions Tissot",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeTUyZFo1SXZndzg4OS1DelRCRUU4YnM3OE1PV0xkWGNOZDVHdkNlUlhOWG9aR05SNmNLbGN6SGtwMHI5QzF5VEY2YzN4RF9OYzA2MVFhMWdyNlQ4Z3g0c3BfSVdIQktLbGJsa3UxRTNJMEhJaFBPTzR5WVJMdjB3TXRZTmVDc3gtMEloQVd5VlprSE9sVnlrOUNGazB4RTRreGpQLWF0SHRkczZhVm9NSldMQXZkREE3TDlxOHRDOUpoTVk2V3VLNFA5cnAtSDlDVXVyREFpRQ?oc=5",
+   "title": "Financement de la Sécurité sociale 2027 : le projet de loi est définitivement adopté"
+  },
+  {
+   "cat": "social",
+   "imp": 1,
+   "rule": false,
+   "sum": "Thème détecté : social, à surveiller.",
+   "synth": "Concernés : Employeurs et gestionnaires de paie\nImpacts : à évaluer après lecture de l’article.\nActions : Contrôler le paramétrage de paie et la DSN concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-21",
    "src": "La Réclame",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmOHBoWFp1SkxIemtNaXNNZHBZS0lxOS1oUUdScUJfQmxxM3ZyUS1KX2NiVVV6c084LWJUNmZHdnpyNktnbmU2bmJqOEdXNDZvOFRERnZR?oc=5",
    "title": "Le petit frère de Lamine Yamal devient égérie de Boss"
@@ -484,6 +594,17 @@
    "src": "ABC Bourse",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLVhvSWFnTjRQU1VxcjBMSW5XNlhqRFY4SjVIdndvZThDR1VtNW85Y1ZGZzRQY3IzZ2VpODctbjVtUm5jN3lyNllVVlpnSXhoZ1FGVEZBMTlBLWlkNnlzS1kyb3FZU3EyZ3A4Ujh1QzZvb0hkT3pMQUItd0FON3djRVk5V1RGZW93eFJJOGlrRkN4dTlHVGxZVHRGOGllbEtYc0t5TGlBeTBpWk1tZ2d3VHlObTRnaWJpMm9kUzh3?oc=5",
    "title": "Groupe ADP estime à 80 millions d'euros l'impact de la loi de finances pour 2027 sur ses comptes de 2026"
+  },
+  {
+   "cat": "compta",
+   "imp": 1,
+   "rule": false,
+   "sum": "Thème détecté : compta, à surveiller.",
+   "synth": "Concernés : Cabinets comptables et services comptabilité\nImpacts : à évaluer après lecture de l’article.\nActions : Vérifier les logiciels, procédures et clôtures concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-20",
+   "src": "Presse Agence",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMlBaUVlDTWJuaXREVmxMTGU0NF9WekZvVm5kaEFXTHZsT3J6eFF6NmZkMXRkYm85dG1JV1N1Y1hJUE9NdlFyTk9rYnhma1EtMXYtMGxxR0ZJOGJjNkh0RnV4WUFwVlFyVURuYXB3UzJMRnpkTGtNYmg0SllfNTNOa1RDejl6bll5V2NZLVZvVXJBSExiNi1Jd0tGYlFfMTVJejlJRWhOcDB5NE9WS2hUWA?oc=5",
+   "title": "Facturation électronique : Generix traite 20 millions de flux"
   },
   {
    "cat": "compta",
@@ -1199,127 +1320,6 @@
    "src": "Ouest-France",
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWTk1T0FoTkpma1otQ1otWVFjdHNGUURBOTdKS1o0MlZFNWJxblJLX3pZT0todkpnMi1SQmlyaXRWOTdISFF6bEoxMHdqYURVdVRXSEYwU1Y0cndYa2lINDE3OVQzT21WazNDaDFlV1BpWVc2Sy1zUjFNYUg2c1pfN0FKdHhUVmRBbUFuN2pOY0dseDNIRlQyQ05jSmdvZjRYSmxFd3ZsaHJZOWlWU0hxQmZPOWVDNGZmNVlCRnh6LXlDN0NjS0x5TFVVTUIwaEF5QmhrUU96TzN2eEZYV3RkRGN4eG9OSlJoQlBFTmE5UWR5cDFYS0Nn?oc=5",
    "title": "À Muzillac, un guichet unique pour organiser l’aide et les soins à domicile - Ouest-France"
-  },
-  {
-   "cat": "societes",
-   "imp": 1,
-   "rule": false,
-   "sum": "Thème détecté : societes, à surveiller.",
-   "synth": "Concernés : Dirigeants, juristes et formalistes\nImpacts : à évaluer après lecture de l’article.\nActions : Contrôler statuts, registres et formalités concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
-   "date": "2026-12-15",
-   "src": "L'Est Républicain",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbElNQllWRC1WWERiQnRYZGZENVZla0loTmxyUUJKcHR0QUR2QkZGQ2RSOVZaNFZfUWhjVW9NenRwQUdOZFB6ekZMVG5EVVdWb0ZrZjdvT0puWGF6cWZvdktuVzZjNWFIeUxOaDlLNVVHX3lyUlJqVDl2QU4yYUstMEtDdi1Ub19pSmYzeEROOGc3dnh1amg5REkyYzU5NXNWbmNPNXBtc3dUbHFDeTdPY1FuTEw?oc=5",
-   "title": "Pulnoy. Pour ses 20 ans, le Relais petite enfance passe à guichet unique"
-  },
-  {
-   "cat": "social",
-   "imp": 1,
-   "rule": false,
-   "sum": "Analyse portant sur le niveau des prélèvements obligatoires, impôts et cotisations sociales sur les salaires en France. Le sujet aborde la proportion des prélèvements par rapport à la rémunération.",
-   "synth": "Concernés : Salariés et services paie.\nImpacts : Compréhension du coût du travail et des charges.\nActions : Information générale.\nÀ vérifier : Méthodologie de calcul de l'étude.",
-   "date": "2026-12-15",
-   "src": "Le Revenu",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUmNINEVfcnpMaDNFQ3VPOXB2djNNejJOMl93RXNsUzREVmhjQW5KS2lRNE52T3FmQ1NmaEJmcmxLSkdBQWZKMlVSalNqS295Vm50NUpleUlMZjVmb0VTSkEzVkljVlRqdW1BaUFUaDZKbkY2dzUwTFUzNjNQTzJpWU90a2tlSm44TnFZaEY5Y242dHN6YUxBM2pJQ1UxVEFBaVQweERhYWlDaElnOXRFbVFudGR5RFFmVjVDd1EwenMzYWVLRHBCdHI0VEN1Vzg5ODIwNUc0VldkMk5DeGVEbzJqTS1YZzd2R2VkODNRWUZyTkJDMF9xYzRn?oc=5",
-   "title": "Impôts et cotisations sociales : l’État prélève-t-il 50 % des salaires ?"
-  },
-  {
-   "cat": "rh",
-   "imp": 2,
-   "rule": true,
-   "sum": "Informations syndicales concernant le régime et les règles applicables aux ruptures conventionnelles pour l'année 2027. Un suivi des évolutions réglementaires est nécessaire pour les gestionnaires RH.",
-   "synth": "Concernés : DRH et gestionnaires de paie.\nImpacts : Évolution potentielle des conditions ou indemnités de rupture conventionnelle.\nActions : Veille sur les textes applicables en 2027.\nÀ vérifier : Publications officielles à venir.",
-   "date": "2026-12-15",
-   "src": "SE UNSA",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wTktvUE1oUFBWNnBKLWd4UUJMTnBTYjJhMi13OTI3d0tOSnVwY3J2ZnR3VlhLd2lxRy1VZm1xSHlBdkpTY01QLWdodkZ6S0pjNWQxSVRGbVh2dmIyeUZFNFcyWkl5cm9IbFdKOUhDT1ZNTWNHZXc?oc=5",
-   "title": "Rupture conventionnelle (année 2027)"
-  },
-  {
-   "cat": "rh",
-   "imp": 2,
-   "rule": true,
-   "sum": "Synthèse des 13 changements intervenus en 2026 en matière de droit du travail impactant les pratiques des ressources humaines. Les employeurs doivent s'assurer de la conformité de leurs procédures internes.",
-   "synth": "Concernés : Professionnels RH et employeurs.\nImpacts : Adaptation des processus internes aux nouveautés légales.\nActions : Passer en revue les 13 points recensés dans l'entreprise.\nÀ vérifier : Application effective dans les conventions collectives.",
-   "date": "2026-12-15",
-   "src": "Helloworkplace",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5STGtyNG15eDU4MzRNbXVzUUdwNWZ5eUZWanZIR05tSkVLMTR1OFVnODZQcFNpODJ6RXl6X2RXb0V3VGRpSHctYjZacFNlckY4V0NBaUNfckItcURBdmRPQzFjQVgyNHVzcHVPYXVoWEt2bHFidFE?oc=5",
-   "title": "Droit du travail : les 13 changements de 2026 qui impactent vos pratiques RH"
-  },
-  {
-   "cat": "rh",
-   "imp": 1,
-   "rule": false,
-   "sum": "Débat comparatif sur la longueur du Code du travail français par rapport au droit suisse. Le sujet aborde la complexité de la législation sociale française.",
-   "synth": "Concernés : DRH et juristes en droit social.\nImpacts : Aucun impact normatif immédiat.\nActions : Simple revue de presse.\nÀ vérifier : Source de l'étude comparative.",
-   "date": "2026-12-15",
-   "src": "Radio France",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdlJjUzBkTDFKenRSRUYwZHdfUUppRnJsSEFzaDhScXZ5eDc2QzBucGFjMVU1TG5Xb2M1RDVjZml4RDJOeHBMcDdsZklPUkw2dnlYUkNqTm9waXVpaFdHeDBvV0E3UExhRmEzZV9mUjdtMUMwcE5ZMDNMM29uMkEyOWRRamx2TVdqNlVYQ3JpeDVUMnc5aEZVTVU1a2VJaHVZTUdodWliVWcxWlBYcEx5U3d3?oc=5",
-   "title": "VRAI OU FAUX. Le Code du travail français est-il trop long par rapport au suisse, comme l'affirme David Lisnard ?"
-  },
-  {
-   "cat": "fiscal",
-   "imp": 2,
-   "rule": false,
-   "sum": "Thème détecté : fiscal, impact moyen.",
-   "synth": "Concernés : Dirigeants, services comptables et fiscalistes\nImpacts : à évaluer après lecture de l’article.\nActions : Contrôler les déclarations et acomptes concernés et leurs dates.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
-   "date": "2026-12-14",
-   "src": "LégiFiscal",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQWd6NXpGb3JtZDMxblJYX0JNR0ItR0ZTNi1LbUt5RlQ4dENiZEI5aDFEMXYyc1BvMU9fdHliSUdzeGdnSklpT2tPRXhrbzdEemdBby1KLWZfQlR0c1V1NU84amhpSjBnM1RHUzN4QVdkM3drTUY0d1ZoWHkwU1NmNjVkZldRZC0tclV5d3dSUUlUd0t3RXQtakYyWE92SlBMejFuN2FSZWpVdTVwWkV6MFdyWQ?oc=5",
-   "title": "PLF 2027 : ce que change vraiment le texte du 49.3 par rapport au projet initial"
-  },
-  {
-   "cat": "social",
-   "imp": 2,
-   "rule": false,
-   "sum": "Une analyse portant sur des millions de bulletins de paie révèle qu'une large part des salariés a perdu du pouvoir d'achat depuis une certaine période. Cette étude éclaire la situation salariale globale en France.",
-   "synth": "Concernés : Salariés et employeurs.\nImpacts : Analyse des tendances salariales et du pouvoir d'achat.\nActions : Suivre l'évolution des rémunérations et des politiques salariales.\nÀ vérifier : Consulter l'étude complète pour le détail des données.",
-   "date": "2026-12-14",
-   "src": "Ouest-France",
-   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQVUFtRHljbG9rdkk1S21qNklrSHZrUDhtdHlOR1RUeW13alA4OVN5TkE1amw2NFZrM1UyWGloT1BxVFdFNFo2SFU5c3hZNTJ4bE1lcGQ5TVplbGVsWjNiTzR3WUR5NjBNUWk4S0Q2QjJySHhvYmRNQ19fMy1UR00tdTIyQmZqOFlrNVZwRzdoWUttbjQ2akxJTWZld0ZyR0YxRk5RSmRCaVMyR1NtcXM4bWsxbFc4VmhZYUNJYUI4MGttTWFRQTZLUVpXQWhKcHhRT21xcTZrVXVWM0xLWnRvODh5NUtrUmw4UWYwcjh3Y0Z5dUJKWmJLSEhpN1ZSUmtFeGNudWZUb2IxN3BEbnlYbzk0dXpXX3FoMzFCLW1jWDAtNUR4WkwzOVQxME5HNzh4NGJ2SGpDOA?oc=5",
-   "title": "EXCLUSIF. « Près de quatre salariés sur dix ont perdu du pouvoir d’achat depuis 2021 », révèle l’analyse de millions de bulletins de paie - Ouest-France"
-  },
-  {
-   "cat": "compta",
-   "imp": 3,
-   "rule": true,
-   "sum": "Point sur la mise en place de la facturation électronique obligatoire et ses changements induits. Un enjeu majeur pour l'organisation comptable des entreprises.",
-   "synth": "Concernés : Toutes les entreprises assujetties à la TVA en France.\nImpacts : Modification profonde des processus de facturation et de transmission des données.\nActions : Anticiper la transition technique et logicielle.\nÀ vérifier : Le calendrier exact d'application selon la taille de l'entreprise.",
-   "date": "2026-12-14",
-   "src": "Banque des Territoires",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ2VGM0tSUEhON2l4anlyUnJrdFlFS1lEcTVtTzFFVVJsWV9aQTlXWlFoTENtNjcyY1R5VDZRbnZxUmlpY1ZWVlREeXZnMXJWRTRvcG5EVC1MdUFnb0VOckFnMDJxbFF0dWJZTWtNdW5jVGZ4bklwRWJ4VTFVSnhoXzlrb192cGgzdFBfSFJVYk1iQ3dPUXRKWnlsWE8wcFNPMHZobDJnTXBjZ29yWmc?oc=5",
-   "title": "Facturation électronique obligatoire : quels changements ?"
-  },
-  {
-   "cat": "fiscal",
-   "imp": 3,
-   "rule": true,
-   "sum": "Un tour d'horizon des actions à mener en matière de TVA avant la fin de l'année. Un rappel crucial pour la régularisation fiscale des entreprises.",
-   "synth": "Concernés : Services comptables et fiscaux des entreprises.\nImpacts : Sécurisation des déclarations et régularisations de fin d'exercice.\nActions : Réaliser les vérifications d'usage sur la TVA collectée et déductible.\nÀ vérifier : Les seuils et régimes applicables selon l'activité.",
-   "date": "2026-12-14",
-   "src": "Éditions Francis Lefebvre",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWnhYeE1mYTN5ZHQydlVTZktPM0duc2paRTlzZzVLY25zdGlLTGNNd0xkOHF6RWlWSXdRaXl2M3J3SFpZdG12WEg5TC1veFdfVnNsYWRkODE1WW51YWRsUFdkbUNqRkpHZUF4VExvS3RoNkdneVlGZ2JGQV9FRFU0bmdYbzY3VTBZTzI4X2F4cng4amhXOExETEtVX3NyQWZ2bnNVZE82R2txbElkMkhFYmZFUUQ?oc=5",
-   "title": "TVA : tour d'horizon rapide des actions à mener d'ici la fin de l'année"
-  },
-  {
-   "cat": "rh",
-   "imp": 3,
-   "rule": true,
-   "sum": "La Cour de cassation opère un revirement majeur concernant le report des congés payés en cas de maladie. Une décision à fort impact pour la gestion des RH et de la paie.",
-   "synth": "Concernés : Tous les employeurs et services RH.\nImpacts : Acquisition de congés payés pendant les arrêts maladie et report de ces derniers.\nActions : Réviser la gestion des compteurs de congés payés et adapter les pratiques internes.\nÀ vérifier : L'alignement exact de la jurisprudence française sur le droit européen.",
-   "date": "2026-12-14",
-   "src": "Éditions Tissot",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSGE4V2swcGdrVFpSWmtaX0FSYWZWRWpvVjREMmxPeVM0R0s0YUFBUldPNWhONTRtdnAzS3o3RkVEeXFIOHp3c3BLR3ZPbzdTNjFiQ1E1NUp3YUZBYXpDUmY4UG5iZWkwVW1PRXlVMVV3VFFCSC00N2tFRUhEVGk2RE9mTVNaQ0xKX2dpcVg0V2JtUWVaT2tJOWVrbzJka241TzJqbVhBa0dWX24wRDgwejdxN2FYSWRyRjV2b1N4dF9XdThEN0JNc2hyNzR4SkxHTnRmcG1fZHM1YVpEc0E?oc=5",
-   "title": "Report des congés payés en cas de maladie : la Cour de cassation opère un revirement majeur"
-  },
-  {
-   "cat": "social",
-   "imp": 2,
-   "rule": false,
-   "sum": "Les micro-entrepreneurs se voient appliquer une limite de paiement des cotisations Urssaf par carte bancaire. Ce plafond est fixé à 1 000 euros.",
-   "synth": "Concernés : Les micro-entrepreneurs soumis au paiement de l'Urssaf.\nImpacts : Impossibilité d'utiliser la carte bancaire au-delà du seuil pour régler ses cotisations.\nActions : Privilégier un autre mode de paiement (prélèvement, virement) pour les montants supérieurs.\nÀ vérifier : Confirmer les modalités exactes et les seuils applicables auprès des services de l'Urssaf.",
-   "date": "2026-12-14",
-   "src": "Entreprendre Service Public",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aWEVaZnExalp5NVFiYWxHVU4wSlRieDJHY0drekxoODd6NnE0QmNtYlpESE9EbzlEM1g0T0h3T29mc2hOMUI2NlJlSEU5cDlmcW1vNzhweGFBVG40N0xlN3VRUy0xSzl1Nlk1OXR3?oc=5",
-   "title": "Les micro-entrepreneurs ne peuvent pas payer l’Urssaf par carte bancaire au-delà de 1 000 euros"
   }
  ]
 }
