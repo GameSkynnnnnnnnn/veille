@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "articles": [
+  {
+   "cat": "compta",
+   "imp": 2,
+   "rule": false,
+   "sum": "Un article aborde les démarches à suivre en cas de radiation ou de liquidation judiciaire d'un expert-comptable. Il détaille la récupération des dossiers et l'indemnisation des clients.",
+   "synth": "Concernés : Les cabinets d'expertise comptable et leurs clients.\nImpacts : Risque de blocage dans la gestion des dossiers comptables et fiscaux en cas de défaillance du prestataire.\nActions : Sécuriser la transmission des pièces et vérifier les conditions de reprise des dossiers.\nÀ vérifier : Les procédures exactes auprès de l'Ordre des experts-comptables.",
+   "date": "2026-12-27",
+   "src": "Reda KOHEN",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTEVNLUtCVzFYTTNHMTJ6Rmh6N1NTN1FwRldkbThBSl9NQ0lpeFRFODFUMXpibjVOalRVZFB2Um1DVVcxWmVWbWRHQ01vdGZ6cjJEVDN6T1RIWmU4MTFCTFJKNkhsc3dreDNDZV8zTzFxY2UyWTJsRlo1N2cwSGNpLTdPTF9rRk9YdFgwaFB6MWphX3VQVkNjU0JjdzlKQjBtdVY3c1hYdFd6WktpTmQtODBlWWNwUFp0ZDlLa2h3SWZVZw?oc=5",
+   "title": "Expert-comptable radié ou en liquidation judiciaire : récupérer ses dossiers, limiter les pénalités et être indemnisé"
+  },
+  {
+   "cat": "compta",
+   "imp": 2,
+   "rule": false,
+   "sum": "La conformité en matière de facturation électronique ne suffit pas à garantir une sécurité totale. Les PME doivent redoubler de vigilance face aux risques informatiques.",
+   "synth": "Concernés : Les entreprises assujetties à la facturation électronique.\nImpacts : Exposition potentielle à des failles de sécurité malgré le respect des normes.\nActions : Auditer les solutions techniques et renforcer la cybersécurité des flux.\nÀ vérifier : Les recommandations des éditeurs de logiciels et de l'administration.",
+   "date": "2026-12-27",
+   "src": "Beaboss.fr le site des dirigeants de petites et moyennes entreprises",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeml3TGZEaDVaLVhUd1pfVkQwamVPMUQzb1laR09lNEtJWmtxak9HdzZ6ampLYmtpeVdpYl82ZkZmUXRCTm1aclpKell4NTRrYlJiQXVsSDMxZDk2U3dpNEVFSzRtelBuZnRvWGppSkdrd0RyVUhtTXlfQzVERGQ2azlUMmpmZkNkMzBvTEdVNjRDdFNxS0dhOEIzSllUbnBNRXFwWDBmUUc0c1I30gGyAUFVX3lxTE9YRnduclJRdU1KQWxoQlA2NGR6Y29LU3NUWTlKZEozUU8zREtsZmp0T1FXWUhyb3V1OXMyQVJmLXFsR3QyckloMTk4dldmdEoxa052bURZVUpxNkNlXzRXNDRieUpkSTFtM1NqanRtSmZkNkxfZjZVb1E5SlJHcXNJV2Q3MncwWC1SQVBZTExPSmdObXg4QVVsdDA3TlJyVG1PS2U2SG9ObVFyc2Q4TzQ5Q0E?oc=5",
+   "title": "Facturation électronique : la conformité ne garantit pas la sécurité"
+  },
+  {
+   "cat": "social",
+   "imp": 1,
+   "rule": false,
+   "sum": "Gabriel Attal aborde le droit au brut dans une vidéo relayée sur les réseaux sociaux. Cette intervention questionne la lisibilité des bulletins de paie pour les salariés.",
+   "synth": "Concernés : Les employeurs et les gestionnaires de paie.\nImpacts : Sensibilisation accrue des salariés sur la structure du salaire brut.\nActions : Expliquer si besoin la composition du bulletin de paie aux équipes.\nÀ vérifier : Le contenu exact de la vidéo pour identifier d'éventuelles annonces réglementaires.",
+   "date": "2026-12-26",
+   "src": "attalpresident.fr",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM293dDRUN1hRZnFxYmowd0RUTDA3Mk1pbEt4c01zeHk0V0NCcm5pSTh6X1dTQzdCN2FHaWhvblJVOXV5c1NvRU1MN3VWQVJlX05aWUlCRlQyZC1kdlRVS29oVkhtbWtKVDRyMDUxQ1ZwNndXWDN6TUcyLWF6SXZVckdnRVZBNDNFdUJndw?oc=5",
+   "title": "« Attal qui tipp-ex nos fiches de paie là ?? » : dans une vidéo, Gabriel Attal explique le droit au brut"
+  },
   {
    "cat": "social",
    "imp": 3,
@@ -597,6 +630,17 @@
   },
   {
    "cat": "rh",
+   "imp": 3,
+   "rule": true,
+   "sum": "La loi de finances intègre plusieurs mesures notables intéressant directement les ressources humaines. Les professionnels doivent analyser ces nouveautés pour adapter leurs pratiques.",
+   "synth": "Concernés : Les services RH et les employeurs en France.\nImpacts : Modifications potentielles des charges, des avantages ou des obligations légales.\nActions : Prendre connaissance du texte officiel et adapter les processus RH.\nÀ vérifier : Le détail exact des articles de la loi de finances concernant la gestion du personnel.",
+   "date": "2026-12-21",
+   "src": "Editions Tissot",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZXVOZU1WTjI5aWZOQ3prTTJDaFplOV9abVJwMkxlTHhYb3B1MHZHNGhPSFNMMzNEbDB4b1d2MXlDRlgwR3VvRUVuOUExajNPTXU2aDJ3c0x2aUYyMmphVnRnZUZVR09HRkV3WDhLUTdhMlk3STVqbC1RWl9DMWIweTA3akJxdWFrQXlIR0huMzNKdVF2a0psUm9yN3phQk9iZ2JLamh1aGIxQXp0N1dzSmhtWnJBRmhRLW44eTFSN3FmQ1VvV3dNQlJKTWtRMkJaQ19aREhGSWxrUQ?oc=5",
+   "title": "Loi de finances 2027 : les principales mesures qui intéressent les ressources humaines"
+  },
+  {
+   "cat": "rh",
    "imp": 2,
    "rule": false,
    "sum": "Une étude précise si les élus du CSE dans les structures de moins de 50 salariés ont l'obligation de rendre des avis. Cela concerne le fonctionnement des instances représentatives du personnel.",
@@ -748,6 +792,17 @@
    "src": "ABC Bourse",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLVhvSWFnTjRQU1VxcjBMSW5XNlhqRFY4SjVIdndvZThDR1VtNW85Y1ZGZzRQY3IzZ2VpODctbjVtUm5jN3lyNllVVlpnSXhoZ1FGVEZBMTlBLWlkNnlzS1kyb3FZU3EyZ3A4Ujh1QzZvb0hkT3pMQUItd0FON3djRVk5V1RGZW93eFJJOGlrRkN4dTlHVGxZVHRGOGllbEtYc0t5TGlBeTBpWk1tZ2d3VHlObTRnaWJpMm9kUzh3?oc=5",
    "title": "Groupe ADP estime à 80 millions d'euros l'impact de la loi de finances pour 2027 sur ses comptes de 2026"
+  },
+  {
+   "cat": "rh",
+   "imp": 2,
+   "rule": false,
+   "sum": "Le passage en auto-entrepreneur pour un ancien employeur suite à une rupture conventionnelle présente des risques juridiques. La question de la requalification de la relation de travail est soulevée.",
+   "synth": "Concernés : Les employeurs et les anciens salariés en contrat de prestation.\nImpacts : Risque de requalification en contrat de travail par les prud'hommes en cas de lien de subordination.\nActions : Éviter les montages ambigus post-rupture conventionnelle.\nÀ vérifier : La jurisprudence applicable sur le travail dissimulé et la requalification.",
+   "date": "2026-12-20",
+   "src": "Hassan KOHEN",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVFoyZ2ZGbi1aa1VnV0IxQXM3X1lmMEZzUmstQUg3c1NBTEZid0JEU2laaEVJTWFpYV93aC03cmFXY3FqY01uTXpoWExPamtfZ1I0d2pjOUJabDZBRlB3eERhTUtYMGI1M3RvNzBnTmdEcUUwODVOckxZTEo3X1VJWlBPQ3FzSkFJWUVyaF9BNXMwRDB0OWVMWW5JNjlfU3ZXR291ZmtzM1EyX2JaWkQxemJTZW5XX2ZnMzdWTjZ3?oc=5",
+   "title": "Auto-entrepreneur pour son ancien employeur après une rupture conventionnelle : faire requalifier la relation et contester la fin de mission"
   },
   {
    "cat": "fiscal",
@@ -1265,61 +1320,6 @@
    "src": "Reda KOHEN",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV2doTlpNRVNkSmx1V0Y1ZmdFYXJrU0d6R1VPZ2YwMkMxN2lnamNpSmk2VldlUlZTb3BMRGFZVTR2bENPOFlETmVDSmgzcy1TZHpiUWh0alhwQW1tcFZ6QkdTXzVkc0ZVMHZ2LWtqT0NITGU2UTRtWGstaGNBdkJRMG9kcDlhaTRYUXZGNlZGd19JckxaTzdueXFXcnYyRVZ0YVJMeHFacm14TmM1c2pNZHBaaGY?oc=5",
    "title": "Facturation électronique : votre éditeur de logiciel fait payer la mise en conformité, que pouvez-vous exiger"
-  },
-  {
-   "cat": "fiscal",
-   "imp": 1,
-   "rule": false,
-   "sum": "Une analyse met en lumière l'ampleur du manque à gagner de TVA pour les États européens, évalué à des milliards d'euros.",
-   "synth": "Concernés : Les directions fiscales et comptables.\nImpacts : Renforcement potentiel des contrôles fiscaux sur la TVA à l'échelle européenne.\nActions : Maintenir une vigilance accrue sur les déclarations et la conformité de TVA.\nÀ vérifier : Les évolutions réglementaires européennes en matière de lutte contre la fraude.",
-   "date": "2026-12-17",
-   "src": "JDN",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNHNPeFppbm5kT0w4NUU1dndzbVlhdE4wb0t6U3ROT0RNMzF5d1dGX2JJWWJfVEdCQ2c0OC0tTWM4ZUpzblAwLU0tbXlKd01EMjRHOG1FSXMyYm43X0FLTTdCUFdNM1FPcEpqdmJxVlZfUVB4MHhOTU9kTTFBQ2hPS1EtSjFRbHZHVmlKcFFGbkJDd1dlcXhNU0ZjMVg2NzQwWENnUDQ0OWJ1dXNrOE1ZaDI1UVpKdHFqelRmVFR4ZGg3Zw?oc=5",
-   "title": "Pourquoi les Etats européens perdent 125 milliards d'euros de TVA chaque année"
-  },
-  {
-   "cat": "fiscal",
-   "imp": 2,
-   "rule": true,
-   "sum": "La Capeb formule des propositions au Parlement incluant une baisse de la TVA et la rénovation par étapes. Ces mesures ciblent la relance de l'artisanat du bâtiment.",
-   "synth": "Concernés : Les entreprises du secteur du bâtiment et de l'artisanat.\nImpacts : Évolution potentielle des taux de TVA applicables aux travaux de rénovation.\nActions : Suivre les débats parlementaires sur le projet de loi.\nÀ vérifier : L'adoption effective de ces propositions dans les textes fiscaux.",
-   "date": "2026-12-17",
-   "src": "Le Moniteur",
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQVGN2WjFVQnZuUEprZkRua3l2X0xYRm9teXJSY3R3Z3FyWEVvRTJ4ODhJcjZFeEZKU2dRT0NIUnhjSHhRalhoQmZjQWhydUltNWk0S1ZldzE4SVIyRVoxcUsyRk43Q3lWZnVxVWRrdHRYQ29qc2NOV1VUdEVOUnl0Zk9rQzNTeDg3QUtoVzBmLVdTaTByUUtPMU1DakFNYzR1VFdqN0xmd1luUkJYVk9PbXNlYUlSRzF5d0FKVzB4Z0w0NThPdkkwc0tPdmZYcmM3SGlOSDl2WE4xa3ZUTjRESE1TTlQwb1JvdDVmVEJBeUhzVUdKaEkyX1lTaEJQYXBvc0puWVJmV2JmaXZzUDlVZ1B3?oc=5",
-   "title": "Baisse de la TVA, rénovation par étapes, GME... La Capeb veut faire sa loi au Parlement pour relancer l’artisanat du bâtiment"
-  },
-  {
-   "cat": "social",
-   "imp": 1,
-   "rule": false,
-   "sum": "Thème détecté : social, à surveiller.",
-   "synth": "Concernés : Employeurs et gestionnaires de paie\nImpacts : à évaluer après lecture de l’article.\nActions : Contrôler le paramétrage de paie et la DSN concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
-   "date": "2026-12-16",
-   "src": "France 24",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTzRialkzQ09WY3hFX1p5QU5tazc0cFVNVWtOd09mMkVLQnB0YzJ6WDUzbGQ3TGxRMTlCV2tJaEN3cjZIYmtuQUJjdWZsbkJvRDdLRU4wOUJxcGpEMVQ3U2tIQzdZT1lDNENIRm82a3RxdGo2TW9UV19rLTc1VHpBMUtqS29DRXJzNmlya2E3bjRybmo0aFNOQjJnWG9EZXFpNXZZWFNLZ01GQ3BiRXdYYW1VN2RsUzdjbG9yLThCNFpoYm8xVW01TmZyMA?oc=5",
-   "title": "Google paie un milliard de dollars pour solder les poursuites sur l'IA destinée aux jeunes"
-  },
-  {
-   "cat": "societes",
-   "imp": 1,
-   "rule": false,
-   "sum": "Thème détecté : societes, à surveiller.",
-   "synth": "Concernés : Dirigeants, juristes et formalistes\nImpacts : à évaluer après lecture de l’article.\nActions : Contrôler statuts, registres et formalités concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
-   "date": "2026-12-16",
-   "src": "Renaloo",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQT2xhRGk3N3g3RVBlM3BnTW0tU3M1M0doTVpGVjQ1RDFXNDB2TkFhOGNzcXJxT2ZnRmdMMUZDM2JhRVNycEp3ODg0WE9BVmRENFc4VzBhcFNKU0tYanZ0S2pEOU9ORzJmUEJSZWo1NTBTc05IeGFIXzhzU2tIUlpMWEJMQ1d3LVpNNnB5dmZ4ZXkyMU02TmFuaXVDUnAyMW9jU1BURnBUZWIxX0xIaTFsVERPTmQ4Q2g4RDR3TWJlNkluX1djOEJLMmZYUkc1VTdVTmo5SGJhX0VSb3Rrd1hVanNJUmZ6eENRaGU4NEs2ZlUzcmRiSDJlNE1SazhmWDgt?oc=5",
-   "title": "Nous refusons un plan greffe au rabais - Répondons enfin au besoin de greffes de notre pays ! Objectif : au moins 6 000 greffes de rein par an d’ici fin 2031"
-  },
-  {
-   "cat": "societes",
-   "imp": 1,
-   "rule": false,
-   "sum": "Thème détecté : societes, à surveiller.",
-   "synth": "Concernés : Dirigeants, juristes et formalistes\nImpacts : à évaluer après lecture de l’article.\nActions : Contrôler statuts, registres et formalités concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
-   "date": "2026-12-16",
-   "src": "L'Argus de l'assurance",
-   "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxNX3JDRzlRblVJU29LVm9OaENPNGZnNjFETm8tOU40WnVIazZZVTNuN1VkOVcwUkROemY5SUpVdDF0Q2dBTm9tZG53YWpZbTZNdWh6d1RQTnE5UHdhQUhRWnRjbkVNUHlTT2tvMVBMUzdzVG5hNGRZcE15YUtWNjFGTDliYkNaMnRfY0xTcks3dVdxQU1MOVdsMS1FU0xGQmNMZkpyUTFiUlY1RHhJcUo1RWY2Z3J4U3FHY2l4RnczbHdmY2xZTFFVNXRZdkFHX1BSdXRodnBtZnlTelZKTTRScUxqRnBndjRYS0dwOTFFRlV5b082SzR2cDhEM3dNaDU4SHhUenY0SHh5OHB3SnRBdFhpLUJMb0l6NHBQcUFIS2JCSkJVUGtnQzZwOTl3bElyMmdoLWJJM19Jdm1YNWJPaGRaaFhFdEJQVWw0YUdJNk5zNDNfV0I4MWVQZzVHVGZzQTIyWHdLVnlXM1hEMzFrYl9fQlprRnIw?oc=5",
-   "title": "David Lisnard : le candidat à la présidentielle évoque un guichet unique sur la santé, une proposition qui n’est pas sans rappeler la Grande Sécu défendue par Jean-Luc Mélenchon"
   }
  ]
 }
