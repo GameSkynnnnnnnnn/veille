@@ -1,6 +1,171 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "articles": [
+  {
+   "cat": "social",
+   "imp": 1,
+   "rule": false,
+   "sum": "Thème détecté : social, à surveiller.",
+   "synth": "Concernés : Employeurs et gestionnaires de paie\nImpacts : à évaluer après lecture de l’article.\nActions : Contrôler le paramétrage de paie et la DSN concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-28",
+   "src": "JeChange",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXVONmhBb1N6SUU0a2lWb2dKcGdOMEVxd3dpY2hvQjJMaVExWjZQTHMwYVU1Tmd4bGZXdC1GVVJsRUhQVVhkalZ4bEdHV0lNNU5uR0VFWlNSdWJ3M01tQXpMVFpqUS1ScXRhdFpRN2piLVRPUWRwMWh5T0xudXJBSXNmbTRxUzhQakJwVXF1QWhORWp0R2FYWGI3eHRZWFhfS085UnBtR2Zja0hfUDd2NlluRQ?oc=5",
+   "title": "Vinted, Leboncoin : le fisc peut désormais donner à l'Urssaf le numéro de Sécu et le portable des vendeurs"
+  },
+  {
+   "cat": "social",
+   "imp": 2,
+   "rule": false,
+   "sum": "Thème détecté : social, impact moyen.",
+   "synth": "Concernés : Employeurs et gestionnaires de paie\nImpacts : à évaluer après lecture de l’article.\nActions : Contrôler le paramétrage de paie et la DSN concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-28",
+   "src": "Actu.fr",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQV2ZwQkhVMkEtRGFIblhtUG4wQXBhQjFERHgtQWV3VEttX2tQR3YtRWdFVlNFNzlGQ1FIOHlXRmlaVU16SFJYUl9ZNlFpTmRaQy1zWHk5ZDdiZkZabXpZTVZJbXNNWVMyMHdibmlLdnRDVHZPMHRPaWZ1djZVanZOWmZsbnJyVTBOajJiRjNkVVA4VTBQNUNRTFB6X2FpMjhoZ0x3NFJLcnNZeTNmd2JGQllBYzRHeHZad2U4aUl2OVBLSHZHcUVGcnBieHpFSVFIZUVydTRTcFVLR3JvV0E?oc=5",
+   "title": "Les vendeurs de Vinted et Leboncoin bientôt fichés par l'Urssaf ? Ce décret facilite désormais les contrôles"
+  },
+  {
+   "cat": "compta",
+   "imp": 1,
+   "rule": false,
+   "sum": "Thème détecté : compta, à surveiller.",
+   "synth": "Concernés : Cabinets comptables et services comptabilité\nImpacts : à évaluer après lecture de l’article.\nActions : Vérifier les logiciels, procédures et clôtures concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-28",
+   "src": "LE MONDE DU CHIFFRE",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUWQ4NXg3dXdKbV8wS3N2bjB5TWZGT3JmaWpJYi05YldkRDI5OFhKUDktU0I3TnUyWHI3MVJHUmVTSnJ1S2g4RE5RTjZCd2NyZ25TVU5HWDdPOXRGZ1JlUFR0dEJ5RG1NMWFNR01ZNE9pdUlnM0JmSzBnb2VKUHlxWW9SWVBpOUl2QmtSQWRDcjdlMXhFNWNtbnFJcUVRbEpRZWxZMUI2ZS1lZGlYckZKb3VRY3VDQWtib1VfUURuQnFOdw?oc=5",
+   "title": "À l’ère de l’IA, l'expert-comptable devient le validateur de confiance"
+  },
+  {
+   "cat": "compta",
+   "imp": 1,
+   "rule": false,
+   "sum": "Thème détecté : compta, à surveiller.",
+   "synth": "Concernés : Cabinets comptables et services comptabilité\nImpacts : à évaluer après lecture de l’article.\nActions : Vérifier les logiciels, procédures et clôtures concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-28",
+   "src": "IT Social",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ0NJSmxKNFZ1dXJYdWVQUm5HZldiTHRCWFNhNHI2bENFTmlYdXFhbHB4cTlrX2JvU2RxeDNiUFFFcU5pV0FuYV9ZRjhyZGRWbEIzSzkxcDJ1ZVBHQUE5WmhaUnI0OXlCdDR6MWQ4bjRkQlN3Rmx4c1BTVmpYRW5oakt0TDdBeE5KTDlNLUx1NGwydjU0eGc?oc=5",
+   "title": "Facturation électronique, où traiter les refus entre l’ERP et la plateforme agréée ?"
+  },
+  {
+   "cat": "compta",
+   "imp": 1,
+   "rule": false,
+   "sum": "Thème détecté : compta, à surveiller.",
+   "synth": "Concernés : Cabinets comptables et services comptabilité\nImpacts : à évaluer après lecture de l’article.\nActions : Vérifier les logiciels, procédures et clôtures concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-28",
+   "src": "La Gazette France",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSGM1dEg1dWZZb1BnUVdZekRKN29tVEwyLUcycWh5bkswQU43SzJQWEsxMkdzYVdYaVQ2RktpcXZzOFFleVdGUWdBNGtuckRsa1hFS3g4Z3NBSnBIdk5iSTdiekJOOHA4RWd4YjR0Q3BaTXRHMlF5SU0ySGJ1endNUG5WbHJYV1p0NUZQMUZENGRpQQ?oc=5",
+   "title": "La Facture électronique : et si c’était plus simple ?"
+  },
+  {
+   "cat": "fiscal",
+   "imp": 1,
+   "rule": true,
+   "sum": "Thème détecté : fiscal, à surveiller. Date repérée : 1er janvier 2027.",
+   "synth": "Concernés : Dirigeants, services comptables et fiscalistes\nImpacts : possible changement d’un paramètre de paie ou de comptabilité (taux, plafond, barème, échéance).\nActions : Contrôler les déclarations et acomptes concernés et leurs dates ; date(s) repérée(s) : 1er janvier 2027.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-28",
+   "src": "Libnanews",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQmw3WnY1ZFRFTnl3dUI3d2NiY21iYTRMNENjckMyRkp5OHZ6V1lJZ2dhWVdxTml0Zk1ha2VqVmRKaldwLU5RTGNYNElpWm13eFJDdGh2Zjhab3h3dUE4Z09QUGNRNUZFMnNzSnEzMTBERnZKNV9Qa1BrR1pQXzQ4SHFkOFlqdHhoNTZzQVl2a1lNRWo5U0tjQV8ycEtSSE1hMFI4?oc=5",
+   "title": "Belgique : le seuil de franchise de TVA passe à 26 000 euros le 1er janvier 2027"
+  },
+  {
+   "cat": "social",
+   "imp": 1,
+   "rule": true,
+   "sum": "Thème détecté : social, à surveiller.",
+   "synth": "Concernés : Employeurs et gestionnaires de paie\nImpacts : possible changement d’un paramètre de paie ou de comptabilité (taux, plafond, barème, échéance).\nActions : Contrôler le paramétrage de paie et la DSN concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-28",
+   "src": "Reda KOHEN",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZnNUNDFJZjJZV1V2VWVCamhlRk4yQ2Q3M19ObkxIakVFNVJSLU94bUxhZ19DXzhxRlkxMUdlWGxMLWwydFgxcXh4LTY2ZmQ2THVVUzhkSnFVNWdCTGlzRmp3Z1dlQTJHS19ya1g0dXhfUmRpRjRuR0lTSVhSNFJXNlN2a0R4Z0pKUThicmJ0cmFZYUdNbVZSM3JQNVc2dElha0ljdldaM2FQZHJJdzBTTUxJWHlYZXhnQnZn?oc=5",
+   "title": "Cotisations de retraite impayées, employeur en liquidation judiciaire : faire fixer votre préjudice au passif et demander la garantie AGS"
+  },
+  {
+   "cat": "rh",
+   "imp": 1,
+   "rule": false,
+   "sum": "Thème détecté : rh, à surveiller.",
+   "synth": "Concernés : Employeurs, services RH et CSE\nImpacts : à évaluer après lecture de l’article.\nActions : Mettre à jour contrats, règlements et pratiques RH concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-28",
+   "src": "Reda KOHEN",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSFdpblR4SGN4N0pndFo4RC1malFKRTRRSExaUlJJYUd5T2c2M0FveEVkUndXQUQtNF9JamFNaHpCVS1kbDVaa01qLXpveDJXdnJDZENSRjZNNk9wbTJCbXIxNm9iUEVGeFlYT25Zd0VBZS02dlhwU2ppbEJjZnl3bUVoVUNQRm43U045RGpGeTcyQjlQT0pKY1BuSms2ZlU?oc=5",
+   "title": "Transaction de licenciement opposée à votre demande de prévoyance : vérifier la renonciation et réclamer la rente"
+  },
+  {
+   "cat": "societes",
+   "imp": 1,
+   "rule": false,
+   "sum": "Thème détecté : societes, à surveiller.",
+   "synth": "Concernés : Dirigeants, juristes et formalistes\nImpacts : à évaluer après lecture de l’article.\nActions : Contrôler statuts, registres et formalités concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-28",
+   "src": "Paris Match",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTWphWjB1TjczbWl3Qi1ERk5xTDdsTEFYYV8tdHlUZ3YtSWp2X0lCWnNiSkJ5RzRsS1lGY1JfcE9pdDkydlFlNHlORXdtSW9FUlQ5T0U0UHNiekVnanc2VEsyVXdBN1JSSWxjOFJ6VFlfbmZ3Q2FndnZfNTFhRk92Y2E3bUw5TXVaQ2FSZUh4ZmhUd2ZQNHg2Rk55MDN3SGxYR3dkTFRxdzVScDZpN2dzRG9iak5GNkJBWGRqd0QzOGZxbklRQ2pBSGl6UWE2TElodEY4Mm9xNA?oc=5",
+   "title": "Scandale, procès, greffe, décès… l’annus horribilis de la famille royale de Norvège en cinq moments clés"
+  },
+  {
+   "cat": "compta",
+   "imp": 1,
+   "rule": false,
+   "sum": "Thème détecté : compta, à surveiller.",
+   "synth": "Concernés : Cabinets comptables et services comptabilité\nImpacts : à évaluer après lecture de l’article.\nActions : Vérifier les logiciels, procédures et clôtures concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-27",
+   "src": "La Semaine",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYlhmUmdESWlrOER4SUowMXlCVjRHRGM0V0lITnM5UC1XeUFSeUkxYzlvU0VUWFpXMklGN0U0Qy1Pa2xzWmVwMXRmanBkdjJqSGpWMjJSZUM4REV4bEp1S0k0dTI1dWtYanZsd0p2TU5ibnhzRDlKR0lLTjZuLW9BOUVhNm9HN1ZRUDNHX0gwSElaYzItRnlLeg?oc=5",
+   "title": "Expert-comptable. Du cabinet isolé à la fusion, la taille ne fait plus la loi"
+  },
+  {
+   "cat": "fiscal",
+   "imp": 1,
+   "rule": false,
+   "sum": "Thème détecté : fiscal, à surveiller.",
+   "synth": "Concernés : Dirigeants, services comptables et fiscalistes\nImpacts : à évaluer après lecture de l’article.\nActions : Contrôler les déclarations et acomptes concernés et leurs dates.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-27",
+   "src": "Reda KOHEN",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcnVtOXpJRjhKVmxrV25rNnVYTE53WjJLaHVpSXBtSzV2d240dG5ZeXZWcVRuQk5PR2RTMFk0b1NUbjlfMVExeVhUeGo5dE4xbUlZLUNkWU4xWGNrX1FVd3VKRThwNm95eUpUMXhMazRub3JIVEJyNjNxYl82LV8zWk1ER2w1Wk9HX3AxNU5tTDlIRkdTamVtcUpuZ2dYYnNoNUJV?oc=5",
+   "title": "Remboursement de TVA étrangère refusé : contester le rejet et récupérer la taxe payée dans un autre pays"
+  },
+  {
+   "cat": "rh",
+   "imp": 1,
+   "rule": false,
+   "sum": "Thème détecté : rh, à surveiller.",
+   "synth": "Concernés : Employeurs, services RH et CSE\nImpacts : à évaluer après lecture de l’article.\nActions : Mettre à jour contrats, règlements et pratiques RH concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-27",
+   "src": "Bourse Inside",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRFlhTFJESVN0MXpvQXIwaW5NbThrNkdKaFJZQ3hQcS1NYkpudVBlSUtqRUw2Z1FqREtNalFlZUJSeUcyV0tWRVNKeWZ5clB6V2VGN3c4b1VYTVNtVy1RZXVodlg0WVNNekNrazFhQ1RGWjJ2WlJlYmt4QkliMVVmNHRUNUZuVlNncURaWkNwcXh1THRxTDVtNVRVQ3FMdGJhVnA0bVQxLTkxSEptWVZtN2tOemFZeXBGY1hUM2tCUko5VXdKZ2c0OXZDQnAtcmdPM0dIUjcxSlRKNWoxOE9iSWhSOFJrQmtYTV95YXc5cDc?oc=5",
+   "title": "Congés imposés entre Noël et le Jour de l'An : ce délai légal que l'employeur doit respecter sous peine de devoir vous indemniser"
+  },
+  {
+   "cat": "societes",
+   "imp": 1,
+   "rule": false,
+   "sum": "Thème détecté : societes, à surveiller.",
+   "synth": "Concernés : Dirigeants, juristes et formalistes\nImpacts : à évaluer après lecture de l’article.\nActions : Contrôler statuts, registres et formalités concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-27",
+   "src": "laclepublique.fr",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT2d5MVpLMUlpUEN2N1h2SURlMVc3S3Z0MU1zeGhlZkp6bWtHalVEOHNiZXY5elpUOWU2UUgxWHFpbnA2cmR2VnZtMTluN2xTVHhBMEpvZmtHMEVXTUpwZE95d2xMR0ZPTVE2eFFjaGh5TkZqU2xDazZuNlZNR001SC05TmVWSG5t?oc=5",
+   "title": "Greffe de pancréas : deux heures d’oxygène contre les dégâts de l’attente"
+  },
+  {
+   "cat": "societes",
+   "imp": 1,
+   "rule": false,
+   "sum": "Thème détecté : societes, à surveiller.",
+   "synth": "Concernés : Dirigeants, juristes et formalistes\nImpacts : à évaluer après lecture de l’article.\nActions : Contrôler statuts, registres et formalités concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-27",
+   "src": "La République des Pyrénées",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaEh5UzBUekhyLVBfeldHZmhNVFpBMXJlLXY1cU1tdHNfWHpQVExWWnhzc2ZXcVdWSy1peEpqNUlPdlc4eDNrbGQ4akF2Y1lrNi01dEJUUDV6V0E2MkNrTFR1eXZFMTh1bVZHMFZzVGFxMHpaOE5JeFNXNEQ2Z2RMUDdoajBPSFVtRktrUnR3RF92UE9GZGljSXAwdHJHYVpNTTBFRGlCVl9kaDdpbDVOQzk3NmxITkhzdkhScnotWU85ejgyQmRHQWNXeFNTYm1HZzRMOEVRQXdYdVVpY0R5T0tlSGZnWk9BdDA0?oc=5",
+   "title": "Garlin : la mairie et l’agence postale désormais réunies en un guichet unique"
+  },
+  {
+   "cat": "societes",
+   "imp": 1,
+   "rule": false,
+   "sum": "Thème détecté : societes, à surveiller.",
+   "synth": "Concernés : Dirigeants, juristes et formalistes\nImpacts : à évaluer après lecture de l’article.\nActions : Contrôler statuts, registres et formalités concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-27",
+   "src": "Le Télégramme",
+   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNSkpaQVhBQnZPS0RUVDhMeUUzU1ZTWEoxb1Q3VTE5dm5UaVF5b2VtUGNuWjlpLVVyRml0UTNzOThkMnpUU0pGbThxM3BocnVEWjRyQ2NKaEdZZHNYNTVvbExFbVJmQUlUQURKYk5iaDFHNE1BbUFweV95U29mTnR1bWc4bHJyNVpZT1c0Q3k1UWdwaDFILTdxR1dBc2xEdFd1RHhqcmdHN0l3bFJESmZBYTg1aTZFT2Y3cW5Ma2FrRU8xTWxicUcwTnBXaEhyOGpOX3VsNW9sZ0ZyNWVjWmUxbF9pOTBpUkpxNUhjTmZ3TFlUdWNvUmZ4YllZbk5QcExaQTMzVDlRZjRncTJwel9zQzdOYmlDYUtFeHJDcWVienI0RWFOemJ3SzZR?oc=5",
+   "title": "« Nous sommes des facilitateurs pour rassurer les familles » : à Muzillac, u n guichet unique pour l’aide et les soins à domicile ouvre ses portes"
+  },
   {
    "cat": "compta",
    "imp": 2,
@@ -22,6 +187,28 @@
    "src": "Beaboss.fr le site des dirigeants de petites et moyennes entreprises",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeml3TGZEaDVaLVhUd1pfVkQwamVPMUQzb1laR09lNEtJWmtxak9HdzZ6ampLYmtpeVdpYl82ZkZmUXRCTm1aclpKell4NTRrYlJiQXVsSDMxZDk2U3dpNEVFSzRtelBuZnRvWGppSkdrd0RyVUhtTXlfQzVERGQ2azlUMmpmZkNkMzBvTEdVNjRDdFNxS0dhOEIzSllUbnBNRXFwWDBmUUc0c1I30gGyAUFVX3lxTE9YRnduclJRdU1KQWxoQlA2NGR6Y29LU3NUWTlKZEozUU8zREtsZmp0T1FXWUhyb3V1OXMyQVJmLXFsR3QyckloMTk4dldmdEoxa052bURZVUpxNkNlXzRXNDRieUpkSTFtM1NqanRtSmZkNkxfZjZVb1E5SlJHcXNJV2Q3MncwWC1SQVBZTExPSmdObXg4QVVsdDA3TlJyVG1PS2U2SG9ObVFyc2Q4TzQ5Q0E?oc=5",
    "title": "Facturation électronique : la conformité ne garantit pas la sécurité"
+  },
+  {
+   "cat": "societes",
+   "imp": 1,
+   "rule": false,
+   "sum": "Thème détecté : societes, à surveiller.",
+   "synth": "Concernés : Dirigeants, juristes et formalistes\nImpacts : à évaluer après lecture de l’article.\nActions : Contrôler statuts, registres et formalités concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-26",
+   "src": "ARTE.tv",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTW95MnVwYVNnekVvV1VnTkxJVFdab1NYZXAxRy0yTDdBMmhBc1dPM08wTDlsR3N0ZGktdnQ5LW9lbjFWTkNORkRYM2c3RnM3cVE4LUFsVDhzcFQtT0FsWU1kM19fRU9qZUgteW1ZQjVQdGgzUklHXzJDcTVXRUc2Z2NURi1ZVlNm?oc=5",
+   "title": "Espagne : la greffe à vie et sans rejet"
+  },
+  {
+   "cat": "societes",
+   "imp": 1,
+   "rule": false,
+   "sum": "Thème détecté : societes, à surveiller.",
+   "synth": "Concernés : Dirigeants, juristes et formalistes\nImpacts : à évaluer après lecture de l’article.\nActions : Contrôler statuts, registres et formalités concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-26",
+   "src": "RTBF",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbjBQMU83RFIyMzJ2X2tmNDZHcWVXdFE4dmtHYjhzUWxib2VjOFUyMm9QUDZLNnFGaGJNNXFIaFJZLTM0WHFXeHpDTnFhNkg1X3U0eUN5TTNlQkxYdDl0QVAwb1QxM3o3RnJqYUsyTlhCd3MyZWNpanVtclFjNGp1SElHTEkzYzRxdlhZOGRiY0VaQmE2Y3ZDb2FJLWEzWWhJcDF4Z3JaanZjczE3amZHTUhidUhhYVVrT3dTRWg1WXRCMGp4Qkp1UWJteE14UzRvRWNBWmVOZkFnOGJuR2I4WWF3?oc=5",
+   "title": "Qui est compatible ? Yanis, 14 mois, a besoin d’une greffe de cellules souches pour lutter contre la leucémie"
   },
   {
    "cat": "social",
@@ -90,6 +277,17 @@
    "title": "Prévoyance refusée après la reprise de l'entreprise : se faire payer par l'ancien ou le nouvel employeur"
   },
   {
+   "cat": "societes",
+   "imp": 1,
+   "rule": false,
+   "sum": "Thème détecté : societes, à surveiller.",
+   "synth": "Concernés : Dirigeants, juristes et formalistes\nImpacts : à évaluer après lecture de l’article.\nActions : Contrôler statuts, registres et formalités concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-25",
+   "src": "Science et vie",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOM1BYTU00aHN4SFJtekUyd0Rka2dsSURuQlQxaWdpQ3RWSnFOblAzTUhHS1hQSHBVOVRDcEx5MVhaQzBYbGlXTDlEN1dUM3JwMnQ5MVhCSWQzbWo0bTgwaVRDUU9vRFJTNnh5MUxzY1NtMm4tcDRmeVE4cXVWQkMxdWxFMXRVWHcxSy1MQ3VKLVhtVEM2cXJ3OGFPUnBzS3VwUUxsREhyV1RJajhhdEZINThwT2lrZHRjajBIZzdweDRGcFE0c2E0OExrQmVrUVRIaUFVNnVwTnU3Skc5WG80NjZaT3R4aDdubE5feVBFcmk?oc=5",
+   "title": "Exploit médical : l'hôpital La Paz vient de réussir une double greffe pulmonaire sur un bébé de six mois"
+  },
+  {
    "cat": "social",
    "imp": 1,
    "rule": false,
@@ -110,6 +308,17 @@
    "src": "Reda KOHEN",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUUtWVFQtLVR3cnVneXZrMXBqVGJhYU14MFI4YkRsdk4zS3pUMFpycVFkak12bl9kMS14el84ODRvc0VNeEZnM2hkRTFSS0Y4T19XcUlrYWlUdG4tblRBWXJYX0poOWZGd3A5NzRrMFhsUFpZMUthWXdva2UtaC1PLUhXajd2Uk1EUzE1Wmp5c214THFDNXpMTkhIdFFqVDJRcVJGLQ?oc=5",
    "title": "Arrêt de travail jamais déclaré à la prévoyance, refus hors délai : obtenir réparation de l'employeur"
+  },
+  {
+   "cat": "fiscal",
+   "imp": 2,
+   "rule": false,
+   "sum": "Thème détecté : fiscal, impact moyen. Date repérée : 31 décembre.",
+   "synth": "Concernés : Dirigeants, services comptables et fiscalistes\nImpacts : à évaluer après lecture de l’article.\nActions : Contrôler les déclarations et acomptes concernés et leurs dates ; date(s) repérée(s) : 31 décembre.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-24",
+   "src": "Revue économique de France",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeVBJUDV4djNzODZpMXlFNWVxRk92bGxJc2E2alhsVnYwZjRXNmdxM0pMQTRGaG1DTUlsTDltaUprN1QwbWFZakxQRWd2WHVpckRVNmozLTQtUGFZaVppUDhOYWtKVGUzd1NPdllmbkhoVEZ3Tk9lb1EwVG91NFRVTmJndkRtUQ?oc=5",
+   "title": "CFE : la déclaration 1447-C à déposer avant le 31 décembre pour les entreprises créées en 2026"
   },
   {
    "cat": "social",
@@ -453,6 +662,28 @@
    "title": "Trop-perçu de salaire : voici le délai strict du Code du travail au-delà duquel votre employeur ne peut plus rien exiger"
   },
   {
+   "cat": "compta",
+   "imp": 1,
+   "rule": false,
+   "sum": "Thème détecté : compta, à surveiller.",
+   "synth": "Concernés : Cabinets comptables et services comptabilité\nImpacts : à évaluer après lecture de l’article.\nActions : Vérifier les logiciels, procédures et clôtures concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-22",
+   "src": "www.beaboss.fr",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeXB5a2dVZm1DNmhvd1BLLTBua2lIMkNVQXpGdU9BZWxWY0VMVkp4dzdpYmo4QkNGaUZZcDRhb2RhN1duQUpiSzl5bFJXZ2RWV2J3V2dBX3IzTFI4WWE4bnJCRXBydG82Ymh5YU03ZHNBVnBRR1draFE2VC1yOGlGTnpnMWQ0eXdvVFMtYlI2MzJkVVFwY3c?oc=5",
+   "title": "Facturation électronique PME, choisir sa plateforme agréée"
+  },
+  {
+   "cat": "fiscal",
+   "imp": 2,
+   "rule": false,
+   "sum": "Thème détecté : fiscal, impact moyen.",
+   "synth": "Concernés : Dirigeants, services comptables et fiscalistes\nImpacts : à évaluer après lecture de l’article.\nActions : Contrôler les déclarations et acomptes concernés et leurs dates.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-22",
+   "src": "Le Figaro",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaXdqdEFNWUFGenk2NUpvZEFJYUYwVkF0Q29rUXN6blk3UThhSHBlMDFEU205dDNwOHYzMUlFME5tMnBoUXdieFo4c2o0UHpKa2VVYkF1SWY5UmYwNEt0Sl9IWldYQ3FXYzZ2Qkl1d1hxZ2dpZmVMU2lBaHctVl9DYXlaZ0J5VUZyU1RDUmZlMXdxaWxpM1F4TnB6cDJtcTQ5Y01Scjc0STNQS1NyamRBMDhWWERUWEJOazBMM3BrWUhCM3drNG10aUg1SlhYb3F5RWc?oc=5",
+   "title": "Hausse de la TVA sur les chaînes de télévision payantes : Canal+ va augmenter ses tarifs en février"
+  },
+  {
    "cat": "rh",
    "imp": 1,
    "rule": false,
@@ -627,6 +858,17 @@
    "src": "L'Echo du Mardi",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZEFzU01VZlhJZDdVdHp0VGlTY3ZqMXVCX0xIR0FQX296di1iUDNNcl9Ba0JMdUpGVFk2ckpWZ0xoVWlZUjh4dEIyM2FlZVJFdkJlNlRQVzJ4WWIzR0NFVHdfdzBxR01UajlvaTdTU2JqSlFSRnphd3VzTUZNaDQxdW1YQ2JjVDFBU2pGcmNIOGttQ01yTlpuU29RaVZkalp4eGMtbzNHdFB4Z3h1MHItWXlpUk80QVgzaGtKZDJxZ3d4RzZGbXlaakxSWGZYTGVWWXpmUDh5dWRKTExudWRn?oc=5",
    "title": "Rupture conventionnelle et chômage : nouvelles règles d’indemnisation depuis le 1er septembre 2026"
+  },
+  {
+   "cat": "fiscal",
+   "imp": 1,
+   "rule": false,
+   "sum": "Thème détecté : fiscal, à surveiller.",
+   "synth": "Concernés : Dirigeants, services comptables et fiscalistes\nImpacts : à évaluer après lecture de l’article.\nActions : Contrôler les déclarations et acomptes concernés et leurs dates.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
+   "date": "2026-12-21",
+   "src": "Le Télégramme",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUVFaNU9jNEFXZmFTTkN4XzhDelJjcnZjNndUVmhUNWViZ3JyMmluSWphLU5SSFViYUgxNUNMT2xfQ0RGVTluQVpwTjNaLXpxZUFSbXQxWGdKdFM2NVYwaU1JcEFsZ1Rzejdpc2pjZjRUVzFVeGdJRnprdnYwUW5Tekd5Y0ZXYnVNcDNMMjBSaElra0cweF9lYWFmWWQwbVlyTC1kb2RIWkY4RnR6a3BaZG13VFpRZFYtNDlWWWNTSzYtV041N09YSmVKSFZBYmtLbHgydXlGTEpMbUJYWUxGbzdJZW1hZw?oc=5",
+   "title": "Hausse de la TVA : Canal + « mettra en œuvre » la procédure de résiliation des accords de financement du cinéma"
   },
   {
    "cat": "rh",
@@ -1078,248 +1320,6 @@
    "src": "MoneyVox",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOWJ0dkVSVkZTNnYxbHBsZ2duN1NOXzRmUDlaaXlCQ0FEM1kyclhkaEYzWjVVbnZpU0RJeTFuX0VOazFlY18tWmJwejJNR19MamdmRnEtNHNlS1UyVEhaTEsxM0RBU3BOdXVZTnJJUVdXS0FRcXhiSG01clM0eVZ6anotZlFTZWs1dlAtUUQ3TzNVLVB3MjVESk1veVNXSFVGM1Zhdnd3UTdpNExVMFNpcGFGNWRKdzJpWTBZbGdaLU9zS0xYSW4xbkcxRUJNS1U?oc=5",
    "title": "Facturation électronique : une nouvelle fonctionnalité intégrée au compte pro Vivid"
-  },
-  {
-   "cat": "compta",
-   "imp": 3,
-   "rule": true,
-   "sum": "Les commerçants de Lyon s'adaptent à l'arrivée de la facturation électronique prévue. L'échéance se rapproche pour l'ensemble des professionnels concernés.",
-   "synth": "Concernés : Commerçants et entreprises de toutes tailles.\nImpacts : Adaptation des process de facturation et des logiciels.\nActions : Se rapprocher de son expert-comptable pour valider la mise en conformité.\nÀ vérifier : Vérifier le calendrier officiel de déploiement.",
-   "date": "2026-12-18",
-   "src": "Presse Agence",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOODlnd3E2elVQOHBpZVhZM0tSTWhVWkFfMDhqdWpFRlRXMG1nTVJpV3dBaUxtbE11QThnRm11ZXVBLXJyenN1MzlHckVpNEM3a1JHUEIxMXd0cWxLWDR1TWxIdHBEdFV4dHF5ZkZLNTJSbmNwZjJmazJ0WmJMWTZsYk1PR1p2MWFLV20ySTUzRERHanFMSzJtYXJnVFlOb2lR?oc=5",
-   "title": "Facturation électronique 2027 : les commerçants de Lyon s'adaptent"
-  },
-  {
-   "cat": "fiscal",
-   "imp": 2,
-   "rule": false,
-   "sum": "Une analyse rappelle le montant élevé des impôts de production payés par les entreprises en France, même en cas de pertes. Cela souligne le poids de la fiscalité sur la structure des coûts.",
-   "synth": "Concernés : Entreprises françaises.\nImpacts : Poids important de la fiscalité de production sur la rentabilité.\nActions : Intégrer ces charges dans les prévisionnels de gestion.\nÀ vérifier : Consulter l'étude source pour le détail sectoriel.",
-   "date": "2026-12-18",
-   "src": "JeChange",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVVpnODAwalhvQmMzTlctdlp1dVZ6eTA4ZDBmMGxycmc0Q0g0Uk1JM1AwMm9xUlQ5N2FRLWdSRWtuOEtIWU56cTUtRG9DdkQzanl5dVhoLTAtNW9CUjdMRDEwc1F3aVN0d1dfYmdCVEl4c2JtT0ljbXY1Umpwb20zR3V3aHR4U01UQmlSUGtNSGQ2LVJIUU5UaEJkNjFzYmVYRDNOWWZ4VjBlUEk?oc=5",
-   "title": "Même en perte, une entreprise française paie des impôts : 96 milliards d'euros en impôts de production en 2024"
-  },
-  {
-   "cat": "fiscal",
-   "imp": 3,
-   "rule": true,
-   "sum": "Le projet de loi de Finances définitivement adopté comprend des mesures concernant l'assurance vie, la TSCA et la surtaxe d'impôt sur les sociétés. Ces dispositions modifient le cadre fiscal applicable.",
-   "synth": "Concernés : Entreprises redevables de l'IS, acteurs de l'assurance.\nImpacts : Évolution des taux et des taxes spécifiques.\nActions : Mettre à jour les paramètres fiscaux et informer les clients concernés.\nÀ vérifier : Consulter la publication officielle du texte de loi.",
-   "date": "2026-12-18",
-   "src": "L'Argus de l'assurance",
-   "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNNlo3SUdwbXpSR2hzaUhJbnpsV2pZaENRM0F1eENXQnVwSTQ4MUY0dk9iVzg0SFRyeTBGUnJoRTBqeUJmMlFZa2QtalA0OXJiUTVienhGZTVNRnYtdDQ0M1BHN0xrUFdaczI4N21HeTcyZ3BOcXdSUkkzaGlxQnZwNEJlUWRNMGo1Y2NtdlU0anZ2WFN4cEM1d3RQMG84MkNLZjI4M3h3bzhMcGhNem9QR1J4NUNfd2FSSUJmZnFBbXMxZGNxZkZDTjY4WlFONjU4QVN0Vi1LYjVRczhZQ2pvbGVRakhnSEhSMmdFeS1fYlZfdVR6WGdldERhWk1nMUtHRkpoQnFRQjJSX1Vsc1plOTAteVdGSlVnX191aXBBYU00MXR2OE9sa1ExTEp4ZjdNVUY4NUFYdU9YWlNYWXNhLVVyV1hucUd5LWdzUWFNaENqbmotS2MxQ3JKRlBKLUNkbVl0WEhNSDc2bFdRdU90N2FNOE1XQQ?oc=5",
-   "title": "Budget 2027 : les mesures en matière d’assurance vie, de TSCA ou de surtaxe d’impôt sur les sociétés contenues dans le projet de loi de Finances définitivement adopté"
-  },
-  {
-   "cat": "fiscal",
-   "imp": 2,
-   "rule": true,
-   "sum": "Bruxelles propose une réforme de la TVA visant à réduire les inégalités fiscales entre les voyagistes et les plateformes. Ce projet pourrait modifier les règles d'imposition du secteur touristique.",
-   "synth": "Concernés : Agences de voyage, voyagistes et plateformes en ligne.\nImpacts : Modification potentielle des règles de TVA applicables.\nActions : Suivre les travaux de l'Union européenne sur cette réforme.\nÀ vérifier : Suivre l'avancée de la proposition législative européenne.",
-   "date": "2026-12-18",
-   "src": "L'Echo touristique",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMzBhQnNBWXZEeW9OR2NoYzBHakRXMjJHVVJSVW9hMkVaRzVUbHBnYWREQ1Z4dlFvd2syU1VsaVJyNmVURWVsYTlPeG42dGxWS3FvTVNXenRQekg5SF9wMkdsYTJ0c0tHUkU3RFlkTm5abW1RcmNueWFieUJRbkl2eUlnWHlPVG9JLWJjVWY0NnkxUVh5cEs0ZTRaR0lxUWdnd01mc0pNNU9oVENqT3VXUGx3bXR1VW5KTlRxRjR2ejV3N1hlNER1RHFTX19hTWZzZ1lBMW1KRkcyVnVPMzFBQ2t3?oc=5",
-   "title": "Réforme de la TVA : Bruxelles veut réduire les inégalités fiscales entre les voyagistes et les plateformes"
-  },
-  {
-   "cat": "social",
-   "imp": 3,
-   "rule": true,
-   "sum": "De nombreuses branches professionnelles possèdent des minima conventionnels inférieurs au SMIC, nécessitant une action rapide. Les employeurs doivent régulariser la situation pour se conformer à la législation.",
-   "synth": "Concernés : Employeurs des branches dont les minima sont inférieurs au SMIC.\nImpacts : Obligation de verser au moins le SMIC et risque de contentieux.\nActions : Revaloriser immédiatement les salaires concernés au niveau du SMIC.\nÀ vérifier : Identifier les accords de branche applicables et les grilles de salaire.",
-   "date": "2026-12-18",
-   "src": "Editions Tissot",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPckduamNibnJNZjRtdHQ5cDNFZDVXaW1ranZxMEhneEI2dUkyZzZRREdPbnJtOVltR0d6RXp6NTJQN2ZqQlJjS3VoQkRXbFJfQkxEYnFZNjM4bkJJT3ZCaTVWd0V4am1CSGthT2dxSVBhYTNqblB0UW1odXQ3aFAwZzNvN1E3RHdERUJIMm5sVXdDZEdYRGI2MW1ISTFvWWtVRXFTdnQ5TmNDcFFwSlZMUnZHT3R0U21ZMDVEUG9JT0JXaWJhcjhkeWtlRWlSbDRQSlhhZGRTUHdfYTdXVksxcEJseXA?oc=5",
-   "title": "Minima conventionnels inférieurs au SMIC : il est temps d’agir pour les 147 branches concernées"
-  },
-  {
-   "cat": "rh",
-   "imp": 2,
-   "rule": true,
-   "sum": "La convention collective de la distribution est étendue à l'ensemble du secteur, questionnant son rôle de modèle. Cela modifie le cadre conventionnel applicable aux salariés concernés.",
-   "synth": "Concernés : Employeurs et salariés du secteur de la distribution.\nImpacts : Application obligatoire de nouvelles règles conventionnelles (salaires, primes, prévoyance).\nActions : Mettre en conformité les contrats de travail et la paie avec l'extension.\nÀ vérifier : Le texte exact de l'arrêté d'extension et son champ d'application.",
-   "date": "2026-12-18",
-   "src": "Le Temps",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ19vX2tKY1YxZl9tOFZwRTVyZXlwMzU1Um81eWg2M25xWVRtc3Zzc29HN2ZzSlRwQ2JsVzhUR3lLbkU2SGpUZ0ZXVVNwQlhrLXNGaTJmYTcwWUhUU3lYNGJVQi1Pb3lGRTE5STd4ZmlmUnNoQUp0MnkyZ3FYVk5DaVJpVU1mMmNIWXZYYWdFM0VweE1QRVlpaGZJSi1ncXBxU0lNbU4xaVg3MXlDRDMyNnZoZTZsc1BvVHE5dEVQY0pGMWYtRzUyWk1YSQ?oc=5",
-   "title": "La Convention collective de travail de la distribution étendue à tout le secteur, un modèle à suivre?"
-  },
-  {
-   "cat": "rh",
-   "imp": 3,
-   "rule": false,
-   "sum": "Analyse sur la possibilité pour un employeur de prolonger unilatéralement les mandats du CSE. Une question juridique sensible encadrée par le Code du travail.",
-   "synth": "Concernés : Employeurs et représentants du personnel (CSE).\nImpacts : Risque de contentieux pour délit d'entrave ou nullité des décisions en cas de prolongation abusive.\nActions : Respecter scrupuleusement la durée des mandats et initier les élections à échéance.\nÀ vérifier : La jurisprudence de la Cour de cassation sur la prorogation des mandats.",
-   "date": "2026-12-18",
-   "src": "Editions Tissot",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQVjY3RlhOQnJjWEtnNlg0djBxck9aWC0tN213Y1FENkM4N2oxekhXeWtDdjZuLUF6OXQwTnZGNzRadkp5eHhvOXFwX2JWQkZrSFNvc0hLY1J0VXMzNHBSaEVTcERicllNNFh1RlVSTFR2bHBJMnplOThCd3RyX2xFVnM1b185U3B6Q0ZaelkzWDFhUGRrVzczNTFYZnpFQW9JT09BWjFjbjJwUmlQU2x2dXBBeTV5bnNPUXZJSGxQWUR2YjY3bzBzNFZYV2F4NzZDbnItU21sa0Nha2EtODFZQXVETTR2U0ZaNmN3VlBUSXN2VEppd1dBbGZBM0x1Slk2Zm9HbmN5SzM?oc=5",
-   "title": "Les mandats du CSE peuvent-ils être prolongés unilatéralement par l’employeur au-delà de leur terme initial"
-  },
-  {
-   "cat": "societes",
-   "imp": 3,
-   "rule": false,
-   "sum": "Nouvelles obligations déclaratives concernant les bénéficiaires effectifs des sociétés. Un renforcement de la transparence juridique et administrative.",
-   "synth": "Concernés : Toutes les sociétés commerciales et structures tenues d'identifier leurs bénéficiaires effectifs.\nImpacts : Alourdissement des formalités déclaratives auprès du registre.\nActions : Identifier et déclarer les informations requises dans les délais.\nÀ vérifier : Le détail exact des nouvelles données à fournir.",
-   "date": "2026-12-18",
-   "src": "Revue Fiduciaire",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcG0yWTBVYVg2Mnk2VFpvVVZDb0VOQWE1Z05jZmRjb01Kd2E5ajltRkVROHVPa1Z6UDJDX25UT0UyQjJjRThrOFNIeTBHT2Mza09pZ2g3UjFlMTM5Nm1hNENsUF94Ykotbll1eHNJb1l5N2dSSXZLUVJNY0xySThYaWVxOWt2YmhXRjZwck5SdmlBb21KbUdTZWctMEV6VFQ3MzNPRENiS0dIQlFOS0w0eVl3?oc=5",
-   "title": "Bénéficiaires effectifs : plus d'informations seront à déclarer"
-  },
-  {
-   "cat": "fiscal",
-   "imp": 3,
-   "rule": true,
-   "sum": "LégiFiscal présente les principales mesures de la loi de finances pour 2027. Ce texte introduit des dispositions majeures impactant la fiscalité des entreprises et des particuliers.",
-   "synth": "Concernés : Entreprises et contribuables en France.\nImpacts : Évolution des règles fiscales, des prélèvements et des obligations déclaratives.\nActions : Prendre connaissance du détail des mesures votées pour 2027.\nÀ vérifier : Les décrets d'application à venir.",
-   "date": "2026-12-17",
-   "src": "LégiFiscal",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUktVLWZUUmhDaVFKTWxEczVXVk9UMjRhcFFMdHJUdUROWnZoS3UzaWNkTlp6d0F1MmhuOE5fcWQ2RjczeWZFdkt0eHVFbGFPbjhtbGFuRFdySGNCVHA4bU8xTHBIcDZJM1htbkF3T0hnSlJ4MTRVTnpJU0JsaWFCbS1QVTZUSU9HdXc?oc=5",
-   "title": "Loi de finances pour 2027 : les principales mesures"
-  },
-  {
-   "cat": "societes",
-   "imp": 1,
-   "rule": false,
-   "sum": "Thème détecté : societes, à surveiller.",
-   "synth": "Concernés : Dirigeants, juristes et formalistes\nImpacts : à évaluer après lecture de l’article.\nActions : Contrôler statuts, registres et formalités concernés.\nÀ vérifier : lire l’article et confirmer sur la source officielle (BOSS, URSSAF, BOFiP, Légifrance). Fiche automatique établie à partir du titre.",
-   "date": "2026-12-17",
-   "src": "Libnanews",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMnp2cEtzSk9CUzMyWjZudllMTU5xRVg0d2R1c2FnaTNabzYyVGw2MHgtREdLLUlSOVVBSjVzNTRNT0JEQWM5Z3NFb3pJR0p2czZXZVV4bVRTU2Nia2ZXdmN3ekFHeFI3M01aeXJzSGtVYlJ1SnlGMG1kdUprVVdwdThMOGFTMlpmVnoxQg?oc=5",
-   "title": "Aplasie médullaire : une greffe précoce évaluée chez les jeunes"
-  },
-  {
-   "cat": "social",
-   "imp": 3,
-   "rule": true,
-   "sum": "Des changements concernant l'établissement des bulletins de paie sont à anticiper au 1er janvier 2027. Les employeurs et services RH doivent se préparer à ces nouveautés réglementaires.",
-   "synth": "Concernés : Les employeurs, services RH et gestionnaires de paie.\nImpacts : Modifications potentielles sur la structure ou les mentions du bulletin de paie.\nActions : Vérifier les instructions officielles applicables au 1er janvier 2027.\nÀ vérifier : Le contenu exact des modifications auprès des sources officielles de l'administration.",
-   "date": "2026-12-17",
-   "src": "Entreprendre Service Public",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LT3BMWngtWFlXR09yQTF3OEJUX0t2Vjh1dUp4M1NZMU5nNDVmamJicml2SFFwdUpISEd3OG54U0hMOTRHSHpMbEpib0dJTllJTkk0R0J6a0Rjb3RGXzljTVRzYXhyRWZpVUZBVXFn?oc=5",
-   "title": "Travail -Bulletins de paie : changements à anticiper au 1er janvier 2027"
-  },
-  {
-   "cat": "social",
-   "imp": 3,
-   "rule": true,
-   "sum": "Le projet de loi de financement de la sécurité sociale (PLFSS 2027) détaille les mesures prévues pour l'année à venir. Ses dispositions impacteront directement le calcul des cotisations et la paie.",
-   "synth": "Concernés : Les employeurs, services paie et experts-comptables.\nImpacts : Évolutions à venir sur les cotisations sociales et le financement de la protection sociale.\nActions : Suivre l'adoption définitive du texte et anticiper les modifications de paie.\nÀ vérifier : Les arbitrages finaux et décrets d'application du PLFSS 2027.",
-   "date": "2026-12-17",
-   "src": "Juritravail",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUThSNU9mdy1mWUV6RDhIazRDeUZ1MFNTUUJFZUllOTE4YjZPeFd2UVJ1THFBXzQtR0pKTU9TSUJQY1ZSUzExMHB1ZkppeWdPSFdUSmJXWXBUS2FzRnNDYTJheFZRX0ZhajRyRTFXTXRBT0tPN29vc2pjb3ItRlV6WjhwOHJuX09yVXg3TUV6XzlDOVVBQW4zV3k4NU5fMjdhN3F3Nm5CeU52TnhuMjZOekFqaVZ2b1ZINlBtZVdPZFFsX2c?oc=5",
-   "title": "Projet de loi de financement de la sécurité sociale (PLFSS 2027) : qu'est-il prévu ?"
-  },
-  {
-   "cat": "fiscal",
-   "imp": 3,
-   "rule": true,
-   "sum": "Le projet de loi de finances détaille les prévisions budgétaires et fiscales. Ces mesures impactent directement la fiscalité des entreprises et des particuliers.",
-   "synth": "Concernés : Entreprises, contribuables, services comptables et fiscaux.\nImpacts : Modifications des règles fiscales et budgétaires.\nActions : Analyser les dispositions du texte pour anticiper les impacts.\nÀ vérifier : Consulter le texte définitif adopté.",
-   "date": "2026-12-17",
-   "src": "Juritravail",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUlo2bFFoV05FQWFaaFpndG5fcy16SXlPU2tFaXZRSW9FOFA3SU8taVF6aW5Fc1ltVUZBdFRaYmxnTzRqajRGaEJLQUNRcEF2MDFtV0dpU281OFd1clQ2clhGRFRZVVJrWWU4aXVQS0FJbzdXRy1oWkFlRVVCNVNSYVBNbUNscllDeU5RVVZrTXVRQTZoR0d2Z1VnQ3Y3TTdDOVE?oc=5",
-   "title": "Budget : que prévoit le projet de loi de finances (PLF) pour 2027 ?"
-  },
-  {
-   "cat": "social",
-   "imp": 1,
-   "rule": false,
-   "sum": "L'Urssaf propose un accompagnement dédié aux architectes à chaque étape de la vie de leur agence. Cette communication rappelle l'importance d'une bonne gestion des cotisations sociales pour ces structures.",
-   "synth": "Concernés : Les architectes et agences d'architecture employeurs.\nImpacts : Meilleur suivi de la conformité sociale et des échéances de cotisations.\nActions : Consulter les modalités d'accompagnement proposées par l'Urssaf.\nÀ vérifier : Les spécificités des cotisations applicables aux professions indépendantes et assimilées.",
-   "date": "2026-12-17",
-   "src": "Ordre des architectes",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOemVscWZESFRFQWcxZk9zM0F6dkIwOUhkZjBGS2FLYmJta3l6MVRvcWJwZjVJWWlfMlZnNFdvUElpcFhpRmdrWkdCbUlmZjlTNGYya0xiWG9NdE1TRENONHQ0WXFrcmY0OEJxNTF4U2FoTFdPT0pPOEdub1JEZ194ZmtpcG1zTlFQeWhOVFY1T09JUVJoMjFxS0hkUzgwRVZpZktsUFJKS09ZWnd5ekxQdU1CMFpvbmdfZFU1cQ?oc=5",
-   "title": "Architectes : l’Urssaf vous accompagne à chaque étape de la vie de votre agence"
-  },
-  {
-   "cat": "social",
-   "imp": 3,
-   "rule": false,
-   "sum": "Un contrôle conjoint des gendarmes et de l'Urssaf dans un restaurant a révélé de nombreuses infractions, entraînant la condamnation du patron. L'affaire illustre les risques liés au non-respect de la législation du travail.",
-   "synth": "Concernés : Tous les employeurs, en particulier dans la restauration.\nImpacts : Risque de sanctions pénales et financières lourdes en cas de non-conformité.\nActions : S'assurer de la stricte application du droit du travail et des déclarations sociales.\nÀ vérifier : Les points de contrôle fréquents lors des inspections conjointes.",
-   "date": "2026-12-17",
-   "src": "Ouest-France",
-   "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOSXRhSXctYzBYWGFFZ2JlWGZPSW1FTEVaT3VTZWtpSFc3SExjb1piaXo4QzhDWnJ0N1dSR2d2SDhQVld5eEhDVS0tY0IxRl95TW9tdEx6U1BCc1Z6Q0dlbTZXMXZ6VThlS3dXTm8tSkExY3BaSlNTdF84eFFsSXhKLTRCdWxQNldXZFhKa1RXc3hVWXJKVFBVUVRGS0hmUzAzNHVJYms3SFUxV19kLXV5MWpzTWN1UzJlMmtWS2lUdmRjeThEV2FxbFVLRS1haDlwSDE4YlN3UmRWajVmZ2lWM09Nam84UThpVlJBOTN3MzBpTkJReG0xcklnWlc5QVhfYU5xZ2NCTlF2QmRNN3Awa2ctN0t6RGRON3pCTWZ3SW9lY1p6TERGTGxOYmlOYmREN2FGRHdoWHRyanJNN3dUZ0lqY0hyVHJGUmM1bWdR?oc=5",
-   "title": "Les gendarmes et l’Urssaf déboulent dans un restaurant en Deux-Sèvres : de nombreuses règles n’étaient pas respectées, le patron condamné - Ouest-France"
-  },
-  {
-   "cat": "compta",
-   "imp": 3,
-   "rule": true,
-   "sum": "Conseils pour bien choisir sa plateforme agréée de facturation électronique. Une étape indispensable pour se conformer au nouveau dispositif.",
-   "synth": "Concernés : Directions financières, comptables et entreprises.\nImpacts : Nécessité de s'équiper d'une Plateforme de Dématérialisation Partenaire (PDP).\nActions : Comparer et sélectionner les plateformes immatriculées ou en cours.\nÀ vérifier : La liste officielle des plateformes agréées par l'administration.",
-   "date": "2026-12-17",
-   "src": "Le Quotidien des Entreprises",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUjlYZ0lpR2hkcVp5SmZvQ0tDemUwSXhyaVp1dFFZcm1JcHBEamFhZHRWNFFsUnJydWtfeDBkdHdlemN2ZEJ6OXBGV0t6S1NnMXZXdnBUdDBQRnRZZ2pybHhSSjVRSWtsRXVrOHYxVk1IaHZnTzBSV2s0NmJUYmZTYVVnTzJuUzRZV2N5SXNNak1uRjBLc2JUV0l6VEtJb1NIdkllVDNVbXFpdmZFRzZxSExEeVZ6SkYwdERF?oc=5",
-   "title": "Facturation électronique : quelle plateforme agréée choisir en 2027 ?"
-  },
-  {
-   "cat": "fiscal",
-   "imp": 2,
-   "rule": true,
-   "sum": "Bruxelles souhaite alléger la facture de TVA sur les voyages d'affaires. Une évolution européenne potentiellement favorable aux frais professionnels.",
-   "synth": "Concernés : Entreprises supportant des frais de déplacement professionnels.\nImpacts : Évolution future des règles de déductibilité de la TVA sur les voyages.\nActions : Suivre les propositions de directive européenne.\nÀ vérifier : La date d'adoption et de transposition en droit français.",
-   "date": "2026-12-17",
-   "src": "www.deplacementspros.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX0FfSmtkTTRtUWU4VUlvU1hScV9FRkVla2NCbEhRTDFsMEdGaHZvX2drMndYU0NCdThieGhPMVBzRkRPY00waENBbTBZZmdkSm02TzlvbUc4S1RlZHNKM2FjdndtUm9xd1pYbXdmZS1GSlZadkpidHFlLS04NFZCMVI5bXpWa2xBZ3VtMW5KSEQ3NXFmRzlMaGxBV2ZjNzA3cWJ5NXFIcjhqNDFNMlRLbnN5MA?oc=5",
-   "title": "TVA : Bruxelles veut alléger la facture des voyages d’affaires"
-  },
-  {
-   "cat": "rh",
-   "imp": 3,
-   "rule": true,
-   "sum": "Annonce d'une baisse des montants perçus au titre de l'indemnité de licenciement après une rupture conventionnelle en 2027. Un changement notable pour le calcul des fin de contrat.",
-   "synth": "Concernés : DRH, services paie et salariés en rupture conventionnelle.\nImpacts : Modification du coût et du calcul des indemnités de rupture.\nActions : Mettre à jour les outils de calcul des indemnités de départ.\nÀ vérifier : Les textes réglementaires de référence applicables en 2027.",
-   "date": "2026-12-17",
-   "src": "CNews",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaktqLW5MQkJQSTZlNnp6RVFWdkZwRk5oVEJ1ZGpvb09xcHViajVwdG5zeXJuM3BjV2JiTS1pS3BBZ3NFZ3JmSkNReWZfT1F0c3dwRFJzaGQtc3RxR2M2THRiVTQzSzZOVUk0ckx3d0o4NzktMUdBdjFaMDRSck9JZk85aXRzblFtQUpUZk5TdnEybGdGNE9waHQ1bmhZLUJ1TThjUVF1MlhmeHRaRTNuNlJJdzVOUQ?oc=5",
-   "title": "Indemnité de licenciement : pourquoi vous allez toucher beaucoup moins en 2027 après une rupture conventionnelle"
-  },
-  {
-   "cat": "social",
-   "imp": 2,
-   "rule": false,
-   "sum": "La gestion des rappels de salaire est simplifiée par l'utilisation d'un bulletin de paie rectificatif unique. Cette modalité permet de régulariser la situation administrative et salariale.",
-   "synth": "Concernés : Les services paie et les employeurs effectuant des régularisations salariales.\nImpacts : Simplification des processus de correction des bulletins de paie antérieurs.\nActions : Appliquer la règle du bulletin rectificatif unique en cas de rappel de salaire.\nÀ vérifier : Consulter la doctrine juridique de référence mentionnée par la source.",
-   "date": "2026-12-17",
-   "src": "Éditions Francis Lefebvre",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc1JlbFI4eFFDNlYwQmhnN2d4OUxFTFNzODZhWDk4LXRSdmhfODROWV9Qb056Tl9aTk0yc2V6LUtEcFE5N3d0UDRoNXRQa2lvUDZTNHhELTRuUXpKbHZaX3JySVVzOHlrRnd0eHc2WnVySHBZQU9qYzNNc1hqX0Z3SlFLQlFRY3gwRktiV3N0MlNHQmttdGduRmo4SE5TOEh2TXlsRDYyTW03Rmx5UkdQckJVMGR4VFJGcXJ0cWpR?oc=5",
-   "title": "Rappels de salaire : un seul bulletin de paie rectificatif suffit"
-  },
-  {
-   "cat": "compta",
-   "imp": 2,
-   "rule": false,
-   "sum": "Un point d'étape est réalisé sur la mise en œuvre de la facturation électronique trois mois après son lancement. L'état d'avancement des entreprises est analysé.",
-   "synth": "Concernés : Toutes les entreprises assujmises à la TVA en France.\nImpacts : Visibilité sur l'état de préparation général du tissu économique.\nActions : Vérifier la conformité des outils de facturation de l'entreprise.\nÀ vérifier : S'assurer du respect du calendrier légal en vigueur.",
-   "date": "2026-12-17",
-   "src": "L'Essentiel de l'Éco",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaG1DbzZZZGhIWGpJRFB5bG9KVzdhdWxmazNSbFdZYXhFY0ZwU1BDOHBQOGVFVW51T0xfUElmbmdNVlVQcG5NOE1CdnNWbFc4ZWpjUF9wWWhCOTRleHVUSGE3R3diYmZVTDE1X1QxXzZCYlJsUDVUOFoyWVlsVWtNWlBhNnhubmY0NUE1X0FUX3RTVVpvZzZGS0VwWmFtZ3FRZTNrTA?oc=5",
-   "title": "Facturation électronique : trois mois après, où en sont les entreprises ?"
-  },
-  {
-   "cat": "compta",
-   "imp": 2,
-   "rule": false,
-   "sum": "Une proportion significative, évaluée à 87 %, des entreprises est engagée dans le processus de facturation électronique. Ce chiffre témoigne de l'appropriation du dispositif.",
-   "synth": "Concernés : Les PME et dirigeants d'entreprises.\nImpacts : Indicateur positif de transition numérique des entreprises.\nActions : S'assurer que votre structure fait partie des entités engagées.\nÀ vérifier : Le détail de l'étude menée sur l'adoption de la facturation électronique.",
-   "date": "2026-12-17",
-   "src": "Beaboss.fr le site des dirigeants de petites et moyennes entreprises",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ1A3d3ZVeTc2U1RiQ19kM1ViX0dqaV9DdWZ5eFlyVlZEcXROOFBKVnd5VGpwWFNfNTdsaUpjZnFaX3V0SXVKZ25nMDUyMHpDMVplVDJwUUtsMHlhN3MxZGthWkM2WTVQWWpYN3hhR3dsSTlpUlVuaWpQOHRhTEZ1UXQzUHdWTDNTdERmUG5YM3FqRV9WeGt0V2p0Qlk4WndFbDI0dUdLbTc4bnNL0gGyAUFVX3lxTE51Yy1EeE4ySjZEMEVpVjRhbldwbkpDbDBpS19MYmlSNDRydGllSFRZT19HQnNBLWZRd3FEVVhKLWVsOEZVQ2xkRjI4NGZoYmJONXdTY00xV0puUkpzeS1yYTQ1RzlQRmxfZkg2YkpRMVVMLVUtSXN3M0Y2SU1sSGo5NHdkU0o0MGI2ZTdYbGl0N01zbldiTVUxdG5ESTd2YUYxQ2hUMXlua1JVUElDTEN4Q0E?oc=5",
-   "title": "Facturation électronique : 87 % des entreprises engagées"
-  },
-  {
-   "cat": "compta",
-   "imp": 3,
-   "rule": false,
-   "sum": "Des éditeurs de logiciels facturent la mise en conformité liée à la facturation électronique. Les entreprises peuvent s'interroger sur leurs droits et exigences face à ces pratiques.",
-   "synth": "Concernés : Les entreprises utilisatrices de logiciels de gestion et de facturation.\nImpacts : Coûts supplémentaires imprévus liés à la mise en conformité logicielle.\nActions : Analyser les contrats de maintenance et conditions générales de vente des éditeurs.\nÀ vérifier : La légitimité et la justification contractuelle de la facturation de ces mises à jour.",
-   "date": "2026-12-17",
-   "src": "Reda KOHEN",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV2doTlpNRVNkSmx1V0Y1ZmdFYXJrU0d6R1VPZ2YwMkMxN2lnamNpSmk2VldlUlZTb3BMRGFZVTR2bENPOFlETmVDSmgzcy1TZHpiUWh0alhwQW1tcFZ6QkdTXzVkc0ZVMHZ2LWtqT0NITGU2UTRtWGstaGNBdkJRMG9kcDlhaTRYUXZGNlZGd19JckxaTzdueXFXcnYyRVZ0YVJMeHFacm14TmM1c2pNZHBaaGY?oc=5",
-   "title": "Facturation électronique : votre éditeur de logiciel fait payer la mise en conformité, que pouvez-vous exiger"
   }
  ]
 }
